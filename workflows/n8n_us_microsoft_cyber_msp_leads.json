@@ -1,0 +1,44 @@
+{
+  "name": "US Microsoft Cybersecurity & MSP Leads -> HubSpot / Clay / CSV",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/skdatalabs~microsoft-solutions-partners-cybersecurity-msp-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"maxItems\": 50, \"countries\": [\"US\"], \"partnerDesignations\": [\"security\"], \"enrichWebsiteContacts\": true, \"requireEmail\": true}"
+      },
+      "name": "Extract Enriched US Cyber & MSP Partners",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        500,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Extract Enriched US Cyber & MSP Partners",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
