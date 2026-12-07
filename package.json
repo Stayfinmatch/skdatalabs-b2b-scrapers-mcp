@@ -1,0 +1,35 @@
+{
+  "name": "skdatalabs-b2b-mcp",
+  "version": "1.1.1",
+  "mcpName": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
+  "description": "Zero-dependency MCP server connecting Claude, Cursor & VS Code to 28 official US, Global & European B2B lead registries (Microsoft Cyber/MSP Partners 374k+, US SEC RIAs 40k+, Law Firms, Doctors).",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "claude",
+    "cursor",
+    "b2b-leads",
+    "cybersecurity",
+    "msp",
+    "sec-form-adv",
+    "apify"
+  ],
+  "license": "MIT",
+  "homepage": "https://apify.com/skdatalabs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp.git"
+  },
+  "author": {
+    "name": "SK Data Labs"
+  },
+  "bin": {
+    "skdatalabs-b2b-mcp": "./bin/server.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "server.json"
+  ]
+}
