@@ -1,25 +1,24 @@
-# US, Global & European B2B Lead Generation Scrapers, MCP Server & n8n Nodes (28 Live Registries)
+# US, Global & European B2B Lead Generation Scrapers, MCP Server & Clay / n8n Pipelines (33 Live Registries)
 
+Official open integration hub for **[SK Data Labs](https://apify.com/skdatalabs)** — **33 high-precision, zero-proxy B2B lead generation APIs** built directly on official enterprise partner directories (**Microsoft, Cisco, SAP, Fortinet, Check Point**), **US SEC EDGAR filings (`Form D`, `Form C`, `Form ADV`)**, and **licensed European, Canadian & Australian government registries**.
 
-> **Full Engineering Playbook (2026–2027):** [How High-Performing Revenue Teams Build Verified B2B Lead Databases with Official Registries, n8n & MCP](https://medium.com/@stayfin/b2b-lead-generation-official-registries-mcp-n8n-guide-2026-2027-69ede7ca6282)
+Every scraper exports clean **CSV, Excel, or JSON** enriched with verified **Corporate & Executive Emails, Direct Phones, and LinkedIn Company/Founder URLs** — ready for **Clay.com**, **Smartlead**, **Instantly**, **n8n** (`n8n-nodes-skdatalabs`), **Make**, and **Claude / Cursor / VS Code MCP** (`npx -y skdatalabs-b2b-mcp`).
 
-Official open integration hub for **[SK Data Labs](https://apify.com/skdatalabs)** — **28 fast, zero-proxy B2B lead generation scrapers** built directly on official regulatory disclosures, enterprise partner directories, and licensed registries across the **United States, United Kingdom, Germany, Switzerland, Austria, France, Ireland, Spain, Italy, Netherlands, Canada, and Australia**.
+> **Free Starter Credit:** **[Create a free Apify account ($5/month free compute credit included)](https://console.apify.com/sign-up)** to run any of the 33 scrapers via Web UI, REST API, Clay, n8n, or MCP.
 
-Every scraper exports structured **CSV, Excel, or JSON** with live website-enriched **Corporate Emails, Direct Phones, and LinkedIn Company/Executive URLs** — ready for **Clay**, **Smartlead**, **Instantly**, **n8n** (`n8n-nodes-skdatalabs`), **Make**, and **Claude / Cursor MCP** (`npx -y skdatalabs-b2b-mcp`).
+## 🇺🇸 🌍 Flagship Enterprise IT, Cybersecurity & US Venture / Finance Scrapers (7 Flagships)
 
-## 🇺🇸 Flagship US & Global Enterprise B2B Scrapers
-
-| Market | Official Directory & Scale | Enriched B2B Fields | Run on Apify |
+| Ecosystem / Regulator | Official Coverage & Scale | Enriched B2B Intelligence | Run on Apify |
 |---|---|---|---|
-| 🇺🇸 🌍 **US & Global** | **Microsoft Cloud, AI, Copilot & Cybersecurity Partners (`374,780+` Global / `26,630+` US)** | Corporate Website, Verified Emails, Phones, LinkedIn Company URL, `MSP` / `Security` / `AI & Data` badges, Specializations, Target Client Size | **[Launch Actor](https://apify.com/skdatalabs/microsoft-solutions-partners-cybersecurity-msp-scraper)** |
-| 🇺🇸 **United States** | **SEC Investment Advisers, RIAs, Family Offices & VC/Hedge Funds (`Form ADV / IAPD` — `40,000+`)** | Regulatory AUM (`$`), HNW Clients & AUM, Private Fund flags, Verified Corporate Emails, Phones, Company & Founder LinkedIn URLs, Form ADV PDF | **[Launch Actor](https://apify.com/skdatalabs/us-sec-investment-advisers-ria-scraper)** |
+| **Microsoft Partner Network** | **`374,780+` Global / `26,630+` US** Cloud, AI, Copilot, MSP & Security Partners | Verified Corporate Emails, Direct Phones, LinkedIn Company URLs, `MSP` / `Security` / `AI & Data` badges | **[Launch Actor](https://apify.com/skdatalabs/microsoft-solutions-partners-cybersecurity-msp-scraper)** |
+| **Cisco Partner Locator** | **`39,453` Global / `7,762` US / `1,553` UK** Networking, Cloud, AI & Security Partners | Verified Corporate Emails, Direct HQ Phones, LinkedIn URLs, `Global Gold` / `Gold` / `Premier` / `MSP` badges | **[Launch Actor](https://apify.com/skdatalabs/cisco-networking-ai-security-partners-emails-scraper)** |
+| **SAP PartnerEdge Finder** | **`3,622` HQ Firms (`714+` US) / `15,000+` Regional Country Subsidiaries** | Verified Corporate Emails, Phones, Exact Certified SAP Consultant Counts, `PLATINUM`/`GOLD`, `RISE` & `Business AI` | **[Launch Actor](https://apify.com/skdatalabs/sap-partneredge-cloud-erp-ai-partners-emails-scraper)** |
+| **Fortinet Partner Directory** | **`10,000+` Global (`348+` US)** Cybersecurity, SASE, SD-WAN, SOC & MSSP Partners | Verified Corporate Emails, Direct HQ Phones, LinkedIn URLs, `Expert` / `Advanced` Tiers & `MSSP` flags | **[Launch Actor](https://apify.com/skdatalabs/fortinet-cybersecurity-mssp-partners-emails-scraper)** |
+| **Check Point Partner Locator** | **`2,667` Global (`344` USA)** Cybersecurity, CloudGuard & Firewall MSSPs | **86.9% Direct Named Executive Portal Emails** + Website Emails, Phones, LinkedIn, `Elite`/`Premier`/`Advanced` | **[Launch Actor](https://apify.com/skdatalabs/checkpoint-cybersecurity-mssp-partners-emails-scraper)** |
+| **US SEC EDGAR Form D & C** | **`40,000+/yr`** Newly Funded US AI, Tech, Biotech Startups & New VC/PE Funds | Exact `$ Raised`, Filing Date, **Named CEO / Founder / Managing Partner**, Verified Corporate Emails & Phones | **[Launch Actor](https://apify.com/skdatalabs/us-newly-funded-startups-sec-form-d-emails-scraper)** |
+| **US SEC Form ADV / IAPD** | **`40,000+`** Registered Investment Advisers (RIAs), Family Offices & Wealth Managers | Regulatory AUM (`$`), HNW Clients, Private Fund flags, Verified Corporate Emails, Phones & LinkedIn URLs | **[Launch Actor](https://apify.com/skdatalabs/us-sec-investment-advisers-ria-scraper)** |
 
-### Pre-Configured US High-Intent Presets (1-Click Saved Tasks)
-- **[US Cybersecurity & MSSP Microsoft Partners Email List](https://apify.com/skdatalabs/microsoft-solutions-partners-cybersecurity-msp-scraper)** — Filter the 26,630+ US Microsoft Partner pool for Sentinel MSSPs, Threat Protection & Cloud Security firms with verified emails & phones.
-- **[US Managed Service Providers (MSP) & IT Firms Emails](https://apify.com/skdatalabs/microsoft-solutions-partners-cybersecurity-msp-scraper)** — Export US outsourced IT & Managed Service Providers with verified corporate emails, phones & LinkedIn URLs.
-- **[AI, Microsoft Copilot & Data Consulting Firms Emails](https://apify.com/skdatalabs/microsoft-solutions-partners-cybersecurity-msp-scraper)** — Filter 374,780+ global partners for AI, Copilot, Fabric & Azure Data engineering consultancies.
-
-## 🇬🇧 United Kingdom & 🇮🇪 Ireland Regulated B2B Directories
+## 🇬🇧 United Kingdom & 🇮🇪 Ireland Regulated B2B Directories (8 Registries)
 
 | Country | Official Registry & Volume | Key B2B Data Fields | Apify Actor |
 |---|---|---|---|
@@ -32,7 +31,7 @@ Every scraper exports structured **CSV, Excel, or JSON** with live website-enric
 | 🇬🇧 UK | **Therapists & Counsellors (BACP)** | Accredited UK therapists & counselling practices | [Launch](https://apify.com/skdatalabs/uk-therapists-bacp-directory-scraper) |
 | 🇮🇪 Ireland | **Solicitors & Law Firms (Law Society — 12k+)** | Direct & firm emails, phones, websites, Eircodes & PII insurance | [Launch](https://apify.com/skdatalabs/ireland-solicitors-law-firms-scraper-law-society-12k) |
 
-## 🇩🇪 🇨🇭 🇦🇹 DACH Region (Germany, Switzerland, Austria)
+## 🇩🇪 🇨🇭 🇦🇹 DACH Region (Germany, Switzerland, Austria — 10 Registries)
 
 | Country | Official Registry & Volume | Key B2B Data Fields | Apify Actor |
 |---|---|---|---|
@@ -47,7 +46,7 @@ Every scraper exports structured **CSV, Excel, or JSON** with live website-enric
 | 🇦🇹 Austria | **Lawyers & Law Firms (ÖRAK Bar — 7k+)** | 100% direct emails, phones, websites, ADVM codes & practice areas | [Launch](https://apify.com/skdatalabs/austria-lawyers-law-firms-scraper-orak-bar-register) |
 | 🇦🇹 Austria | **Tax Advisors & Auditors (KSW — 13k+)** | Official *Kammer der Steuerberater und Wirtschaftsprüfer* registry | [Launch](https://apify.com/skdatalabs/austria-ksw-tax-advisors-scraper) |
 
-## 🇫🇷 🇪🇸 🇮🇹 🇳🇱 🇨🇦 🇦🇺 EU, Canada & Australia
+## 🇫🇷 🇪🇸 🇮🇹 🇳🇱 🇨🇦 🇦🇺 EU, Canada & Australia (8 Registries)
 
 | Country | Official Registry & Volume | Key B2B Data Fields | Apify Actor |
 |---|---|---|---|
@@ -60,7 +59,9 @@ Every scraper exports structured **CSV, Excel, or JSON** with live website-enric
 | 🇨🇦 Canada (BC) | **BC Lawyers & Law Firms (LSBC — 14.5k+)** | Law firms, phones, published emails, addresses & status | [Launch](https://apify.com/skdatalabs/canada-bc-lawyers-law-firms-scraper-lsbc-14-5k) |
 | 🇦🇺 Australia | **Registered Tax & BAS Agents (TPB — 60k+)** | Australian Government TPB register, trading names, postcodes & states | [Launch](https://apify.com/skdatalabs/australia-tax-bas-agents-scraper-tpb-public-register-60k) |
 
-## Quickstart for Claude Desktop, Cursor & MCP Agents (`skdatalabs-b2b-mcp`)
+## Quickstart for Claude Desktop, Cursor, VS Code & MCP Agents (`skdatalabs-b2b-mcp`)
+
+Includes **9 dedicated AI Agent tools** (`search_microsoft_partners`, `search_cisco_partners`, `search_sap_partners`, `search_fortinet_partners`, `search_checkpoint_partners`, `search_us_newly_funded_startups_form_d`, `search_us_sec_rias`, `run_b2b_registry_scraper`, `list_b2b_registries`):
 
 ```json
 {
@@ -76,14 +77,17 @@ Every scraper exports structured **CSV, Excel, or JSON** with live website-enric
 }
 ```
 
-## Quickstart for n8n (`n8n-nodes-skdatalabs`)
+## Quickstart for Clay.com & n8n (`n8n-nodes-skdatalabs`)
 
-Install directly inside n8n (**Settings -> Community Nodes -> Install**):
-```text
-n8n-nodes-skdatalabs
-```
+- **Clay.com**: Add Enrichment -> **Apify** -> **Run Apify Actor** -> select any `skdatalabs/*` Actor (e.g. `skdatalabs/us-newly-funded-startups-sec-form-d-emails-scraper` or `skdatalabs/cisco-networking-ai-security-partners-emails-scraper`).
+- **n8n Community Node**: Install `n8n-nodes-skdatalabs` inside **Settings -> Community Nodes -> Install**.
 
-- **npm MCP Package:** [https://www.npmjs.com/package/skdatalabs-b2b-mcp](https://www.npmjs.com/package/skdatalabs-b2b-mcp)
+## Agentic Web3 x402 & ERC-8004 Institutional KYB API (Base Mainnet USDC)
+
+- **x402 v2 Instant KYB & B2B Verification Gateway:** [https://sk-global-kyb-b2b-x402.injured187.workers.dev](https://sk-global-kyb-b2b-x402.injured187.workers.dev) ([`/llms.txt`](https://sk-global-kyb-b2b-x402.injured187.workers.dev/llms.txt) | [`/openapi.json`](https://sk-global-kyb-b2b-x402.injured187.workers.dev/openapi.json))
+- **ERC-8004 On-Chain Verified Agent Identity (`#1234430` on Base):** [https://www.8004scan.io/agents/8453/1234430](https://www.8004scan.io/agents/8453/1234430)
+- **Full Engineering & Outbound Playbook (Medium):** [B2B Lead Generation from Official Registries, MCP & n8n Guide (2026–2027)](https://medium.com/@stayfin/b2b-lead-generation-official-registries-mcp-n8n-guide-2026-2027-69ede7ca6282)
+- **npm MCP Server:** [https://www.npmjs.com/package/skdatalabs-b2b-mcp](https://www.npmjs.com/package/skdatalabs-b2b-mcp)
 - **npm n8n Node:** [https://www.npmjs.com/package/n8n-nodes-skdatalabs](https://www.npmjs.com/package/n8n-nodes-skdatalabs)
-- **Hugging Face Sample Datasets (28):** [https://huggingface.co/SkDataLabs](https://huggingface.co/SkDataLabs)
-- **Apify Storefront:** [https://apify.com/skdatalabs](https://apify.com/skdatalabs)
+- **Hugging Face Datasets (33):** [https://huggingface.co/SkDataLabs](https://huggingface.co/SkDataLabs)
+- **Apify Storefront (33 Actors):** [https://apify.com/skdatalabs](https://apify.com/skdatalabs)
