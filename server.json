@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
+  "title": "SK Data Labs Official B2B Lead Registries (28+)",
+  "description": "Official US, Global & EU B2B lead registries MCP (Microsoft MSPs 374k+, SEC RIAs 40k+, Lawyers).",
+  "version": "1.1.1",
+  "websiteUrl": "https://apify.com/skdatalabs",
+  "repository": {
+    "url": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "skdatalabs-b2b-mcp",
+      "version": "1.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify Personal API Token ($5/month free starter credit at console.apify.com)",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
