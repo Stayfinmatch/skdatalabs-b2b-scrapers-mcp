@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
-  "title": "SK Data Labs Official B2B Lead Registries (28+)",
-  "description": "Official US, Global & EU B2B lead registries MCP (Microsoft MSPs 374k+, SEC RIAs 40k+, Lawyers).",
-  "version": "1.1.1",
+  "title": "SK Data Labs Official B2B Lead Registries (33)",
+  "description": "33 official B2B lead registries MCP: Microsoft, Cisco, SAP, Fortinet, Check Point & SEC EDGAR.",
+  "version": "1.2.0",
   "websiteUrl": "https://apify.com/skdatalabs",
   "repository": {
     "url": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "skdatalabs-b2b-mcp",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "transport": {
         "type": "stdio"
       },
