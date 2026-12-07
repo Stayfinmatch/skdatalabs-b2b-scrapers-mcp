@@ -1,5 +1,8 @@
 # US, Global & European B2B Lead Generation Scrapers, MCP Server & n8n Nodes (28 Live Registries)
 
+
+> **Full Engineering Playbook (2026–2027):** [How High-Performing Revenue Teams Build Verified B2B Lead Databases with Official Registries, n8n & MCP](https://medium.com/@stayfin/b2b-lead-generation-official-registries-mcp-n8n-guide-2026-2027-69ede7ca6282)
+
 Official open integration hub for **[SK Data Labs](https://apify.com/skdatalabs)** — **28 fast, zero-proxy B2B lead generation scrapers** built directly on official regulatory disclosures, enterprise partner directories, and licensed registries across the **United States, United Kingdom, Germany, Switzerland, Austria, France, Ireland, Spain, Italy, Netherlands, Canada, and Australia**.
 
 Every scraper exports structured **CSV, Excel, or JSON** with live website-enriched **Corporate Emails, Direct Phones, and LinkedIn Company/Executive URLs** — ready for **Clay**, **Smartlead**, **Instantly**, **n8n** (`n8n-nodes-skdatalabs`), **Make**, and **Claude / Cursor MCP** (`npx -y skdatalabs-b2b-mcp`).
