@@ -1,0 +1,37 @@
+{
+  "provider": "SK Data Labs",
+  "storefront": "https://apify.com/skdatalabs",
+  "clayTemplates": [
+    {
+      "templateName": "Newly Funded US Startups (Last 30 Days SEC Form D) -> CEO Email Outbound",
+      "apifyActor": "skdatalabs/us-newly-funded-startups-sec-form-d-emails-scraper",
+      "recommendedInput": {
+        "maxItems": 100,
+        "daysBack": 30,
+        "filingSegment": "tech_ai_biotech",
+        "enrichWebsiteContacts": true,
+        "requireEmail": true
+      }
+    },
+    {
+      "templateName": "Global & US MSSP / Cybersecurity Channel Master List (Microsoft + Cisco + Fortinet + Check Point)",
+      "apifyActors": [
+        "skdatalabs/cisco-networking-ai-security-partners-emails-scraper",
+        "skdatalabs/fortinet-cybersecurity-mssp-partners-emails-scraper",
+        "skdatalabs/checkpoint-cybersecurity-mssp-partners-emails-scraper",
+        "skdatalabs/microsoft-solutions-partners-cybersecurity-msp-scraper"
+      ]
+    },
+    {
+      "templateName": "Enterprise ERP & Cloud System Integrators (SAP PartnerEdge Platinum/Gold + Consultant Counts)",
+      "apifyActor": "skdatalabs/sap-partneredge-cloud-erp-ai-partners-emails-scraper",
+      "recommendedInput": {
+        "maxItems": 250,
+        "regionPreset": "us_only",
+        "engagementFilter": "service",
+        "enrichWebsiteContacts": true,
+        "requireEmail": true
+      }
+    }
+  ]
+}
