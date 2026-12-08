@@ -72,6 +72,28 @@ Duplicate any workbook below into your Clay workspace, plug in your Apify key, a
 | 🇨🇦 Canada (BC) | **BC Lawyers & Law Firms (LSBC — 14.5k+)** | Law firms, phones, published emails, addresses & status | [Launch](https://apify.com/skdatalabs/canada-bc-lawyers-law-firms-scraper-lsbc-14-5k) |
 | 🇦🇺 Australia | **Registered Tax & BAS Agents (TPB — 60k+)** | Australian Government TPB register, trading names, postcodes & states | [Launch](https://apify.com/skdatalabs/australia-tax-bas-agents-scraper-tpb-public-register-60k) |
 
+<!-- REMOTE_MCP_X402_START -->
+## Instant Remote MCP Server (Zero Install — Claude, Cursor, Smithery, Glama & n8n)
+
+Connect directly over **Streamable HTTP** (`2025-11-25` spec) with **zero local installation and zero API key required** for live 4-registry KYB checks (`EU VIES VAT`, `France INSEE`, `GLEIF LEI`, `US SEC EDGAR`) and `<1s` warmed B2B lead batches across all 33 registries:
+
+- **Remote MCP Endpoint (Streamable HTTP):** `https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp`
+- **Unified x402 Base Mainnet USDC Leads API (`$0.50 USDC` / up to 50 enriched leads):** `https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/b2b/leads?registry=cisco&country=US&limit=25`
+- **ERC-8004 Verified On-Chain Agent (`#1234430` on Base):** [https://www.8004scan.io/agents/8453/1234430](https://www.8004scan.io/agents/8453/1234430)
+
+```json
+{
+  "mcpServers": {
+    "skdatalabs-remote": {
+      "type": "streamable-http",
+      "url": "https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp"
+    }
+  }
+}
+```
+*(Optional: add header `"Authorization": "Bearer apify_api_YOUR_TOKEN"` to unlock custom live multi-thousand-lead Apify crawls directly from Claude/Cursor/n8n.)*
+<!-- REMOTE_MCP_X402_END -->
+
 ## Quickstart for Claude Desktop, Cursor, VS Code & MCP Agents (`skdatalabs-b2b-mcp`)
 
 Includes **9 dedicated AI Agent tools** (`search_microsoft_partners`, `search_cisco_partners`, `search_sap_partners`, `search_fortinet_partners`, `search_checkpoint_partners`, `search_us_newly_funded_startups_form_d`, `search_us_sec_rias`, `run_b2b_registry_scraper`, `list_b2b_registries`):
