@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
-  "title": "SK Data Labs Official B2B Lead Registries (33)",
-  "description": "33 official B2B lead registries MCP: Microsoft, Cisco, SAP, Fortinet, Check Point & SEC EDGAR.",
-  "version": "1.2.0",
+  "title": "SK Data Labs \u2014 33 Official B2B Lead & KYB Registries",
+  "description": "33 official B2B lead & KYB registries MCP (Remote HTTP + stdio): Cisco, Microsoft, SAP & SEC.",
+  "version": "1.2.1",
   "websiteUrl": "https://apify.com/skdatalabs",
   "repository": {
     "url": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "skdatalabs-b2b-mcp",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "transport": {
         "type": "stdio"
       },
@@ -24,6 +24,20 @@
           "isRequired": true,
           "isSecret": true,
           "format": "string"
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional Apify API Token ('Bearer apify_api_...') for live custom multi-thousand-lead crawls. Omit for free KYB checks & instant 33-registry B2B previews.",
+          "isRequired": false,
+          "isSecret": true
         }
       ]
     }
