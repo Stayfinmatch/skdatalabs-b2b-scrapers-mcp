@@ -6,6 +6,19 @@ Every scraper exports clean **CSV, Excel, or JSON** enriched with verified **Cor
 
 > **Free Starter Credit:** **[Create a free Apify account ($5/month free compute credit included)](https://console.apify.com/sign-up)** to run any of the 33 scrapers via Web UI, REST API, Clay, n8n, or MCP.
 
+<!-- CLAY_TEMPLATES_START -->
+## ⚡ Free 1-Click Clay.com Workbooks (0 Clay Credits for Initial Pull)
+
+Duplicate any workbook below into your Clay workspace, plug in your Apify key, and pull fresh official B2B leads on demand (standardized schema: `Company -> Signal/Tier -> Contacts -> LinkedIn -> Geo -> Source URL`):
+
+| Clay Workbook | Official Data Source | Volume & Key Fields | 1-Click Template |
+| :--- | :--- | :--- | :--- |
+| **US Newly Funded Startups (SEC Form D & C)** | US SEC EDGAR | Daily filings, amount raised, CEO/executives, direct emails & XML URL | [Duplicate in Clay →](https://app.clay.com/shared-workbook/share_0tpq3zrRxpzJ4ReMEdu) |
+| **US SEC RIAs & Family Offices ($100M+ AUM)** | US SEC Form ADV | 40,000+ wealth managers, AUM, HNW clients, CCO/principal & emails | [Duplicate in Clay →](https://app.clay.com/shared-workbook/share_0tpq4s5ciyCEkJU5QED) |
+| **420K+ Cybersecurity & IT MSP Bundle (4-in-1)** | Microsoft + Cisco + Fortinet + Check Point | 4 tabs in 1 workbook (374K+ MSFT, 39K+ Cisco, 10K+ Fortinet, 2.6K+ Check Point MSSPs) | [Duplicate in Clay →](https://app.clay.com/shared-workbook/share_0tpqerepePazJkJdWNP) |
+| **SAP PartnerEdge Cloud, ERP & AI Partners** | SAP Partner Finder | 3,600+ global HQs / 15,000+ country offices, Platinum/Gold tier, certified consultants & emails | [Duplicate in Clay →](https://app.clay.com/shared-workbook/share_0tpqf483AAYrhb8Wmc9) |
+<!-- CLAY_TEMPLATES_END -->
+
 ## 🇺🇸 🌍 Flagship Enterprise IT, Cybersecurity & US Venture / Finance Scrapers (7 Flagships)
 
 | Ecosystem / Regulator | Official Coverage & Scale | Enriched B2B Intelligence | Run on Apify |
