@@ -4,6 +4,57 @@ const https = require("https");
 const readline = require("readline");
 const REGISTRIES = [
   {
+    "slug": "aws-partner-network-cloud-ai-security-partners-emails-scraper",
+    "title": "🇺🇸🌍 US & Global — AWS Partner Network Cloud, AI, Bedrock & Security Partners (10,000+ Global / 3,907 US)",
+    "sampleInput": {
+      "maxItems": 25,
+      "regionPreset": "us_only",
+      "enrichWebsiteContacts": true,
+      "requireEmail": true
+    }
+  },
+  {
+    "slug": "ibm-partner-plus-cloud-ai-cybersecurity-partners-emails-scraper",
+    "title": "🇺🇸🌍 US & Global — IBM Partner Plus Cloud, watsonx AI & Cybersecurity MSSP Partners (2,865 Global / 488 MSSPs)",
+    "sampleInput": {
+      "maxItems": 25,
+      "regionPreset": "global_all",
+      "enrichWebsiteContacts": true,
+      "requireEmail": true
+    }
+  },
+  {
+    "slug": "redhat-certified-openshift-cloud-partners-emails-scraper",
+    "title": "🇺🇸🌍 US & Global — Red Hat Certified OpenShift, Kubernetes, Cloud Security & AI ISV Partners (500+ ISVs)",
+    "sampleInput": {
+      "maxItems": 25,
+      "certificationScope": "all_certified",
+      "enrichWebsiteContacts": true,
+      "requireEmail": true
+    }
+  },
+  {
+    "slug": "fedramp-cloud-vendors-3pao-auditors-advisors-emails-scraper",
+    "title": "🇺🇸 US Federal — FedRAMP Authorized & In-Process Cloud/AI Vendors, 3PAO Auditors & GovCloud Advisors (950+)",
+    "sampleInput": {
+      "maxItems": 25,
+      "entityType": "all",
+      "deduplicateByCompany": true,
+      "enrichWebsiteContacts": true,
+      "requireEmail": true
+    }
+  },
+  {
+    "slug": "enterprise-ai-mlops-finops-vendors-funding-emails-scraper",
+    "title": "🇺🇸🌍 US & Global — Enterprise AI, GenAI, MLOps & FinOps Vendors + Funding ($) (1,000+ Vendors)",
+    "sampleInput": {
+      "maxItems": 25,
+      "ecosystemScope": "all_ecosystems",
+      "enrichWebsiteContacts": true,
+      "requireEmail": true
+    }
+  },
+  {
     "slug": "microsoft-solutions-partners-cybersecurity-msp-scraper",
     "title": "🇺🇸🌍 US & Global — Microsoft Cloud, AI, Copilot & Cybersecurity Partners (374k+ / 26.6k+ US)",
     "sampleInput": {
@@ -316,8 +367,72 @@ const REGION_ENUM = ["us_only", "north_america", "english_tier1", "europe_uk", "
 const TOOLS = [
   {
     name: "list_b2b_registries",
-    description: "List all 33 official US, Global, UK, DACH, EU, Canadian & Australian B2B lead registries available via SK Data Labs.",
+    description: "List all 38 official US, Global, UK, DACH, EU, Canadian & Australian B2B lead registries available via SK Data Labs.",
     inputSchema: { type: "object", properties: {} },
+  },
+  {
+    name: "search_aws_partners",
+    description: "Search 10,000+ global (3,907 US) certified AWS Partner Network (APN) Consulting Partners, Cloud MSPs, Security MSSPs & Bedrock GenAI Integrators with AWS certification counts, corporate emails, phones & LinkedIn.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        regionPreset: { type: "string", enum: REGION_ENUM },
+        keywordQuery: { type: "string", description: "e.g. 'Generative AI', 'Security', 'DevOps', 'Migration'" },
+        minCertifications: { type: "number" },
+        maxItems: { type: "number" },
+      },
+    },
+  },
+  {
+    name: "search_ibm_partners",
+    description: "Search 2,865 certified IBM Partner Plus Consulting Firms, watsonx AI Integrators, Managed Service Providers (950 MSPs) & Cybersecurity MSSPs (488) with verified corporate emails, direct HQ phones & LinkedIn.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        regionPreset: { type: "string", enum: REGION_ENUM },
+        partnerModelFilter: { type: "string", enum: ["all", "mssp_only", "msp_or_mssp", "integrator_only"] },
+        keywordQuery: { type: "string", description: "e.g. 'watsonx', 'Guardium', 'QRadar', 'Cloud'" },
+        maxItems: { type: "number" },
+      },
+    },
+  },
+  {
+    name: "search_redhat_partners",
+    description: "Search 500+ Red Hat Certified OpenShift Kubernetes Operator & Enterprise Container ISV Partners with certified bundle counts, verified corporate emails, phones & LinkedIn.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        certificationScope: { type: "string", enum: ["all_certified", "openshift_operators_only", "certified_containers_only"] },
+        keywordQuery: { type: "string", description: "e.g. 'security', 'ai', 'database', 'observability'" },
+        maxItems: { type: "number" },
+      },
+    },
+  },
+  {
+    name: "search_us_fedramp_vendors",
+    description: "Search 950+ US FedRAMP Authorized & In-Process Cloud/AI SaaS Vendors, Accredited 3PAO Security Auditors & GovCloud Advisors with SAM.gov UEI, Agency ATO counts, named Federal POC contacts, emails & LinkedIn.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        entityType: { type: "string", enum: ["all", "cloud_service_providers", "3pao_assessors", "govcloud_advisors"] },
+        authorizationStatus: { type: "string", enum: ["all", "authorized", "in_process", "ready"] },
+        keywordQuery: { type: "string" },
+        maxItems: { type: "number" },
+      },
+    },
+  },
+  {
+    name: "search_enterprise_ai_finops_vendors",
+    description: "Search 1,000+ Enterprise AI, Generative AI, MLOps, PyTorch, Confidential AI & FinOps Cloud Cost Vendors with venture funding ($), HQ geo, GitHub, LinkedIn & verified corporate emails.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        ecosystemScope: { type: "string", enum: ["all_ecosystems", "lf_ai_data_only", "finops_cloud_cost_only", "pytorch_confidential_ai"] },
+        minFundingUsd: { type: "number" },
+        keywordQuery: { type: "string" },
+        maxItems: { type: "number" },
+      },
+    },
   },
   {
     name: "search_microsoft_partners",
@@ -420,7 +535,7 @@ const TOOLS = [
   },
   {
     name: "run_b2b_registry_scraper",
-    description: "Run any of SK Data Labs' 33 official US, Global & European B2B registry scrapers.",
+    description: "Run any of SK Data Labs' 38 official US, Global & European B2B registry scrapers.",
     inputSchema: {
       type: "object",
       properties: {
@@ -434,6 +549,26 @@ const TOOLS = [
 ];
 
 const DIRECT_TOOL_SLUGS = {
+  search_aws_partners: [
+    "aws-partner-network-cloud-ai-security-partners-emails-scraper",
+    { maxItems: 25, regionPreset: "us_only", enrichWebsiteContacts: true, requireEmail: true },
+  ],
+  search_ibm_partners: [
+    "ibm-partner-plus-cloud-ai-cybersecurity-partners-emails-scraper",
+    { maxItems: 25, regionPreset: "global_all", enrichWebsiteContacts: true, requireEmail: true },
+  ],
+  search_redhat_partners: [
+    "redhat-certified-openshift-cloud-partners-emails-scraper",
+    { maxItems: 25, certificationScope: "all_certified", enrichWebsiteContacts: true, requireEmail: true },
+  ],
+  search_us_fedramp_vendors: [
+    "fedramp-cloud-vendors-3pao-auditors-advisors-emails-scraper",
+    { maxItems: 25, entityType: "all", deduplicateByCompany: true, enrichWebsiteContacts: true, requireEmail: true },
+  ],
+  search_enterprise_ai_finops_vendors: [
+    "enterprise-ai-mlops-finops-vendors-funding-emails-scraper",
+    { maxItems: 25, ecosystemScope: "all_ecosystems", enrichWebsiteContacts: true, requireEmail: true },
+  ],
   search_microsoft_partners: [
     "microsoft-solutions-partners-cybersecurity-msp-scraper",
     { maxItems: 25, countries: ["US"], enrichWebsiteContacts: true, requireEmail: true },
@@ -496,7 +631,7 @@ rl.on("line", async (line) => {
   if (req.id === undefined || req.id === null) return;
   try {
     if (req.method === "initialize") {
-      send({ jsonrpc: "2.0", id: req.id, result: { protocolVersion: "2024-11-05", capabilities: { tools: {} }, serverInfo: { name: "skdatalabs-b2b-mcp", version: "1.2.0" } } });
+      send({ jsonrpc: "2.0", id: req.id, result: { protocolVersion: "2024-11-05", capabilities: { tools: {} }, serverInfo: { name: "skdatalabs-b2b-mcp", version: "1.3.0" } } });
     } else if (req.method === "tools/list") {
       send({ jsonrpc: "2.0", id: req.id, result: { tools: TOOLS } });
     } else if (req.method === "tools/call") {
