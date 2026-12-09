@@ -3,7 +3,7 @@
   "name": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
   "title": "SK Data Labs \u2014 KYB, OFAC, 38 B2B Registries & Quant MCP",
   "description": "22-tool KYB, OFAC Sanctions, 38 B2B Lead Registries, Polymarket Arbitrage & Token RugCheck MCP.",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "websiteUrl": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
   "repository": {
     "url": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "skdatalabs-b2b-mcp",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "transport": {
         "type": "stdio"
       },
