@@ -1,0 +1,95 @@
+{
+  "provider": "SK Data Labs",
+  "storefront": "https://apify.com/skdatalabs",
+  "remoteMcp": "https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp",
+  "totalSharedWorkbooks": 8,
+  "claySharedWorkbooks": [
+    {
+      "id": "cloud_ai_combo",
+      "name": "Enterprise Cloud & AI Partners (AWS \u00b7 IBM \u00b7 Red Hat)",
+      "flow": "3-Tab Ecosystem Combo (`AWS APN` + `IBM Partner Plus` + `Red Hat OpenShift`) -> Verified Corporate Emails, LinkedIn & Live AI Cold Email Openers",
+      "url": "https://app.clay.com/shared-workbook/share_0tpsgz9V4wsqKNXDhxS",
+      "actors": [
+        "aws-partner-network-cloud-ai-security-partners-emails-scraper",
+        "ibm-partner-plus-cloud-ai-cybersecurity-partners-emails-scraper",
+        "redhat-certified-openshift-cloud-partners-emails-scraper"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "fedramp_govcloud",
+      "name": "US FedRAMP Authorized Cloud Vendors & 3PAO Auditors",
+      "flow": "950+ FedRAMP Authorized & In-Process Cloud/AI Vendors, Accredited 3PAO Security Assessors & Advisors -> Named Federal POC Emails, Phones & SAM.gov UEIs",
+      "url": "https://app.clay.com/shared-workbook/share_0tpsh89jUEGJ2jm7x7s",
+      "actors": [
+        "fedramp-cloud-vendors-3pao-auditors-advisors-emails-scraper"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "enterprise_ai_finops",
+      "name": "Venture-Funded Enterprise AI, MLOps & FinOps Vendors ($1M+)",
+      "flow": "1,000+ Linux Foundation AI & Data, FinOps, PyTorch & Confidential AI Vendors -> Venture Funding ($M/$B), Corporate Emails, GitHub & LinkedIn",
+      "url": "https://app.clay.com/shared-workbook/share_0tpshobpxYF8rVM9YEb",
+      "actors": [
+        "enterprise-ai-mlops-finops-vendors-funding-emails-scraper"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "uk_de_regulated_combo",
+      "name": "UK & Germany Regulated High-Ticket B2B (Law \u00b7 Finance \u00b7 Audit)",
+      "flow": "3-Tab Regulated Combo (`UK SRA Law Firms 200k+` + `UK FCA Financial Advisers 28k+` + `Germany WPK Public Auditors 21k+`) -> Direct Partner & Firm Emails",
+      "url": "https://app.clay.com/shared-workbook/share_0tpsip6poMgYVBDeS4m",
+      "actors": [
+        "uk-solicitors-law-firms-scraper-sra-register",
+        "uk-financial-advisers-mortgage-brokers-scraper-vouchedfor",
+        "germany-auditors-audit-firms-scraper-wpk-register-21k"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "sec_form_d",
+      "name": "Newly Funded US Startups (SEC Form D Daily Filings)",
+      "flow": "Daily US SEC EDGAR Form D Venture & AI/Biotech Filings -> Exact `$ Raised` + Named CEO / Founder & Verified Corporate Emails",
+      "url": "https://app.clay.com/shared-workbook/share_0tpq3zrRxpzJ4ReMEdu",
+      "actors": [
+        "us-newly-funded-startups-sec-form-d-emails-scraper"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "sec_rias",
+      "name": "US SEC Investment Advisers & Family Offices ($100M+ AUM)",
+      "flow": "40,000+ SEC Form ADV Registered Investment Advisers & Wealth Managers -> Regulatory AUM ($), CCO / Principal Emails & LinkedIn",
+      "url": "https://app.clay.com/shared-workbook/share_0tpq4s5ciyCEkJU5QED",
+      "actors": [
+        "us-sec-investment-advisers-ria-scraper"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "cyber_msp_420k",
+      "name": "420K+ Cybersecurity, Networking & IT MSP Channel",
+      "flow": "Multi-Vendor Channel (`Microsoft 374k+` \u00b7 `Cisco 39.4k` \u00b7 `Fortinet 10k+` \u00b7 `Check Point 2.6k`) -> Verified MSSP/MSP Corporate & Exec Emails",
+      "url": "https://app.clay.com/shared-workbook/share_0tpqerepePazJkJdWNP",
+      "actors": [
+        "microsoft-solutions-partners-cybersecurity-msp-scraper",
+        "cisco-networking-ai-security-partners-emails-scraper",
+        "fortinet-cybersecurity-mssp-partners-emails-scraper",
+        "checkpoint-cybersecurity-mssp-partners-emails-scraper"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "sap_partneredge",
+      "name": "Enterprise SAP PartnerEdge Cloud ERP & AI Integrators",
+      "flow": "3,622 SAP PartnerEdge HQ Firms (`15,000+` Regional Offices) -> Certified SAP Consultant Counts, Platinum/Gold Tiers & Corporate Emails",
+      "url": "https://app.clay.com/shared-workbook/share_0tpqf483AAYrhb8Wmc9",
+      "actors": [
+        "sap-partneredge-cloud-erp-ai-partners-emails-scraper"
+      ],
+      "isNew": false
+    }
+  ]
+}
