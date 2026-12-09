@@ -1,13 +1,5 @@
 #!/usr/bin/env node
 "use strict";
-/**
- * SK Data Labs — Unified 22-Tool Zero-Key MCP Server (v1.4.0)
- * Bridges stdio MCP clients (Claude Desktop, Cursor, VS Code, Windsurf, Glama, Smithery)
- * directly to SK Data Labs' Cloudflare Edge MCP Clusters:
- *   1) Global KYB, US OFAC Sanctions Gatekeeper & 38 Official B2B Lead Registries (https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp)
- *   2) Polymarket CLOB Alpha, Kalshi Cross-Venue Arbitrage & Multi-Chain Token RugCheck Pro (https://polymarket-intel-x402.injured187.workers.dev/mcp)
- * Works out-of-the-box with ZERO API keys; optionally forwards APIFY_TOKEN for live custom Apify crawls.
- */
 const https = require("https");
 const readline = require("readline");
 
@@ -865,32 +857,18 @@ function postJsonRpc(urlStr, rpcBody, apifyToken, timeoutMs = 180000) {
       "Content-Type": "application/json",
       "Accept": "application/json",
       "Content-Length": payload.length,
-      "User-Agent": "skdatalabs-b2b-mcp/1.4.0"
+      "User-Agent": "skdatalabs-b2b-mcp/1.4.1"
     };
-    if (apifyToken) {
-      headers["Authorization"] = `Bearer ${apifyToken}`;
-    }
+    if (apifyToken) headers["Authorization"] = `Bearer ${apifyToken}`;
     const req = https.request(
-      {
-        hostname: u.hostname,
-        path: u.pathname + u.search,
-        method: "POST",
-        headers,
-        timeout: timeoutMs,
-      },
+      { hostname: u.hostname, path: u.pathname + u.search, method: "POST", headers, timeout: timeoutMs },
       (res) => {
         const chunks = [];
         res.on("data", (c) => chunks.push(c));
         res.on("end", () => {
           const txt = Buffer.concat(chunks).toString("utf8");
-          if (res.statusCode >= 400) {
-            return reject(new Error(`Upstream MCP HTTP ${res.statusCode}: ${txt.slice(0, 320)}`));
-          }
-          try {
-            resolve(JSON.parse(txt));
-          } catch (e) {
-            reject(new Error(`Invalid JSON from upstream MCP: ${txt.slice(0, 200)}`));
-          }
+          if (res.statusCode >= 400) return reject(new Error(`Upstream MCP HTTP ${res.statusCode}: ${txt.slice(0, 320)}`));
+          try { resolve(JSON.parse(txt)); } catch (e) { reject(new Error(`Invalid JSON from upstream MCP: ${txt.slice(0, 200)}`)); }
         });
       }
     );
@@ -904,60 +882,29 @@ function postJsonRpc(urlStr, rpcBody, apifyToken, timeoutMs = 180000) {
 async function handleToolCall(name, args) {
   const targetUrl = POLY_TOOLS.has(name) ? POLY_MCP_URL : KYB_MCP_URL;
   const apifyToken = (process.env.APIFY_TOKEN || "").trim();
-  const rpcRes = await postJsonRpc(
-    targetUrl,
-    {
-      jsonrpc: "2.0",
-      id: Date.now(),
-      method: "tools/call",
-      params: { name, arguments: args || {} },
-    },
-    apifyToken
-  );
+  const rpcRes = await postJsonRpc(targetUrl, { jsonrpc: "2.0", id: Date.now(), method: "tools/call", params: { name, arguments: args || {} } }, apifyToken);
   if (rpcRes && rpcRes.result) return rpcRes.result;
-  if (rpcRes && rpcRes.error) {
-    return {
-      isError: true,
-      content: [{ type: "text", text: `MCP Error: ${rpcRes.error.message || JSON.stringify(rpcRes.error)}` }],
-    };
-  }
-  return {
-    content: [{ type: "text", text: JSON.stringify(rpcRes, null, 2) }],
-  };
+  if (rpcRes && rpcRes.error) return { isError: true, content: [{ type: "text", text: `MCP Error: ${rpcRes.error.message || JSON.stringify(rpcRes.error)}` }] };
+  return { content: [{ type: "text", text: JSON.stringify(rpcRes, null, 2) }] };
 }
 
-function send(msg) {
-  process.stdout.write(JSON.stringify(msg) + String.fromCharCode(10));
-}
+function send(msg) { process.stdout.write(JSON.stringify(msg) + String.fromCharCode(10)); }
 
 const rl = readline.createInterface({ input: process.stdin, terminal: false });
 rl.on("line", async (line) => {
   const trimmed = line.trim();
   if (!trimmed) return;
   let req;
-  try {
-    req = JSON.parse(trimmed);
-  } catch {
-    return;
-  }
+  try { req = JSON.parse(trimmed); } catch { return; }
   if (req.id === undefined || req.id === null) return;
   try {
     if (req.method === "initialize") {
-      send({
-        jsonrpc: "2.0",
-        id: req.id,
-        result: {
-          protocolVersion: "2024-11-05",
-          capabilities: { tools: {} },
-          serverInfo: { name: "skdatalabs-b2b-mcp", version: "1.4.0" },
-        },
-      });
+      send({ jsonrpc: "2.0", id: req.id, result: { protocolVersion: "2024-11-05", capabilities: { tools: {} }, serverInfo: { name: "skdatalabs-b2b-mcp", version: "1.4.1" } } });
     } else if (req.method === "tools/list") {
       send({ jsonrpc: "2.0", id: req.id, result: { tools: TOOLS } });
     } else if (req.method === "tools/call") {
       const p = req.params || {};
-      const res = await handleToolCall(p.name, p.arguments || {});
-      send({ jsonrpc: "2.0", id: req.id, result: res });
+      send({ jsonrpc: "2.0", id: req.id, result: await handleToolCall(p.name, p.arguments || {}) });
     } else if (req.method === "resources/list") {
       send({ jsonrpc: "2.0", id: req.id, result: { resources: [] } });
     } else if (req.method === "prompts/list") {
@@ -968,10 +915,6 @@ rl.on("line", async (line) => {
       send({ jsonrpc: "2.0", id: req.id, error: { code: -32601, message: `Method not found: ${req.method}` } });
     }
   } catch (err) {
-    send({
-      jsonrpc: "2.0",
-      id: req.id,
-      result: { isError: true, content: [{ type: "text", text: `Error: ${err.message || err}` }] },
-    });
+    send({ jsonrpc: "2.0", id: req.id, result: { isError: true, content: [{ type: "text", text: `Error: ${err.message || err}` }] } });
   }
 });
