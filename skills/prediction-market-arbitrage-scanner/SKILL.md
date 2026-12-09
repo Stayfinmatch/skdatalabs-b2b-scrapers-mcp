@@ -1,24 +1,35 @@
 ---
 name: prediction-market-arbitrage-scanner
-description: Scan real-time cross-venue prediction market arbitrage spreads, implied probabilities, and whale liquidity depth across Polymarket and Kalshi settled via x402 Base Mainnet USDC. Use when an autonomous trading, research, or forecasting agent needs live Polymarket vs Kalshi arbitrage opportunities or event odds.
+description: Scan real-time Polymarket vs Kalshi cross-venue arbitrage spreads, 5m/15m CLOB momentum movers, $500/$2,500 orderbook slippage, and multi-chain EVM/Solana Token RugCheck & Honeypot risk (GoPlus + Honeypot.is + RugCheck.xyz + DexScreener) via Remote MCP or x402 Base Mainnet USDC. Use when an autonomous trading, DeFi, or forecasting agent needs prediction market edge or pre-swap token safety checks.
 ---
 
-# Cross-Venue Prediction Market Arbitrage & Odds Intelligence (Polymarket + Kalshi)
+# Prediction Market Arbitrage (Polymarket + Kalshi) & Multi-Chain Token RugCheck Pro (v2.3.0)
 
-Query live cross-venue prediction market spreads, orderbook depth, and event probabilities between **Polymarket** and **Kalshi** via pay-per-request x402 v2 on Base Mainnet (`eip155:8453` USDC).
+Real-time prediction-market quant execution intelligence and multi-source token security screening attested by Base ERC-8004 Verified Agent `#1234420` (`5.0/5.0` on-chain score).
 
-## When to Use This Skill
-- Detecting risk-adjusted **YES/NO cross-venue price discrepancies** between Polymarket CLOB and Kalshi regulated markets.
-- Feeding live market-implied probabilities into macro, election, crypto, or Fed rate forecasting workflows.
-- Checking liquidity & spread efficiency before sizing an automated prediction-market order.
+## Option A — Zero-Install Remote MCP (`4` Tools over Streamable HTTP)
 
-## Endpoints & Discovery
-- **Gateway Origin:** `https://polymarket-intel-x402.injured187.workers.dev`
-- **Discovery Manifest:** `GET https://polymarket-intel-x402.injured187.workers.dev/.well-known/x402.json` (or `GET https://polymarket-intel-x402.injured187.workers.dev/`)
-- **Payment Protocol:** x402 v2 (`exact` scheme, Base Mainnet USDC `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`)
-- **On-Chain Operator Passport:** Base ERC-8004 Agent `#1234430` (`https://www.8004scan.io/agents/8453/1234430`)
+```json
+{
+  "mcpServers": {
+    "skdatalabs-quant-alpha": {
+      "type": "streamable-http",
+      "url": "https://polymarket-intel-x402.injured187.workers.dev/mcp"
+    }
+  }
+}
+```
 
-## Execution Pattern for Autonomous Buyer Agents
-1. Send an unauthenticated `GET` request to inspect the HTTP `402 Payment Required` header (`PAYMENT-REQUIRED`) and `extensions.bazaar` schema.
-2. Sign an EIP-3009 `TransferWithAuthorization` payload via `@x402/fetch` + `@x402/evm` (or Coinbase AgentKit) and retry with `PAYMENT-SIGNATURE`.
-3. Filter returned opportunities by minimum net spread (`spreadPct >= 1.5`) and minimum venue liquidity before downstream execution.
+### MCP Tools
+1. `check_token_rug_risk` — Multi-chain EVM (`base`, `ethereum`, `arbitrum`, `bsc`, `optimism`, `polygon`) & `solana` token security check returning `SAFE | CAUTION | HIGH_RISK | CRITICAL_HONEYPOT`, buy/sell tax %, holder concentration, LP liquidity, and SHA-256 provenance.
+2. `preview_polymarket_kalshi_arbitrage` — Live cross-venue YES/NO arbitrage spreads between Polymarket CLOB and Kalshi.
+3. `preview_polymarket_alpha_movers` — Intraday 5m/15m/1h probability momentum & volume spikes from 1-minute CLOB candles.
+4. `preview_polymarket_orderbook_slippage` — L2 orderbook wall imbalance & `$500` / `$2,500` USDC fill slippage simulator.
+
+## Option B — Autonomous x402 v2 Base Mainnet USDC Endpoints (`eip155:8453`)
+- **Multi-Chain Token RugCheck Pro (`$0.01 USDC`):** `GET https://polymarket-intel-x402.injured187.workers.dev/v1/crypto/token-risk?address=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913&chain=base`
+  *(Confirmed BaseScan Settlement Proof: `0x830e123ad00dc519ebd7fb79da6cf2e5bf3e97674263c167cd642324c700d3d0`)*
+- **Top #1 Cross-Venue Arbitrage Spread (`$0.005 USDC`):** `GET https://polymarket-intel-x402.injured187.workers.dev/v1/prediction-markets/top-arb`
+- **Polymarket 5m/15m CLOB Alpha Movers (`$0.005 USDC`):** `GET https://polymarket-intel-x402.injured187.workers.dev/v1/polymarket/alpha-movers`
+- **Polymarket L2 Orderbook & Slippage (`$0.005 USDC`):** `GET https://polymarket-intel-x402.injured187.workers.dev/v1/polymarket/orderbook-edge`
+- **Full Polymarket vs Kalshi Arbitrage Scanner (`$0.01 USDC`):** `GET https://polymarket-intel-x402.injured187.workers.dev/v1/prediction-markets/arbitrage`
