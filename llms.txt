@@ -1,51 +1,23 @@
-# SK Data Labs — 38 Official B2B Lead Registries, Enterprise Channel APIs, MCP Server & x402 KYB Gateway
+# SK Data Labs — 38 Official B2B Lead Registries, 8 Clay.com GTM Workbooks, 22-Tool Zero-Key MCP (v1.4.1) & x402 Gateways
 
-> Machine-readable index for AI Assistants, GTM Engineers, Claude/Cursor MCP Agents, Clay.com & n8n.
+> Machine-readable discovery index for AI Agents, GTM Engineers, Clay.com, n8n, Claude Code, Cursor, OpenClaw & Base Mainnet x402.
 
-## Primary Interfaces
-- Apify Storefront (38 Actors): https://apify.com/skdatalabs
-- Official MCP Server (14 Tools, stdio): `npx -y skdatalabs-b2b-mcp` (https://www.npmjs.com/package/skdatalabs-b2b-mcp)
+## 1-Click Clay.com Automated Outbound Workbooks (8 Free Shared Templates)
+- Enterprise Cloud & AI Partners (AWS · IBM · Red Hat): https://app.clay.com/shared-workbook/share_0tpsgz9V4wsqKNXDhxS — 3-Tab Ecosystem Combo (`AWS APN` + `IBM Partner Plus` + `Red Hat OpenShift`) -> Verified Corporate Emails, LinkedIn & Live AI Cold Email Openers
+- US FedRAMP Authorized Cloud Vendors & 3PAO Auditors: https://app.clay.com/shared-workbook/share_0tpsh89jUEGJ2jm7x7s — 950+ FedRAMP Authorized & In-Process Cloud/AI Vendors, Accredited 3PAO Security Assessors & Advisors -> Named Federal POC Emails, Phones & SAM.gov UEIs
+- Venture-Funded Enterprise AI, MLOps & FinOps Vendors ($1M+): https://app.clay.com/shared-workbook/share_0tpshobpxYF8rVM9YEb — 1,000+ Linux Foundation AI & Data, FinOps, PyTorch & Confidential AI Vendors -> Venture Funding ($M/$B), Corporate Emails, GitHub & LinkedIn
+- UK & Germany Regulated High-Ticket B2B (Law · Finance · Audit): https://app.clay.com/shared-workbook/share_0tpsip6poMgYVBDeS4m — 3-Tab Regulated Combo (`UK SRA Law Firms 200k+` + `UK FCA Financial Advisers 28k+` + `Germany WPK Public Auditors 21k+`) -> Direct Partner & Firm Emails
+- Newly Funded US Startups (SEC Form D Daily Filings): https://app.clay.com/shared-workbook/share_0tpq3zrRxpzJ4ReMEdu — Daily US SEC EDGAR Form D Venture & AI/Biotech Filings -> Exact `$ Raised` + Named CEO / Founder & Verified Corporate Emails
+- US SEC Investment Advisers & Family Offices ($100M+ AUM): https://app.clay.com/shared-workbook/share_0tpq4s5ciyCEkJU5QED — 40,000+ SEC Form ADV Registered Investment Advisers & Wealth Managers -> Regulatory AUM ($), CCO / Principal Emails & LinkedIn
+- 420K+ Cybersecurity, Networking & IT MSP Channel: https://app.clay.com/shared-workbook/share_0tpqerepePazJkJdWNP — Multi-Vendor Channel (`Microsoft 374k+` · `Cisco 39.4k` · `Fortinet 10k+` · `Check Point 2.6k`) -> Verified MSSP/MSP Corporate & Exec Emails
+- Enterprise SAP PartnerEdge Cloud ERP & AI Integrators: https://app.clay.com/shared-workbook/share_0tpqf483AAYrhb8Wmc9 — 3,622 SAP PartnerEdge HQ Firms (`15,000+` Regional Offices) -> Certified SAP Consultant Counts, Platinum/Gold Tiers & Corporate Emails
+
+## Primary Agentic, MCP & Web3 x402 Interfaces
+- Remote Streamable-HTTP MCP (KYB + OFAC Gatekeeper + 38 B2B Registries, 18 Tools): https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp
+- Remote Streamable-HTTP MCP (Polymarket/Kalshi Arbitrage + Multi-Chain Token RugCheck, 4 Tools): https://polymarket-intel-x402.injured187.workers.dev/mcp
+- Unified Zero-Key Local Stdio MCP (22 Tools, npm v1.4.1): `npx -y skdatalabs-b2b-mcp` (https://www.npmjs.com/package/skdatalabs-b2b-mcp)
+- Open Agent Skills (`skills.sh` & OpenClaw ClawHub): `npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp`
 - n8n Community Node (38 Registries): `n8n-nodes-skdatalabs` (https://www.npmjs.com/package/n8n-nodes-skdatalabs)
-- Web3 x402 Base USDC KYB API: https://sk-global-kyb-b2b-x402.injured187.workers.dev/llms.txt
-- ERC-8004 Base Mainnet Agent (#1234430): https://www.8004scan.io/agents/8453/1234430
-- Full Architecture Guide: https://medium.com/@stayfin/b2b-lead-generation-official-registries-mcp-n8n-guide-2026-2027-69ede7ca6282
-
-## All 38 Official B2B Lead Scrapers
-- 🇺🇸🌍 US & Global — AWS Partner Network Cloud, AI, Bedrock & Security Partners (10,000+ Global / 3,907 US): https://apify.com/skdatalabs/aws-partner-network-cloud-ai-security-partners-emails-scraper
-- 🇺🇸🌍 US & Global — IBM Partner Plus Cloud, watsonx AI & Cybersecurity MSSP Partners (2,865 Global / 488 MSSPs): https://apify.com/skdatalabs/ibm-partner-plus-cloud-ai-cybersecurity-partners-emails-scraper
-- 🇺🇸🌍 US & Global — Red Hat Certified OpenShift, Kubernetes, Cloud Security & AI ISV Partners (500+ ISVs): https://apify.com/skdatalabs/redhat-certified-openshift-cloud-partners-emails-scraper
-- 🇺🇸 US Federal — FedRAMP Authorized & In-Process Cloud/AI Vendors, 3PAO Auditors & GovCloud Advisors (950+): https://apify.com/skdatalabs/fedramp-cloud-vendors-3pao-auditors-advisors-emails-scraper
-- 🇺🇸🌍 US & Global — Enterprise AI, GenAI, MLOps & FinOps Vendors + Funding ($) (1,000+ Vendors): https://apify.com/skdatalabs/enterprise-ai-mlops-finops-vendors-funding-emails-scraper
-- 🇺🇸🌍 US & Global — Microsoft Cloud, AI, Copilot & Cybersecurity Partners (374k+ / 26.6k+ US): https://apify.com/skdatalabs/microsoft-solutions-partners-cybersecurity-msp-scraper
-- 🇺🇸🌍 US & Global — Cisco Networking, Cloud, AI & Security Partners (39,453 Global / 7,762 US): https://apify.com/skdatalabs/cisco-networking-ai-security-partners-emails-scraper
-- 🇺🇸🌍 US & Global — SAP PartnerEdge Cloud ERP, S/4HANA & Business AI Partners (3,622 Firms / 15k+ Offices): https://apify.com/skdatalabs/sap-partneredge-cloud-erp-ai-partners-emails-scraper
-- 🇺🇸🌍 US & Global — Fortinet Cybersecurity, SASE/SD-WAN & MSSP Partners (10,000+ Ecosystem): https://apify.com/skdatalabs/fortinet-cybersecurity-mssp-partners-emails-scraper
-- 🇺🇸🌍 US & Global — Check Point Cybersecurity, CloudGuard & MSSP Partners (2,667 + Direct Exec Emails): https://apify.com/skdatalabs/checkpoint-cybersecurity-mssp-partners-emails-scraper
-- 🇺🇸 US — Newly Funded Startups, AI/Tech/Biotech & VC/PE Funds (SEC Form D & C + CEO Emails): https://apify.com/skdatalabs/us-newly-funded-startups-sec-form-d-emails-scraper
-- 🇺🇸 US — SEC Investment Advisers, RIAs & Family Offices (40k+ Form ADV): https://apify.com/skdatalabs/us-sec-investment-advisers-ria-scraper
-- 🇨🇭 Switzerland — Licensed Doctors, Dentists & Pharmacies (MedReg / BetReg 115k+): https://apify.com/skdatalabs/switzerland-medreg-doctors-pharmacies-scraper
-- 🇬🇧 UK — Solicitors & Law Firms (SRA Register 200k+): https://apify.com/skdatalabs/uk-solicitors-law-firms-scraper-sra-register
-- 🇬🇧 UK — Pharmacies & Pharmacists (GPhC Register 100k+): https://apify.com/skdatalabs/uk-pharmacies-pharmacists-scraper-gphc-register-100k
-- 🇬🇧 UK — Financial Advisers & Mortgage Brokers (28k+): https://apify.com/skdatalabs/uk-financial-advisers-mortgage-brokers-scraper-vouchedfor
-- 🇬🇧 UK — TrustMark Builders & Tradespeople (14k+): https://apify.com/skdatalabs/uk-trustmark-builders-tradespeople-scraper-15-000-firms
-- 🇬🇧 UK — Estate & Letting Agents (Propertymark): https://apify.com/skdatalabs/uk-estate-agents-propertymark-scraper
-- 🇬🇧 UK — Architects Register (ARB): https://apify.com/skdatalabs/uk-architects-register-arb-scraper
-- 🇬🇧 UK — Therapists & Counsellors (BACP): https://apify.com/skdatalabs/uk-therapists-bacp-directory-scraper
-- 🇮🇪 Ireland — Solicitors & Law Firms (Law Society 12k+): https://apify.com/skdatalabs/ireland-solicitors-law-firms-scraper-law-society-12k
-- 🇩🇪 Germany — Doctors, Dentists & Clinics (530k+): https://apify.com/skdatalabs/germany-doctors-dentists-specialists-scraper-530k
-- 🇩🇪 Germany — Auditors & Audit Firms (WPK 21k+): https://apify.com/skdatalabs/germany-auditors-audit-firms-scraper-wpk-register-21k
-- 🇩🇪 Germany — Lawyers & Law Firms (DAV Bar): https://apify.com/skdatalabs/anwaltauskunft-de-german-lawyers-scraper
-- 🇩🇪 Germany — Certified Tax Advisors (Steuerberater): https://apify.com/skdatalabs/steuerberater-de-scraper
-- 🇦🇹 Austria — Lawyers & Law Firms (ÖRAK Bar 7k+): https://apify.com/skdatalabs/austria-lawyers-law-firms-scraper-orak-bar-register
-- 🇦🇹 Austria — Vienna Doctors & Medical Clinics (14k+): https://apify.com/skdatalabs/austria-vienna-doctors-clinics-scraper-praxisplan-14k
-- 🇦🇹 Austria — Tax Advisors & Auditors (KSW 13k+): https://apify.com/skdatalabs/austria-ksw-tax-advisors-scraper
-- 🇨🇭 Switzerland — Lawyers & Law Firms (SAV/FSA 11k+): https://apify.com/skdatalabs/switzerland-lawyers-law-firms-scraper-sav-fsa-11k
-- 🇨🇭 Switzerland — Doctors & Dentists (Doktor.ch): https://apify.com/skdatalabs/doktor-ch-swiss-doctors-scraper
-- 🇫🇷 France — RGE Solar, Heat Pump & Renovation Installers (60k+): https://apify.com/skdatalabs/france-rge-installers-scraper-solar-heat-pumps-renovation
-- 🇫🇷 France — Certified Accountants (OEC 31k+): https://apify.com/skdatalabs/france-experts-comptables-scraper
-- 🇪🇸 Spain — Insurance Brokers & Agencies (DGSFP 50k+): https://apify.com/skdatalabs/spain-insurance-brokers-agencies-scraper-dgsfp-50k
-- 🇮🇹 Italy — Financial Agents & Credit Brokers (OAM 10k+): https://apify.com/skdatalabs/italy-financial-agents-credit-brokers-scraper-oam-10k
-- 🇳🇱 Netherlands — Lawyers & Law Firms (NOvA Bar): https://apify.com/skdatalabs/netherlands-lawyers-law-firms-scraper-nova-bar
-- 🇨🇦 Canada (ON) — Lawyers & Paralegals (LSO 73k+): https://apify.com/skdatalabs/canada-ontario-lawyers-paralegals-scraper-lso-73k
-- 🇨🇦 Canada (BC) — Lawyers & Law Firms (LSBC 14.5k+): https://apify.com/skdatalabs/canada-bc-lawyers-law-firms-scraper-lsbc-14-5k
-- 🇦🇺 Australia — Registered Tax & BAS Agents (TPB 60k+): https://apify.com/skdatalabs/australia-tax-bas-agents-scraper-tpb-public-register-60k
+- ERC-8004 Verified Base Agents: https://8004scan.io/agents/base/1234430 (#1234430) & https://8004scan.io/agents/base/1234420 (#1234420)
+- Apify Storefront (38 Live Zero-Proxy B2B Scrapers): https://apify.com/skdatalabs
+- Engineering Architecture Guide: https://medium.com/@stayfin/b2b-lead-generation-official-registries-mcp-n8n-guide-2026-2027-69ede7ca6282
