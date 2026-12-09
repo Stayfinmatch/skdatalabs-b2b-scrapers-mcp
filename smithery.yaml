@@ -1,0 +1,14 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      apifyToken:
+        type: string
+        description: Optional Apify API Token for custom multi-thousand-lead crawls. Omit for instant zero-key OFAC Sanctions Gatekeeper, KYB, Token RugCheck, Polymarket Arbitrage & 38-registry B2B leads.
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/server.js'],
+      env: config && config.apifyToken ? { APIFY_TOKEN: config.apifyToken } : {}
+    })
