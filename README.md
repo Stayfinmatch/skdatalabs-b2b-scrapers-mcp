@@ -1,3 +1,16 @@
+<!-- AGENT_SKILLS_START -->
+## Open Agent Skills (`skills.sh` — Claude Code, Cursor, Codex, Windsurf & Gemini CLI)
+
+Install all **3 SK Data Labs Agent Skills** (`institutional-kyb-compliance`, `cloud-and-funded-startups-b2b-leads`, `prediction-market-arbitrage-scanner`) in one command:
+
+```bash
+npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp
+```
+
+- **x402 v2 Service Manifest (`$0.02` Sample Leads, `$0.10` SEC Form D Daily, `$0.10–$0.25` KYB, `$0.50` 38-Registry Batch):** `https://sk-global-kyb-b2b-x402.injured187.workers.dev/.well-known/x402.json`
+- **Cryptographic SHA-256 Provenance & On-Chain Settlement Proofs:** `https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/agent/proof`
+<!-- AGENT_SKILLS_END -->
+
 # US, Global & European B2B Lead Generation Scrapers, MCP Server & Clay / n8n Pipelines (38 Live Registries)
 
 Official open integration hub for **[SK Data Labs](https://apify.com/skdatalabs)** — **38 high-precision, zero-proxy B2B lead generation APIs** built directly on official enterprise partner directories (**Microsoft, Cisco, SAP, Fortinet, Check Point**), **US SEC EDGAR filings (`Form D`, `Form C`, `Form ADV`)**, and **licensed European, Canadian & Australian government registries**.
