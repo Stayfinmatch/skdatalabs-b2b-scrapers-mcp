@@ -13,8 +13,8 @@ Query live cross-venue prediction market spreads, orderbook depth, and event pro
 - Checking liquidity & spread efficiency before sizing an automated prediction-market order.
 
 ## Endpoints & Discovery
-- **Gateway Origin:** `https://polymarket-kalshi-x402.injured187.workers.dev`
-- **Discovery Manifest:** `GET https://polymarket-kalshi-x402.injured187.workers.dev/.well-known/x402.json` (or `GET https://polymarket-kalshi-x402.injured187.workers.dev/`)
+- **Gateway Origin:** `https://polymarket-intel-x402.injured187.workers.dev`
+- **Discovery Manifest:** `GET https://polymarket-intel-x402.injured187.workers.dev/.well-known/x402.json` (or `GET https://polymarket-intel-x402.injured187.workers.dev/`)
 - **Payment Protocol:** x402 v2 (`exact` scheme, Base Mainnet USDC `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`)
 - **On-Chain Operator Passport:** Base ERC-8004 Agent `#1234430` (`https://www.8004scan.io/agents/8453/1234430`)
 
