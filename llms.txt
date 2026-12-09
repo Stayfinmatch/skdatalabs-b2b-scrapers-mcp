@@ -1,23 +1,75 @@
-# SK Data Labs — 38 Official B2B Lead Registries, 8 Clay.com GTM Workbooks, 22-Tool Zero-Key MCP (v1.4.1) & x402 Gateways
+# SK Data Labs — Global Agentic KYB, 41-Registry B2B Leads x402 API & Remote MCP Server
+> Official pay-per-request USDC (Base Mainnet eip155:8453) entity verification & 38-registry B2B lead intelligence gateway + Streamable HTTP Remote MCP Server. Every response includes WebCrypto SHA-256 cryptographic provenance attested by Base ERC-8004 Agent ID #1234430.
 
-> Machine-readable discovery index for AI Agents, GTM Engineers, Clay.com, n8n, Claude Code, Cursor, OpenClaw & Base Mainnet x402.
+## Paid x402 v2 Endpoints (Base Mainnet USDC — Agentic.Market Verified)
+- GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/kyb/gatekeeper ($0.03 USDC): Use when screening a counterparty company, LEI, EU VAT, SIRET, or 0x wallet against official US Treasury OFAC SDN & Consolidated lists + GLEIF Level-2 Direct/Ultimate Parent ownership trees (OFAC 50% Rule). Returns CLEAR | REVIEW | BLOCK + SHA-256 provenance.
+- GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/b2b/sample-leads ($0.02 USDC): Use when testing data quality before bulk purchase. Returns 3 verified B2B leads w/ corporate emails, phones & SHA-256 provenance from any of 41 official registries + upsell link. Params: registry (default aws), country, query.
+- GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/sec/form-d-daily ($0.10 USDC): Use when sourcing newly funded US startups & private funds from official SEC EDGAR Form D filings w/ USD amount raised, CEO/Founder names & verified corporate emails. Params: query, minAmountUsd, limit (1-25).
+- GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/kyb/verify ($0.10 USDC): Use when verifying EU 27-country VAT (VIES), French SIRET/SIREN & directors (INSEE/INPI), Global LEI (GLEIF 2.7M entities), or US SEC EDGAR company status. Params: vat, siret, lei, query, country.
+- GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/b2b/partners ($0.15 USDC): Use when querying live 20-company batches from Microsoft Cloud/AI/Cybersecurity Partners (374,780+ global) or French Enterprise Register (15M+ firms). Params: source (microsoft|france), country, query, limit.
+- GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/kyb/full-report ($0.25 USDC): Use when running 4-registry institutional KYB due diligence (GLEIF + EU VIES + France INSEE + US SEC EDGAR) with a 0-100 KYB Trust Score. Params: query (required), vat, siret, lei, country.
+- GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/b2b/leads ($0.50 USDC): Use when pulling instant (<1s) batches of up to 50 enriched B2B companies (verified corporate/exec emails, direct phones, websites & LinkedIn URLs) across all 41 official registries. Params: registry (e.g. aws, ibm, redhat, fedramp, ai_finops, cisco, microsoft, sap, fortinet, checkpoint, sec-form-d, sec-ria, uk-sra, de-doctors, ch-sav, fr-rge), country, query, limit (1-50), requireEmail (true|false), mode (fast|live).
+
+## Remote MCP, Trust Proofs & Free Discovery Endpoints
+- POST https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp (Streamable HTTP Remote MCP Server — 18 KYB & B2B Lead Tools for Agentic.Market, Claude, Cursor, Smithery, Glama & n8n)
+- GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/.well-known/x402.json (Machine-readable x402 v2 pricing & Bazaar schema manifest)
+- GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/.well-known/agent-registration.json (Bidirectional ERC-8004 Passport #1234430 on Base Mainnet)
+- GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/agent/proof (On-chain BaseScan settlement proofs & SHA-256 provenance attestation)
+- GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/b2b/registries (Free JSON catalog of all 38 B2B registries & aliases)
+- GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/openapi.json (OpenAPI 3.1.0 spec)
+- Local stdio MCP package: npx -y skdatalabs-b2b-mcp (io.github.Stayfinmatch/skdatalabs-b2b-mcp)
+- Open Agent Skills: npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp
+- Bulk B2B Scrapers Storefront: https://apify.com/skdatalabs
 
 ## 1-Click Clay.com Automated Outbound Workbooks (8 Free Shared Templates)
-- Enterprise Cloud & AI Partners (AWS · IBM · Red Hat): https://app.clay.com/shared-workbook/share_0tpsgz9V4wsqKNXDhxS — 3-Tab Ecosystem Combo (`AWS APN` + `IBM Partner Plus` + `Red Hat OpenShift`) -> Verified Corporate Emails, LinkedIn & Live AI Cold Email Openers
-- US FedRAMP Authorized Cloud Vendors & 3PAO Auditors: https://app.clay.com/shared-workbook/share_0tpsh89jUEGJ2jm7x7s — 950+ FedRAMP Authorized & In-Process Cloud/AI Vendors, Accredited 3PAO Security Assessors & Advisors -> Named Federal POC Emails, Phones & SAM.gov UEIs
-- Venture-Funded Enterprise AI, MLOps & FinOps Vendors ($1M+): https://app.clay.com/shared-workbook/share_0tpshobpxYF8rVM9YEb — 1,000+ Linux Foundation AI & Data, FinOps, PyTorch & Confidential AI Vendors -> Venture Funding ($M/$B), Corporate Emails, GitHub & LinkedIn
-- UK & Germany Regulated High-Ticket B2B (Law · Finance · Audit): https://app.clay.com/shared-workbook/share_0tpsip6poMgYVBDeS4m — 3-Tab Regulated Combo (`UK SRA Law Firms 200k+` + `UK FCA Financial Advisers 28k+` + `Germany WPK Public Auditors 21k+`) -> Direct Partner & Firm Emails
-- Newly Funded US Startups (SEC Form D Daily Filings): https://app.clay.com/shared-workbook/share_0tpq3zrRxpzJ4ReMEdu — Daily US SEC EDGAR Form D Venture & AI/Biotech Filings -> Exact `$ Raised` + Named CEO / Founder & Verified Corporate Emails
-- US SEC Investment Advisers & Family Offices ($100M+ AUM): https://app.clay.com/shared-workbook/share_0tpq4s5ciyCEkJU5QED — 40,000+ SEC Form ADV Registered Investment Advisers & Wealth Managers -> Regulatory AUM ($), CCO / Principal Emails & LinkedIn
-- 420K+ Cybersecurity, Networking & IT MSP Channel: https://app.clay.com/shared-workbook/share_0tpqerepePazJkJdWNP — Multi-Vendor Channel (`Microsoft 374k+` · `Cisco 39.4k` · `Fortinet 10k+` · `Check Point 2.6k`) -> Verified MSSP/MSP Corporate & Exec Emails
-- Enterprise SAP PartnerEdge Cloud ERP & AI Integrators: https://app.clay.com/shared-workbook/share_0tpqf483AAYrhb8Wmc9 — 3,622 SAP PartnerEdge HQ Firms (`15,000+` Regional Offices) -> Certified SAP Consultant Counts, Platinum/Gold Tiers & Corporate Emails
+- Enterprise Cloud & AI Partners (AWS · IBM · Red Hat -> Emails & AI Openers): https://app.clay.com/shared-workbook/share_0tpsgz9V4wsqKNXDhxS
+- US FedRAMP Cloud Vendors, 3PAO Auditors & Advisors (-> Federal POC Emails): https://app.clay.com/shared-workbook/share_0tpsh89jUEGJ2jm7x7s
+- Venture-Funded Enterprise AI, MLOps & FinOps Vendors ($1M+ Raised -> Emails): https://app.clay.com/shared-workbook/share_0tpshobpxYF8rVM9YEb
+- UK & Germany Regulated High-Ticket B2B (Law · Finance · Audit -> Direct Emails): https://app.clay.com/shared-workbook/share_0tpsip6poMgYVBDeS4m
+- US Newly Funded Startups (SEC Form D -> $ Raised + CEO Emails): https://app.clay.com/shared-workbook/share_0tpq3zrRxpzJ4ReMEdu
+- US SEC Investment Advisers & Family Offices ($100M+ AUM -> Decision Makers): https://app.clay.com/shared-workbook/share_0tpq4s5ciyCEkJU5QED
+- 420K+ Cybersecurity & IT MSP Channel (Microsoft · Cisco · Fortinet · Check Point): https://app.clay.com/shared-workbook/share_0tpqerepePazJkJdWNP
+- SAP PartnerEdge Cloud ERP & Business AI Integrators (15K+ Global Offices): https://app.clay.com/shared-workbook/share_0tpqf483AAYrhb8Wmc9
 
-## Primary Agentic, MCP & Web3 x402 Interfaces
-- Remote Streamable-HTTP MCP (KYB + OFAC Gatekeeper + 38 B2B Registries, 18 Tools): https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp
-- Remote Streamable-HTTP MCP (Polymarket/Kalshi Arbitrage + Multi-Chain Token RugCheck, 4 Tools): https://polymarket-intel-x402.injured187.workers.dev/mcp
-- Unified Zero-Key Local Stdio MCP (22 Tools, npm v1.4.1): `npx -y skdatalabs-b2b-mcp` (https://www.npmjs.com/package/skdatalabs-b2b-mcp)
-- Open Agent Skills (`skills.sh` & OpenClaw ClawHub): `npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp`
-- n8n Community Node (38 Registries): `n8n-nodes-skdatalabs` (https://www.npmjs.com/package/n8n-nodes-skdatalabs)
-- ERC-8004 Verified Base Agents: https://8004scan.io/agents/base/1234430 (#1234430) & https://8004scan.io/agents/base/1234420 (#1234420)
-- Apify Storefront (38 Live Zero-Proxy B2B Scrapers): https://apify.com/skdatalabs
-- Engineering Architecture Guide: https://medium.com/@stayfin/b2b-lead-generation-official-registries-mcp-n8n-guide-2026-2027-69ede7ca6282
+## All 41 Supported B2B Registry Aliases for /v1/b2b/sample-leads, /v1/b2b/leads & /mcp
+- aws (US & Global — AWS Partner Network Cloud, AI, Bedrock & Security Partners (10,000+ Global / 3,907 US))
+- ibm (US & Global — IBM Partner Plus Cloud, watsonx AI & Cybersecurity MSSP Partners (2,865 Global / 488 MSSPs))
+- redhat (Global — Red Hat Certified OpenShift, Kubernetes, Cloud Security & AI ISV Partners (500+ ISVs))
+- fedramp (US Federal — FedRAMP Authorized & In-Process Cloud/AI Vendors, 3PAO Auditors & Advisors (950+))
+- ai_finops (Global — Enterprise AI, GenAI, MLOps & FinOps Cloud Vendors + Funding ($) (1,000+ Vendors))
+- microsoft (US & Global — Microsoft Cloud, AI, Copilot & Cybersecurity Partners (374,780+ Global / 26,630+ US))
+- cisco (US & Global — Cisco Networking, Cloud, AI & Security Partners (39,453 Global / 7,762 US))
+- sap (US & Global — SAP PartnerEdge Cloud ERP, S/4HANA & Business AI Partners (3,622 Firms / 15,000+ Offices))
+- fortinet (US & Global — Fortinet Cybersecurity, SASE/SD-WAN & MSSP Partners (10,000+ Ecosystem))
+- checkpoint (US & Global — Check Point Cybersecurity, CloudGuard & MSSP Partners (2,667 + Direct Exec Emails))
+- sec-form-d (US — Newly Funded Startups, AI/Tech/Biotech & VC/PE Funds (SEC Form D & C + CEO Emails))
+- sec-ria (US — SEC Registered Investment Advisers (RIAs), Family Offices & Wealth Managers (40,000+ Form ADV))
+- ch-medreg (Switzerland — Licensed Doctors, Dentists & Pharmacies (MedReg / BetReg 115,000+))
+- uk-sra (UK — Solicitors & Law Firms (SRA Official Register 200,000+))
+- uk-gphc (UK — Pharmacies & Pharmacists (GPhC Official Register 100,000+))
+- uk-ifa (UK — FCA-Vetted Financial Advisers & Mortgage Brokers (28,000+))
+- uk-trustmark (UK — Government-Endorsed TrustMark Builders & Contractors (14,000+))
+- uk-propertymark (UK — Accredited Estate & Letting Agencies (Propertymark))
+- uk-arb (UK — Official Architects Register (ARB))
+- uk-bacp (UK — Accredited Therapists & Counselling Practices (BACP))
+- ie-law (Ireland — Solicitors & Law Firms (Law Society of Ireland 12,000+))
+- de-doctors (Germany — Doctors, Dentists, Clinics & Specialists (530,000+))
+- de-wpk (Germany — Public Auditors & Audit Firms (WPK Official Register 21,000+))
+- de-lawyers (Germany — Licensed Lawyers & Law Firms (DAV Bar Association))
+- de-tax (Germany — Certified Tax Advisors (Steuerberater Directory))
+- at-orak (Austria — Lawyers & Law Firms (ÖRAK Official Bar Register 7,000+))
+- at-doctors (Austria — Vienna Doctors & Medical Clinics (Praxisplan 14,000+))
+- at-ksw (Austria — Tax Advisors & Auditors (KSW Official Register 13,000+))
+- ch-sav (Switzerland — Lawyers & Law Firms (SAV/FSA Bar Register 11,000+))
+- ch-doktor (Switzerland — Medical Practices, Doctors & Dentists (Doktor.ch))
+- fr-rge (France — Government-Certified RGE Solar, Heat Pump & HVAC Contractors (60,000+))
+- fr-oec (France — Certified Public Accountants & Accounting Firms (OEC 31,000+))
+- es-insurance (Spain — Licensed Insurance Brokers & Agencies (DGSFP Register 50,000+))
+- it-oam (Italy — Financial Agents & Credit Brokers w/ PEC Emails (OAM Register 10,000+))
+- nl-nova (Netherlands — Licensed Lawyers & Law Firms (NOvA Bar Register))
+- ca-lso (Canada (Ontario) — Lawyers & Paralegals (Law Society of Ontario 73,000+))
+- ca-lsbc (Canada (BC) — Lawyers & Law Firms (Law Society of BC 14,500+))
+- au-tpb (Australia — Registered Tax & BAS Agents (Australian Gov TPB Register 60,000+))
+- us-new-businesses (US Multi-State (8 States · 9 Socrata Portals) — Newly Registered LLCs, Officers & KYB Verdict (15M+ Entities · 45,000+/mo New))
+- us-govcon-winners (US Federal (All 50 States & DC) — Prime Contract Award Winners ($779B/yr · 150,000+ Contractors · 12,000+/mo New Wins))
+- us-fmcsa-carriers (US Logistics (All 50 States & DC) — FMCSA Trucking Fleets, Freight Brokers & New USDOT Leads (4.54M Entities · 30,000+/mo New))
