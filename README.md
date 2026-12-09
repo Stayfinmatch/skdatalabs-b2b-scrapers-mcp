@@ -1,14 +1,31 @@
 <!-- AGENT_SKILLS_START -->
-## Open Agent Skills (`skills.sh` — Claude Code, Cursor, Codex, Windsurf & Gemini CLI)
+## Remote MCP (`22` Zero-Key Tools), Open Agent Skills (`skills.sh`) & x402 v2 Gateways (`v2.3.1`)
 
-Install all **3 SK Data Labs Agent Skills** (`institutional-kyb-compliance`, `cloud-and-funded-startups-b2b-leads`, `prediction-market-arbitrage-scanner`) in one command:
+Connect **Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, or n8n** with zero API keys:
 
 ```bash
+# Option 1 — Remote Streamable-HTTP MCP (Zero Install):
+claude mcp add --transport http skdatalabs-kyb-b2b https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp
+claude mcp add --transport http skdatalabs-quant https://polymarket-intel-x402.injured187.workers.dev/mcp
+
+# Option 2 — Local Zero-Key Unified 22-Tool Stdio MCP (npm v1.4.0):
+npx -y skdatalabs-b2b-mcp
+
+# Option 3 — Install All 3 Open Agent Skills (skills.sh):
 npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp
 ```
 
-- **x402 v2 Service Manifest (`$0.02` Sample Leads, `$0.10` SEC Form D Daily, `$0.10–$0.25` KYB, `$0.50` 38-Registry Batch):** `https://sk-global-kyb-b2b-x402.injured187.workers.dev/.well-known/x402.json`
-- **Cryptographic SHA-256 Provenance & On-Chain Settlement Proofs:** `https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/agent/proof`
+### Live x402 v2 Base Mainnet USDC Gateways (WebCrypto SHA-256 `_provenance` + ERC-8004 Verified)
+- **Agent `#1234430` — Global KYB, OFAC Sanctions Gatekeeper & 38 B2B Registries (`https://sk-global-kyb-b2b-x402.injured187.workers.dev`):**
+  - `GET /v1/kyb/gatekeeper` (`$0.03 USDC`) — Official US OFAC SDN + Non-SDN + Trade.gov CSL (`26,307+` entities & `127` crypto wallets) + GLEIF Level-2 Direct/Ultimate Parent ownership tree (`CLEAR | REVIEW | BLOCK`)
+  - `GET /v1/b2b/sample-leads` (`$0.02 USDC`) — 3 verified B2B leads w/ emails & phones across any of 38 official registries
+  - `GET /v1/sec/form-d-daily` (`$0.10 USDC`) — Daily newly funded US startups (SEC Form D) w/ CEO/Founder emails
+  - `GET /v1/kyb/verify` (`$0.10 USDC`) & `GET /v1/kyb/full-report` (`$0.25 USDC`) — EU VIES VAT, France INSEE, GLEIF LEI & US SEC EDGAR
+  - `GET /v1/b2b/leads` (`$0.50 USDC`) — 50-lead enriched B2B batch (`$0.01/lead`)
+- **Agent `#1234420` — Polymarket/Kalshi Arbitrage & Multi-Chain Token RugCheck Pro (`https://polymarket-intel-x402.injured187.workers.dev`):**
+  - `GET /v1/crypto/token-risk` (`$0.01 USDC`) — Multi-chain EVM & Solana Token RugCheck & Honeypot verdict (GoPlus + Honeypot.is + RugCheck.xyz + DexScreener)
+  - `GET /v1/prediction-markets/top-arb` (`$0.005 USDC`) & `GET /v1/prediction-markets/arbitrage` (`$0.01 USDC`) — Live Polymarket vs Kalshi spreads
+  - `GET /v1/polymarket/alpha-movers` (`$0.005 USDC`) & `GET /v1/polymarket/orderbook-edge` (`$0.005 USDC`) — 5m/15m CLOB momentum & L2 slippage
 <!-- AGENT_SKILLS_END -->
 
 # US, Global & European B2B Lead Generation Scrapers, MCP Server & Clay / n8n Pipelines (38 Live Registries)
