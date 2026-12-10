@@ -38,7 +38,7 @@ const OFFERING_BY_ID = {
   "01a24728-6b35-7637-86bf-30a4a5c17b0f": { name: "polymarket_kalshi_arbitrage", price: "0.10" },
 };
 
-const ACP_SELLER_VERSION = "2.3.1";
+const ACP_SELLER_VERSION = "2.4.0";
 const ERC8004_REGISTRY = "eip155:8453:0x8004A169FB4a3325136EB29fA0ceB6D2e539a432";
 const KYB_X402_ORIGIN = "https://sk-global-kyb-b2b-x402.injured187.workers.dev";
 const POLY_X402_ORIGIN = "https://polymarket-intel-x402.injured187.workers.dev";
@@ -127,6 +127,8 @@ const B2B_38_REGISTRIES = {
   "us-govcon-winners": { name: "US Federal (All 50 States & DC) — Prime Contract Award Winners ($779B/yr · 150,000+ Contractors · 12,000+/mo New Wins)", actor: "us-federal-contract-award-winners-govcon-emails-scraper" },
   us_fmcsa_carriers: { name: "US Logistics (All 50 States & DC) — FMCSA Trucking Fleets, Freight Brokers & New USDOT Leads (4.54M Entities · 30,000+/mo New)", actor: "us-fmcsa-trucking-fleets-freight-brokers-emails-scraper" },
   "us-fmcsa-carriers": { name: "US Logistics (All 50 States & DC) — FMCSA Trucking Fleets, Freight Brokers & New USDOT Leads (4.54M Entities · 30,000+/mo New)", actor: "us-fmcsa-trucking-fleets-freight-brokers-emails-scraper" },
+  us_healthcare_npi: { name: "US Healthcare (All 50 States & DC) — Clinics, Group Practices & Doctors (7M+ CMS NPPES NPI · HHS OIG Exclusion KYB & Emails)", actor: "us-healthcare-clinics-doctors-npi-oig-emails-scraper" },
+  "us-healthcare-npi": { name: "US Healthcare (All 50 States & DC) — Clinics, Group Practices & Doctors (7M+ CMS NPPES NPI · HHS OIG Exclusion KYB & Emails)", actor: "us-healthcare-clinics-doctors-npi-oig-emails-scraper" },
 };
 
 function attachProvenance(payload, offeringName, sourceName, agentId = 1234430) {
@@ -1454,6 +1456,7 @@ async function ensureCloudAuthAndSigner() {
     if (who && (who.id || who.walletAddress)) authed = true;
   } catch {}
 
+  let didFreshAuthOrSigner = false;
   if (!authed) {
     daemonState = "awaiting_oauth_click";
     const startAuth = await runAcpCli(["configure", "start"]);
@@ -1463,6 +1466,7 @@ async function ensureCloudAuthAndSigner() {
     console.log("========================================================\n");
     await runAcpCli(["configure", "complete", "--request-id", startAuth.requestId, "--wait", "--timeout", "300"], 315000);
     await runAcpCli(["agent", "use", "--agent-id", AGENT_ID]);
+    didFreshAuthOrSigner = true;
   }
 
   // Probe if signer works (sign a dummy message on Base)
@@ -1486,8 +1490,10 @@ async function ensureCloudAuthAndSigner() {
       "--public-key", startSig.publicKey,
       "--wait", "--timeout", "300",
     ], 315000);
+    didFreshAuthOrSigner = true;
+  }
 
-    // Export base64 bundle so user can paste ACP_PERSIST_B64 into Render env vars
+  if (didFreshAuthOrSigner) {
     try {
       const dirsToPack = [".config", ".local"].filter((d) => fs.existsSync(path.join(home, d)));
       if (dirsToPack.length > 0) {
