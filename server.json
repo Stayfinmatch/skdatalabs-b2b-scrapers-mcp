@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
-  "title": "SK Data Labs \u2014 KYB, OFAC, 38 B2B Registries & Quant MCP",
-  "description": "22-tool KYB, OFAC Sanctions, 38 B2B Lead Registries, Polymarket Arbitrage & Token RugCheck MCP.",
-  "version": "1.4.1",
+  "title": "SKVerity & SKArbitra \u2014 KYB, B2B & Arbitrage (30 Tools)",
+  "description": "30-tool Global KYB, IBAN Risk, Hyperliquid HIP-3, 42 B2B Registries & Venue Arbitrage MCP.",
+  "version": "1.6.0",
   "websiteUrl": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
   "repository": {
     "url": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
@@ -13,14 +13,14 @@
     {
       "registryType": "npm",
       "identifier": "skdatalabs-b2b-mcp",
-      "version": "1.4.1",
+      "version": "1.6.0",
       "transport": {
         "type": "stdio"
       },
       "environmentVariables": [
         {
           "name": "APIFY_TOKEN",
-          "description": "Optional Apify Personal API Token for custom multi-thousand-lead crawls. Omit for instant zero-key OFAC Sanctions Gatekeeper, KYB, Token RugCheck, Polymarket Arbitrage & 38-registry warmed B2B leads.",
+          "description": "Optional Apify API Token for custom multi-thousand-lead crawls. Omit for instant zero-key KYB, IBAN Risk, Hyperliquid HIP-3, NPI Healthcare, OFAC Gatekeeper, Company Research Pack, Venue Arbitrage & 42 warmed B2B registries.",
           "isRequired": false,
           "isSecret": true,
           "format": "string"
@@ -35,7 +35,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional 'Bearer apify_api_...' token for live custom crawls. Omit for free KYB, OFAC Sanctions Gatekeeper & warmed 38-registry B2B leads.",
+          "description": "Optional 'Bearer apify_api_...' token for custom crawls. Omit for zero-key SKVerity KYB, IBAN Risk, Hyperliquid HIP-3, NPI & 42 warmed B2B registries.",
           "isRequired": false,
           "isSecret": true
         }
