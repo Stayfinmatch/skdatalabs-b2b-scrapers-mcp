@@ -24,3 +24,13 @@ npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp
 - **Supplier Invoice & IBAN MOD-97 Risk Gate (`/v1/kyb/invoice-risk`, `$0.05` / `check_supplier_invoice_risk`)**: ISO 13616 IBAN checksum + EU VIES/GLEIF domicile mismatch detection + OFAC SDN (`PASS | REVIEW | BLOCK`).
 - **US Healthcare Clinics & Doctors 7M+ NPI & OIG (`/v1/kyb/us-healthcare-npi`, `$0.05` / `verify_or_search_us_healthcare_npi` + Apify Actor `#42`)**: 7M+ CMS NPPES providers across all 50 US states & DC + Authorized Officials, licenses & OIG compliance.
 - **All-in-One 5-Source Company Research Dossier (`/v1/research/company-pack`, `$0.18` / `get_company_research_pack`)**: Replaces 5 sequential calls (saving 56% vs `$0.41` unbundled) in `<1.5s`.
+
+
+## Wave 4 Flagship Fresh-Signal & Regulatory Actors (Batch-Array MCP Ready)
+
+- **[US Commercial Building, Solar & HVAC Permits + Contractor Emails](https://apify.com/skdatalabs/us-commercial-building-permits-leads)** (`skdatalabs/us-commercial-building-permits-leads`) — Fresh `$100K+` commercial construction, solar PV/battery, EV-charging & HVAC permits across NYC, Chicago, Seattle, Austin, LA & SF enriched with verified General Contractor websites, `estimating@` / `bids@` / `info@` emails, phones & LinkedIn.
+  - Hosted MCP: `https://mcp.apify.com/?actors=skdatalabs/us-commercial-building-permits-leads`
+  - Sample Dataset: `https://huggingface.co/datasets/SkDataLabs/us-commercial-building-permits-leads`
+- **[FDA 510(k) MedTech Clearances, US Importers & KYB Emails](https://apify.com/skdatalabs/fda-510k-medtech-clearances-kyb)** (`skdatalabs/fda-510k-medtech-clearances-kyb`) — Newly cleared US FDA 510(k) medical devices, US Initial Importers, Foreign Exporters (`DE`, `CH`, `IL`, `JP`) & Contract Manufacturers stitched with FEI IDs, GLEIF/OFAC KYB verdicts, mandatory 21 CFR 807.40 US-Agent emails & corporate contacts.
+  - Hosted MCP: `https://mcp.apify.com/?actors=skdatalabs/fda-510k-medtech-clearances-kyb`
+  - Sample Dataset: `https://huggingface.co/datasets/SkDataLabs/fda-510k-medtech-clearances-kyb`
