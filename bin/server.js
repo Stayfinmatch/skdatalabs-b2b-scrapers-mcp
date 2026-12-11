@@ -72,7 +72,7 @@ rl.on("line", async (line) => {
         result: {
           protocolVersion: (req.params && req.params.protocolVersion) || "2025-06-18",
           capabilities: { tools: { listChanged: false } },
-          serverInfo: { name: "skdatalabs-b2b-mcp", version: "1.6.0" }
+          serverInfo: { name: "skdatalabs-b2b-mcp", version: "1.6.1" }
         }
       });
     } else if (req.method === "tools/list") {
