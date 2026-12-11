@@ -1,14 +1,14 @@
 # SK Data Labs — `SKVerity` & `SKArbitra` (`30` Zero-Key MCP Tools · `42` Official Registries · `20` x402 USDC Routes)
 
 Institutional B2B Compliance, Verified Registry Intelligence & Cross-Venue Arbitrage across two Base ERC-8004 Verified Agents:
-- **`SKVerity — Global KYB & B2B` (`#1234430` · `v2.6.0`)**: `https://sk-global-kyb-b2b-x402.injured187.workers.dev` (`25` Remote MCP tools, `14` x402 routes, `42` B2B registries)
+- **`SKVerity — Global KYB & B2B` (`#1234430` · `v2.6.0`)**: `https://api.skdatalabs.com` (`25` Remote MCP tools, `14` x402 routes, `42` B2B registries)
 - **`SKArbitra — Venue Arbitrage` (`#1234420` · `v2.4.0`)**: `https://polymarket-intel-x402.injured187.workers.dev` (`5` Remote MCP tools, `6` x402 routes)
 
 ## Connect in 10 Seconds (Zero API Keys Required)
 
 ```bash
 # Option 1 — Remote Streamable-HTTP MCP (Zero Install):
-claude mcp add --transport http skverity https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp
+claude mcp add --transport http skverity https://api.skdatalabs.com/mcp
 claude mcp add --transport http skarbitra https://polymarket-intel-x402.injured187.workers.dev/mcp
 
 # Option 2 — Local 30-Tool Combined Stdio MCP (npm v1.6.0):
