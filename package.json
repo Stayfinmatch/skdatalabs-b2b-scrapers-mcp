@@ -1,6 +1,6 @@
 {
   "name": "skdatalabs-b2b-mcp",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "mcpName": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
   "description": "Zero-dependency 30-tool MCP server by SK Data Labs combining SKVerity (Global KYB, Supplier Invoice & IBAN MOD-97 Risk, Hyperliquid HIP-3 Perp/Builder/Wallet KYB + SEC/GLEIF, US Healthcare 7M+ CMS NPPES NPI & OIG, All-in-One Company Research Pack, OFAC Gatekeeper & 42 official B2B lead registries) and SKArbitra (Polymarket vs Kalshi Arbitrage, Hyperliquid HIP-3 Cross-Builder Price & Funding Arbitrage & Multi-Chain Token RugCheck Pro). Works out-of-the-box with zero API keys.",
   "keywords": [
