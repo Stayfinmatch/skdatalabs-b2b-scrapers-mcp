@@ -11,7 +11,7 @@ Institutional B2B Compliance, Verified Registry Intelligence & Cross-Venue Arbit
 claude mcp add --transport http skverity https://api.skdatalabs.com/mcp
 claude mcp add --transport http skarbitra https://polymarket-intel-x402.injured187.workers.dev/mcp
 
-# Option 2 — Local 30-Tool Combined Stdio MCP (npm v1.6.0):
+# Option 2 — Local 30-Tool Combined Stdio MCP (npm v1.6.1):
 npx -y skdatalabs-b2b-mcp
 
 # Option 3 — Install All 8 Open Agent Skills (skills.sh):
