@@ -40,7 +40,7 @@ const OFFERING_BY_ID = {
 
 const ACP_SELLER_VERSION = "2.4.0";
 const ERC8004_REGISTRY = "eip155:8453:0x8004A169FB4a3325136EB29fA0ceB6D2e539a432";
-const KYB_X402_ORIGIN = "https://sk-global-kyb-b2b-x402.injured187.workers.dev";
+const KYB_X402_ORIGIN = "https://api.skdatalabs.com";
 const POLY_X402_ORIGIN = "https://polymarket-intel-x402.injured187.workers.dev";
 
 const OFFERING_PRICE_BY_NAME = {
