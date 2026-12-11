@@ -10,9 +10,9 @@ Powered by **SK Data Labs** across two Base ERC-8004 Verified Agents:
 - **`SKArbitra — Venue Arbitrage` (`#1234420`)**: Live cross-builder HIP-3 mark-price dispersion, delta-neutral annualized funding rate carry, and streaming OI-cap squeeze alerts.
 
 ## 1. Pre-Trade HIP-3 Market, Builder & Counterparty Wallet KYB (`SKVerity`)
-- **Remote MCP (`0` keys):** `https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp` -> tool `verify_hyperliquid_hip3_compliance` (`symbol`: `"xyz:NVDA"` or `"NVDA"`, optional `wallet`: `"0x..."`)
+- **Remote MCP (`0` keys):** `https://api.skdatalabs.com/mcp` -> tool `verify_hyperliquid_hip3_compliance` (`symbol`: `"xyz:NVDA"` or `"NVDA"`, optional `wallet`: `"0x..."`)
 - **Local Stdio MCP:** `npx -y skdatalabs-b2b-mcp`
-- **x402 Base Mainnet USDC (`$0.05`):** `GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/kyb/hyperliquid-hip3?symbol=NVDA`
+- **x402 Base Mainnet USDC (`$0.05`):** `GET https://api.skdatalabs.com/v1/kyb/hyperliquid-hip3?symbol=NVDA`
 
 ## 2. Cross-Builder HIP-3 Price & Funding Arbitrage Scan (`SKArbitra`)
 - **Remote MCP (`0` keys):** `https://polymarket-intel-x402.injured187.workers.dev/mcp` -> tool `scan_hyperliquid_hip3_arbitrage` (optional `query`: `"NVDA"`, `limit`: `10`)
