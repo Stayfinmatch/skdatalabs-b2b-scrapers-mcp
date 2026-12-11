@@ -5,6 +5,6 @@ description: "Verify US medical clinics, hospitals, dental groups, and doctors a
 
 # US Healthcare Clinics & Doctors — 7M+ NPI & OIG Compliance (`SKVerity v2.6.1`)
 
-- **Remote MCP (`0` keys):** `https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp` -> tool `verify_or_search_us_healthcare_npi`
-- **x402 Base Mainnet USDC (`$0.05`):** `GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/kyb/us-healthcare-npi?state=TX&specialty=Clinic/Center&providerType=NPI-2&limit=10`
+- **Remote MCP (`0` keys):** `https://api.skdatalabs.com/mcp` -> tool `verify_or_search_us_healthcare_npi`
+- **x402 Base Mainnet USDC (`$0.05`):** `GET https://api.skdatalabs.com/v1/kyb/us-healthcare-npi?state=TX&specialty=Clinic/Center&providerType=NPI-2&limit=10`
 - **Bulk Clinic Verified Emails & Full 80,000-Entity HHS OIG LEIE Crawl (Apify Actor `#42`):** `https://apify.com/skdatalabs/us-healthcare-clinics-doctors-npi-oig-emails-scraper`
