@@ -8,7 +8,7 @@
 - US Healthcare Clinics & Doctors 7M+ CMS NPPES NPI & Compliance ($0.05): `GET https://api.skdatalabs.com/v1/kyb/us-healthcare-npi` -> 10-digit NPI, Authorized Officials, licenses & verdict
 - Continuous `since_hours` Delta Monitors ($0.05–$0.06): `/v1/kyb/us-new-businesses`, `/v1/kyb/usdot-carrier`, `/v1/b2b/federal-award-winners`
 - All-in-One 5-Source Parallel Company Research Dossier ($0.18 — saves 56% vs 5 separate calls): `GET https://api.skdatalabs.com/v1/research/company-pack`
-- Verified B2B Decision-Maker Leads Across 42 Official Registries: `/v1/b2b/sample-leads` ($0.02 for 3 leads) -> `/v1/b2b/leads` ($0.50 for up to 50 leads = $0.01/lead)
+- Verified B2B Decision-Maker Leads Across 44 Official Registries: `/v1/b2b/sample-leads` ($0.02 for 3 leads) -> `/v1/b2b/leads` ($0.50 for up to 50 leads = $0.01/lead)
 
 ## All 14 Paid x402 v2 Endpoints (Base Mainnet USDC)
 - GET https://api.skdatalabs.com/v1/kyb/hyperliquid-hip3 ($0.05 USDC): WHEN TO CALL: Use BEFORE trading a Hyperliquid HIP-3 TradFi/Pre-IPO perpetual (e.g. xyz:NVDA, flx:TSLA, vntl:SPACEX) or interacting with a Hyperliquid 0x wallet. SOURCES: Live Hyperliquid Info API (perpDexs + metaAndAssetCtxs + clearinghouseState) + US Treasury OFAC SDN (26,340+ entities & 127 crypto wallets) + US SEC EDGAR (10-K / Form D) + Global GLEIF LEI. RETURNS: Deterministic verdict (PASS | REVIEW | BLOCK), hip3RiskScore (0-100), builder deployer/oracle OFAC check, streamingOiCap utilization %, effectiveFeeMultiplier, SEC/GLEIF corporate truth, wallet margin health & SHA-256 citation.
@@ -34,7 +34,7 @@
 - GET https://api.skdatalabs.com/.well-known/agent-registration.json (ERC-8004 Passport #1234430)
 - GET https://api.skdatalabs.com/.well-known/agent-card.json (Google A2A AgentCard)
 - GET https://api.skdatalabs.com/v1/agent/proof (BaseScan settlement proofs & SHA-256 provenance spec)
-- GET https://api.skdatalabs.com/v1/b2b/registries (Free JSON catalog of all 42 B2B registries)
+- GET https://api.skdatalabs.com/v1/b2b/registries (Free JSON catalog of all 44 B2B registries)
 - GET https://api.skdatalabs.com/openapi.json (Full dynamic OpenAPI 3.1.0 specification)
 
 ## All 42 Supported Official B2B Registry Aliases
@@ -80,3 +80,13 @@
 - us-govcon-winners (US Federal (All 50 States & DC) — Prime Contract Award Winners ($779B/yr · 150,000+ Contractors · 12,000+/mo New Wins))
 - us-fmcsa-carriers (US Logistics (All 50 States & DC) — FMCSA Trucking Fleets, Freight Brokers & New USDOT Leads (4.54M Entities · 30,000+/mo New))
 - us-healthcare-npi (US Healthcare (All 50 States & DC) — Clinics, Group Practices & Doctors (7M+ CMS NPPES NPI · HHS OIG Exclusion KYB & Emails))
+
+
+## Wave 4 Flagship Fresh-Signal & Regulatory Actors (Batch-Array MCP Ready)
+
+- **[US Commercial Building, Solar & HVAC Permits + Contractor Emails](https://apify.com/skdatalabs/us-commercial-building-permits-leads)** (`skdatalabs/us-commercial-building-permits-leads`) — Fresh `$100K+` commercial construction, solar PV/battery, EV-charging & HVAC permits across NYC, Chicago, Seattle, Austin, LA & SF enriched with verified General Contractor websites, `estimating@` / `bids@` / `info@` emails, phones & LinkedIn.
+  - Hosted MCP: `https://mcp.apify.com/?actors=skdatalabs/us-commercial-building-permits-leads`
+  - Sample Dataset: `https://huggingface.co/datasets/SkDataLabs/us-commercial-building-permits-leads`
+- **[FDA 510(k) MedTech Clearances, US Importers & KYB Emails](https://apify.com/skdatalabs/fda-510k-medtech-clearances-kyb)** (`skdatalabs/fda-510k-medtech-clearances-kyb`) — Newly cleared US FDA 510(k) medical devices, US Initial Importers, Foreign Exporters (`DE`, `CH`, `IL`, `JP`) & Contract Manufacturers stitched with FEI IDs, GLEIF/OFAC KYB verdicts, mandatory 21 CFR 807.40 US-Agent emails & corporate contacts.
+  - Hosted MCP: `https://mcp.apify.com/?actors=skdatalabs/fda-510k-medtech-clearances-kyb`
+  - Sample Dataset: `https://huggingface.co/datasets/SkDataLabs/fda-510k-medtech-clearances-kyb`
