@@ -1,7 +1,7 @@
 {
   "provider": "SK Data Labs",
   "storefront": "https://apify.com/skdatalabs",
-  "remoteMcp": "https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp",
+  "remoteMcp": "https://api.skdatalabs.com/mcp",
   "totalSharedWorkbooks": 8,
   "claySharedWorkbooks": [
     {
