@@ -3,7 +3,7 @@
   "name": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
   "title": "SKVerity & SKArbitra \u2014 KYB, B2B & Arbitrage (30 Tools)",
   "description": "30-tool Global KYB, IBAN Risk, Hyperliquid HIP-3, 42 B2B Registries & Venue Arbitrage MCP.",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "websiteUrl": "https://skdatalabs.com",
   "repository": {
     "url": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "skdatalabs-b2b-mcp",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "transport": {
         "type": "stdio"
       },
