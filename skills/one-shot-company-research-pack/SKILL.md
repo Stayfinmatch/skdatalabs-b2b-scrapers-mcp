@@ -5,6 +5,6 @@ description: "Replace 5 sequential company lookup calls (saving 56%) with one pa
 
 # All-in-One 5-Source Parallel Company Research Dossier (`SKVerity v2.6.1`)
 
-- **Remote MCP (`0` keys):** `https://sk-global-kyb-b2b-x402.injured187.workers.dev/mcp` -> tool `get_company_research_pack` (`query`, optional `country`, `vat`, `lei`, `siret`)
-- **x402 Base Mainnet USDC (`$0.18` — saves 56% vs `$0.41` unbundled):** `GET https://sk-global-kyb-b2b-x402.injured187.workers.dev/v1/research/company-pack?query=Danone&country=FR`
+- **Remote MCP (`0` keys):** `https://api.skdatalabs.com/mcp` -> tool `get_company_research_pack` (`query`, optional `country`, `vat`, `lei`, `siret`)
+- **x402 Base Mainnet USDC (`$0.18` — saves 56% vs `$0.41` unbundled):** `GET https://api.skdatalabs.com/v1/research/company-pack?query=Danone&country=FR`
 - **Sections Returned in 1 Call:** `executiveSummary`, `corporateKybDossier`, `sanctionsAndOwnershipTree`, `usStateRegistrations`, `secFormDFundingFilings`, `usFederalContractAwards`, and `_provenance.citation`.
