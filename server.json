@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
-  "title": "SKVerity & SK Data Labs \u2014 Multi-Chain Wire-Preflight, KYB & 45 B2B Registries",
-  "description": "SKVerity v3.4 & SK Data Labs MCP Server: TRON TRC-20 USDT & Ethereum/BNB Stablecoin Wire-Preflight (live freeze check, post-freeze trap, OFAC SDN, supplier continuity), Corporate KYB & 45 Official B2B Registries.",
+  "title": "SKVerity \u2014 USDT Freeze Guard, Global KYB & 45 B2B APIs",
+  "description": "Block frozen TRON/ETH USDT wires, screen OFAC/GLEIF KYB & pull verified B2B emails across 45 APIs.",
   "version": "1.7.0",
   "websiteUrl": "https://skdatalabs.com",
   "repository": {
