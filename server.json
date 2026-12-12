@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
-  "title": "SKVerity & SK Data Labs \u2014 KYB & 44 B2B Registries",
-  "description": "30-tool Global KYB, IBAN Risk, Hyperliquid HIP-3, 42 B2B Registries & Venue Arbitrage MCP.",
-  "version": "1.6.2",
+  "title": "SKVerity & SK Data Labs \u2014 Multi-Chain Wire-Preflight, KYB & 45 B2B Registries",
+  "description": "SKVerity v3.4 & SK Data Labs MCP Server: TRON TRC-20 USDT & Ethereum/BNB Stablecoin Wire-Preflight (live freeze check, post-freeze trap, OFAC SDN, supplier continuity), Corporate KYB & 45 Official B2B Registries.",
+  "version": "1.7.0",
   "websiteUrl": "https://skdatalabs.com",
   "repository": {
     "url": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "skdatalabs-b2b-mcp",
-      "version": "1.6.2",
+      "version": "1.7.0",
       "transport": {
         "type": "stdio"
       },
