@@ -45,3 +45,22 @@ npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp
 - **Web2 Batch Apify Actor (CSV / Accounting & OTC Teams):** [TRON USDT Freeze & Multi-Chain Stablecoin Wire-Preflight KYB](https://apify.com/skdatalabs/tron-usdt-freeze-wire-preflight-kyb)
 - **Headless On-Chain `txHash` API Key Cashier (`$5 / $29 / $99 / $299`, Zero UI / Zero Email):** TRON `TZ2ueDzhLTuYEBceS9QpSYTXJicFMBWh4P` & EVM `0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A` -> `POST https://api.skdatalabs.com/v1/billing/verify-tx`
 - **Public Web3 Specs & SDK Repository:** `https://github.com/Stayfinmatch/skverity-x402-compliance`
+
+<!-- SK_CLAY_10_START -->
+## Clay Inbound Webhook & Enrichment Templates (10 Public Shared Workbooks)
+
+Clone any pre-built Clay table in 1 click (works on Clay Free plan via native `Pull in data from a Webhook` + HTTP API):
+
+1. **CFO Supplier Invoice IBAN, EU VIES VAT & OFAC Gatekeeper (Actor #46 Webhook)** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpy4ba7t4h5nJAbywo)
+2. **TRON & EVM Stablecoin Freeze & OTC Payout Preflight (Actor #45 v1.1 Webhook)** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpy5xd5JJfXdGNTQgk)
+3. **Enterprise Cloud & AI Partners (AWS, IBM, Red Hat) -> Emails & AI Openers** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpsgz9V4wsqKNXDhxS)
+4. **US FedRAMP Cloud Vendors, 3PAO Auditors & Advisors -> Federal POC Emails** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpsh89jUEGJ2jm7x7s)
+5. **Funded Enterprise AI, GenAI, MLOps & FinOps Vendors ($1M+ Raised) -> Emails** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpshobpxYF8rVM9YEb)
+6. **UK & Germany Regulated High-Ticket B2B (Law, Finance, Audit) -> Direct Emails** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpsip6poMgYVBDeS4m)
+7. **US Newly Funded Startups (SEC Form D) -> $ Raised + CEO Emails** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpq3zrRxpzJ4ReMEdu)
+8. **US SEC RIAs & Family Offices ($100M+ AUM) -> Decision Makers** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpq4s5ciyCEkJU5QED)
+9. **420K+ Cybersecurity & IT MSP Partners (Cisco, Check Point, Fortinet, Microsoft)** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpqerepePazJkJdWNP)
+10. **SAP PartnerEdge Cloud, ERP & AI Partners (15K+ Global Offices)** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpqf483AAYrhb8Wmc9)
+
+Full interactive hub & `POST /v1/integrations/clay/push` streamer docs: **https://skdatalabs.com/clay**
+<!-- SK_CLAY_10_END -->
