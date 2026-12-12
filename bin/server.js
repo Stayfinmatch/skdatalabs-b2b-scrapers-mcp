@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 const https = require("https");
 const readline = require("readline");
+const SKV_V34 = require("./skverity_v34_tools.js");
+
 const EXTRA_44 = require("./sniper_tools_43_44.js");
 
 
@@ -17,7 +19,7 @@ function postJsonRpc(urlStr, rpcBody, apifyToken, timeoutMs = 180000) {
       "Content-Type": "application/json",
       "Accept": "application/json",
       "Content-Length": payload.length,
-      "User-Agent": "skdatalabs-b2b-mcp/1.6.2"
+      "User-Agent": "skdatalabs-b2b-mcp/1.7.0"
     };
     if (apifyToken) headers["Authorization"] = `Bearer ${apifyToken}`;
     const req = https.request(
@@ -41,6 +43,7 @@ function postJsonRpc(urlStr, rpcBody, apifyToken, timeoutMs = 180000) {
 }
 
 async function handleToolCall(name, args) {
+  if (SKV_V34.HANDLERS[name]) return await SKV_V34.HANDLERS[name](args || {});
   if (EXTRA_44.HANDLERS[name]) return await EXTRA_44.HANDLERS[name](args || {});
   const targetUrl = POLY_TOOLS.has(name) ? POLY_MCP_URL : KYB_MCP_URL;
   const apifyToken = (process.env.APIFY_TOKEN || "").trim();
@@ -75,11 +78,11 @@ rl.on("line", async (line) => {
         result: {
           protocolVersion: (req.params && req.params.protocolVersion) || "2025-06-18",
           capabilities: { tools: { listChanged: false } },
-          serverInfo: { name: "skdatalabs-b2b-mcp", version: "1.6.2" }
+          serverInfo: { name: "skdatalabs-b2b-mcp", version: "1.7.0" }
         }
       });
     } else if (req.method === "tools/list") {
-      send({ jsonrpc: "2.0", id: req.id, result: { tools: TOOLS.concat(EXTRA_44.TOOLS.filter((t) => !TOOLS.some((x) => x.name === t.name))) } });
+      send({ jsonrpc: "2.0", id: req.id, result: { tools: TOOLS.concat(EXTRA_44.TOOLS.filter((t) => !TOOLS.some((x) => x.name === t.name))).concat(SKV_V34.TOOLS.filter((t) => !TOOLS.some((x) => x.name === t.name))) } });
     } else if (req.method === "tools/call") {
       const p = req.params || {};
       const res = await handleToolCall(p.name, p.arguments || {});
