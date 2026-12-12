@@ -1,5 +1,7 @@
 # SK Data Labs — `SKVerity` & `SKArbitra` (`30` Zero-Key MCP Tools · `42` Official Registries · `20` x402 USDC Routes)
 
+[![Glama MCP Score](https://glama.ai/mcp/servers/Stayfinmatch/skdatalabs-b2b-scrapers-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Stayfinmatch/skdatalabs-b2b-scrapers-mcp)
+
 Institutional B2B Compliance, Verified Registry Intelligence & Cross-Venue Arbitrage across two Base ERC-8004 Verified Agents:
 - **`SKVerity — Global KYB & B2B` (`#1234430` · `v2.6.0`)**: `https://api.skdatalabs.com` (`25` Remote MCP tools, `14` x402 routes, `42` B2B registries)
 - **`SKArbitra — Venue Arbitrage` (`#1234420` · `v2.4.0`)**: `https://polymarket-intel-x402.injured187.workers.dev` (`5` Remote MCP tools, `6` x402 routes)
