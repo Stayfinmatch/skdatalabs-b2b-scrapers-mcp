@@ -2,7 +2,7 @@
   "name": "skdatalabs-b2b-mcp",
   "version": "1.7.0",
   "mcpName": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
-  "description": "SKVerity v3.4 & SK Data Labs MCP Server: TRON TRC-20 USDT & Ethereum/BNB Stablecoin Wire-Preflight (live freeze check, post-freeze trap, OFAC SDN, supplier continuity), Corporate KYB & 45 Official B2B Registries.",
+  "description": "Stop sending USDT to frozen TRON/ETH wallets & hijacked invoices. Live TRC-20/ERC-20 blacklist & post-freeze trap guard, OFAC/EU sanctions, IBAN BEC check & verified decision-maker B2B emails across 45 official government & partner registries.",
   "keywords": [
     "mcp",
     "model-context-protocol",
@@ -45,7 +45,7 @@
     "name": "SK Data Labs"
   },
   "bin": {
-    "skdatalabs-b2b-mcp": "./bin/server.js"
+    "skdatalabs-b2b-mcp": "bin/server.js"
   },
   "files": [
     "bin",
