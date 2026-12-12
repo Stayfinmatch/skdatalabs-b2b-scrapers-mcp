@@ -1,8 +1,8 @@
 {
   "name": "skdatalabs-b2b-mcp",
-  "version": "1.6.2",
+  "version": "1.7.0",
   "mcpName": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
-  "description": "SKVerity & SK Data Labs MCP Server: Pre-Payment IBAN & KYB Guard, OFAC/EU/UN Sanctions, GLEIF, FDA 510(k) MedTech Importers, US Commercial Building Permits & 44 Official B2B Lead Registries.",
+  "description": "SKVerity v3.4 & SK Data Labs MCP Server: TRON TRC-20 USDT & Ethereum/BNB Stablecoin Wire-Preflight (live freeze check, post-freeze trap, OFAC SDN, supplier continuity), Corporate KYB & 45 Official B2B Registries.",
   "keywords": [
     "mcp",
     "model-context-protocol",
@@ -29,7 +29,11 @@
     "building-permits",
     "construction-leads",
     "solar-leads",
-    "hvac-leads"
+    "hvac-leads",
+    "tron-usdt",
+    "stablecoin-compliance",
+    "wire-preflight",
+    "ofac-kyb"
   ],
   "license": "MIT",
   "homepage": "https://skdatalabs.com",
