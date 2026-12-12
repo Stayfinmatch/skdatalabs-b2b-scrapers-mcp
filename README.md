@@ -34,3 +34,12 @@ npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp
 - **[FDA 510(k) MedTech Clearances, US Importers & KYB Emails](https://apify.com/skdatalabs/fda-510k-medtech-clearances-kyb)** (`skdatalabs/fda-510k-medtech-clearances-kyb`) — Newly cleared US FDA 510(k) medical devices, US Initial Importers, Foreign Exporters (`DE`, `CH`, `IL`, `JP`) & Contract Manufacturers stitched with FEI IDs, GLEIF/OFAC KYB verdicts, mandatory 21 CFR 807.40 US-Agent emails & corporate contacts.
   - Hosted MCP: `https://mcp.apify.com/?actors=skdatalabs/fda-510k-medtech-clearances-kyb`
   - Sample Dataset: `https://huggingface.co/datasets/SkDataLabs/fda-510k-medtech-clearances-kyb`
+
+
+## SKVerity v3.4.2 — Multi-Chain Stablecoin Wire-Preflight & Headless Web3 Billing (TRON, ETH L1, BNB, Base)
+
+- **Remote Streamable-HTTP MCP (35 Live Tools):** `https://api.skdatalabs.com/mcp`
+- **Interactive & Agent Docs:** `https://api.skdatalabs.com/docs` (`?sample=1` `$0.00` schema preview on all 20 `/v1/*` routes)
+- **Web2 Batch Apify Actor (CSV / Accounting & OTC Teams):** [TRON USDT Freeze & Multi-Chain Stablecoin Wire-Preflight KYB](https://apify.com/skdatalabs/tron-usdt-freeze-wire-preflight-kyb)
+- **Headless On-Chain `txHash` API Key Cashier (`$5 / $29 / $99 / $299`, Zero UI / Zero Email):** TRON `TZ2ueDzhLTuYEBceS9QpSYTXJicFMBWh4P` & EVM `0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A` -> `POST https://api.skdatalabs.com/v1/billing/verify-tx`
+- **Public Web3 Specs & SDK Repository:** `https://github.com/Stayfinmatch/skverity-x402-compliance`
