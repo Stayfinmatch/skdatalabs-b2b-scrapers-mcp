@@ -66,22 +66,25 @@ Full interactive hub & `POST /v1/integrations/clay/push` streamer docs: **https:
 <!-- SK_CLAY_10_END -->
 
 <!-- SK_V372_SCHEMA_START -->
-## SKVerity `v3.7.2` — Pre-Payment Firewall, Supplier Continuity & Schema Reference
+## SKVerity `v3.9.0` — 9-Chain Payment Firewall (TRON, Solana & 7 EVM), Chain-by-Chain Playbook & Schema Reference
 
-### Product Suite A — SKVerity Payment Integrity & Treasury Defense (`api.skdatalabs.com`)
-- **1-Call Agent & Supplier Payment Firewall (`$0.16` x402 / 1 API credit / MCP `run_agent_payment_firewall`):** `GET|POST https://api.skdatalabs.com/v1/kyb/payment-firewall`
-  - Combines live target-contract blacklist & Pending Tether MultiSig (`0x0ecb93c0`), direct vs. 1-hop OFAC/CSL (`26,342+` entities), ERC-8004/domain agent identity, sender vanity address-poisoning, and Cloudflare D1 supplier wallet continuity.
-  - Returns `firewallDecision`: `ALLOW_PAYMENT | HOLD_FOR_HUMAN_REVIEW | BLOCK_PAYMENT` + immutable `evidenceReceiptId`.
-- **TRON & Multi-Chain Stablecoin Wire-Preflight (`$0.14` x402 / 1 API credit):** `GET|POST https://api.skdatalabs.com/v1/kyb/wire-preflight`
-  - **`transferCapabilities` & `INCOMING_TRANSFER_RISK`:** Explicitly separates outgoing freeze (`canSendTokens: false`) from incoming blackhole traps (`canReceiveTokens: true`, `balanceDestroyableByIssuer: true`, `incomingTransferRisk: "CRITICAL_BLACKHOLE_TRAP"` on frozen TRON/ETH Tether USDT vs `"REVERTS_ON_CHAIN"` on Circle USDC).
-  - **BNB Chain vs. Ethereum L1 Separation:** Evaluates native BNB Chain token contract transferability (`BNB_TOKEN_NATIVE_TRANSFERABLE` / `BNB_TOKEN_NATIVE_BLOCKED`) separately from cross-chain Ethereum L1 issuer blacklists (`ETHEREUM_USDT_BLACKLISTED_CROSSCHAIN_SIGNAL` -> `REVIEW`, or `FAIL` when `strictContinuity=true`).
-  - **Zero False-`PASS` Guarantee (`checksCoverage`):** Lists `completedChecks` and `unverifiedChecks`; if any target blockchain RPC or OFAC sync is unreachable, automatically returns `REVIEW` (`HOLD_AND_RETRY_UNVERIFIED_CHECKS`), never a false `PASS`.
-- **Supplier Wallet Continuity API (`$0.00` quota burn with `Bearer skv_live_...`):**
-  - `POST https://api.skdatalabs.com/v1/suppliers/register` — Lock approved supplier `wallet` (`tron`/`ethereum`/`bsc`/`base`) and/or `iban` (`BASELINE_APPROVED`) in Cloudflare D1 + optional 24/7 webhook alerts.
-  - `GET https://api.skdatalabs.com/v1/suppliers/history` — Inspect locked supplier baselines and `SILENT_WALLET_SWAP_DETECTED` / `BEC_IBAN_CHANGED` events.
-  - `POST https://api.skdatalabs.com/v1/suppliers/approve-change` — Promote a verified new vendor account to baseline.
-- **Treasury Payment Evidence Journal (RFC-4180 CSV & JSON):**
-  - `GET https://api.skdatalabs.com/v1/treasury/evidence?format=csv` — Export audit-ready pre-payment compliance logs (`evidence_id`, `supplier_name`, `recipient_account`, `verdict`, `ofac_source_version`, `payment_tx_hash`, `sha256_provenance`).
-- **Multi-Chain x402 v2 Settlement & Idempotency:**
-  - Accepted per-call networks (`$0.01–$0.22`, `$0.00` charged on HTTP `4xx/5xx`, `?sample=1` free): **Base Mainnet** (`USDC`) and **BNB Smart Chain** (Gasless EIP-3009 **`USD1`** & **`U`** listed first + Permit2 `USDC`/`USDT`), settled via Coinbase CDP & PayAI Ed25519 JWT with automatic `X-SKVerity-Idempotent-Replay` recovery.
+- **Full Chain-by-Chain Agent & Engineer Playbook (`llms-full.txt`):** [`https://api.skdatalabs.com/llms-full.txt`](https://api.skdatalabs.com/llms-full.txt) (also mirrored in [`CHAIN_PLAYBOOK.md`](./CHAIN_PLAYBOOK.md))
+- **Live Machine-Readable Contract & Selector Matrix:** [`https://api.skdatalabs.com/v1/kyb/supported-chains`](https://api.skdatalabs.com/v1/kyb/supported-chains)
+
+### 1. Supported Inspection Networks (9 Primary Blockchains + Stellar & XRPL)
+| Network (`chain`) | Address Format & Routing Rule | Canonical Monitored Stablecoins & Freeze Mechanics |
+| :--- | :--- | :--- |
+| **TRON** (`tron`) | `T...` (34-char Base58Check, auto-detected) | TRC-20 `USDT` (`TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t`) — bypasses `java-tron #6523`, catches `CRITICAL_BLACKHOLE_TRAP` & Pending MultiSig (`TWd4Wr...`) |
+| **Solana** (`solana`) | Base58 (32 decoded bytes; Owner Wallet **or** direct ATA, auto-detected) | SPL `USDC` (`EPjFW...`), SPL `USDT` (`Es9vM...`), Token-2022 `PYUSD` (`2b1kV...` w/ `PermanentDelegate`) via `AccountState === "frozen"` |
+| **Arbitrum One** (`arbitrum`) | `0x...` (pass `chain=arbitrum` or `chains=all_evm`) | Native `USDC` (`0xaf88...5831` `isBlacklisted`), Omnichain `USD₮0` (`0xFd08...Cbb9` `isBlocked` `0xfbac3951`), deprecated `USDC.e` guard (`0xFF97...5CC8`) |
+| **Polygon PoS** (`polygon`) | `0x...` (pass `chain=polygon` or `chains=all_evm`) | Native `USDC` (`0x3c49...3359` `isBlacklisted`), `UChildUSDT0` (`0xc213...8e8F` `isBlocked` `0xfbac3951`), deprecated `USDC.e` guard (`0x2791...4174`) |
+| **OP Mainnet** (`optimism`) | `0x...` (pass `chain=optimism` or `chains=all_evm`) | Native `USDC` (`0x0b2C...Ff85` `isBlacklisted`), `USD₮0` (`0x01bF...1071` `isBlocked` `0xfbac3951`), deprecated `USDC.e` (`0x7F5c...`) & legacy `USDT` (`0x94b0...`) guard |
+| **Avalanche C-Chain** (`avalanche`) | `0x...` (pass `chain=avalanche` or `chains=all_evm`) | Native `USDC` (`0xB97E...8a6E` `isBlacklisted`), Native `USDT` (`0x9702...A8c7` `isBlocked` `0xfbac3951`), deprecated `USDC.e` guard (`0xA7D7...C664`) |
+| **Ethereum L1** (`ethereum`) | `0x...` (default EVM if `chain` omitted) | `USDT` (`0xdAC1...` + Pending MultiSig `0xC6CD...`), `USDC` (`0xA0b8...`), `RLUSD` (`0x8292...`), `PYUSD` (`0x6c3e...`) |
+| **BNB Smart Chain** (`bsc`) | `0x...` (pass `chain=bsc`) | `USDT`, `USDC`, `USD1`, `U` + `CAS20` (`0xCA52...`) policy check; separates native BNB state from Ethereum L1 blacklist contagion |
+| **Base Mainnet** (`base`) | `0x...` (pass `chain=base`) | Circle Native `USDC` (`0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`) |
+| **Stellar & XRPL** | `G...` (`stellar`) / `r...` (`xrpl`) | Stellar `USDC` Horizon `is_authorized` & Ripple `RLUSD` `freeze_peer` + missing trustline protection |
+
+### 2. Multi-Chain x402 v2 Settlement Rails (`$0.01–$0.22/call`, `$0.00` on HTTP `4xx/5xx`, `?sample=1` free)
+Pay per request on **Base** (`USDC`, Coinbase CDP + PayAI), **BNB Smart Chain** (Gasless EIP-3009 `USD1` & `U` + Permit2 `USDC`/`USDT`, PayAI/B402), **Arbitrum** (`USDC`, PayAI + Dexter), **Polygon** (`USDC`, PayAI + Dexter), **Avalanche** (`USDC`, PayAI + Dexter), **OP Mainnet** (`USDC`, Dexter + PayAI), **Solana** (`SPL USDC`), or **Stellar** (`SEP-41 USDC`); or use a prepaid `skv_live_...` key (`$5/$29/$99/$299` via `/v1/billing/verify-tx` across TRON + all 7 EVM networks).
 <!-- SK_V372_SCHEMA_END -->
