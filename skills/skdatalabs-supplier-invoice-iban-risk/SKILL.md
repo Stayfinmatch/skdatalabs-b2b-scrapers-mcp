@@ -1,16 +1,21 @@
 ---
 name: skdatalabs-supplier-invoice-iban-risk
-description: "Stop BEC supplier invoice fraud, silent IBAN/wallet swaps & sanctioned vendors (v3.7.2). Validates ISO-13616 IBAN MOD-97, EU 27-state VIES VAT, Global GLEIF LEI Level-2 parents, France INSEE, SEC EDGAR & 26,342+ OFAC/CSL records with Cloudflare D1 vendor continuity & audit CSV export."
+description: "Read-only supplier invoice IBAN, EU 27-state VIES VAT, Global GLEIF LEI, France INSEE, US SEC EDGAR, and OFAC/CSL sanctions verification (SKVerity v3.7.2) with supplier IBAN continuity checks."
 ---
 
-# SKVerity Supplier Invoice IBAN, EU VAT & Vendor KYB Gatekeeper (`v3.7.2`)
+# SKVerity Supplier Invoice IBAN, EU VAT & Vendor KYB (`v3.7.2`)
 
-Verify supplier invoices and lock vendor payout baselines before releasing SEPA, SWIFT, ACH, or stablecoin wires.
+Use this reference to validate supplier invoices for ISO-13616 `MOD-97` IBAN integrity, bank-country vs. corporate-domicile alignment, active tax/corporate registration, and sanctions status before human payout approval.
 
-## Live Interfaces
-- **Invoice Risk API (`$0.06` x402 Base `USDC` / BNB `USD1` & `U`, or `Bearer skv_live_...`; `?sample=1` free):**
-  `POST https://api.skdatalabs.com/v1/kyb/invoice-risk`
-- **Supplier Continuity & Treasury Audit CSV:**
-  `POST https://api.skdatalabs.com/v1/suppliers/register` | `GET https://api.skdatalabs.com/v1/treasury/evidence?format=csv`
-- **Apify Batch Invoice Actor #46 (`v1.1`):** https://apify.com/skdatalabs/supplier-invoice-iban-vendor-kyb
-- **1-Click Clay Shared Workbook:** https://app.clay.com/shared-workbook/share_0tpy4ba7t4h5nJAbywo
+## Supported Interfaces
+- **Streamable HTTP Remote MCP:** `https://api.skdatalabs.com/mcp` -> tool `check_supplier_invoice_risk`
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.8.0"]`
+- **REST Endpoint (`$0.06` x402 / 1 API credit; `?sample=1` free read-only preview):**
+  `GET https://api.skdatalabs.com/v1/kyb/invoice-risk?query=Siemens+AG&iban=DE89370400440532013000&vat=DE129274202&sample=1`
+- **Batch CSV Actor on Apify Store (`v1.1`):** `https://apify.com/skdatalabs/supplier-invoice-iban-vendor-kyb`
+- **Clay Shared Workbook Template:** `https://app.clay.com/shared-workbook/share_0tpy4ba7t4h5nJAbywo`
+
+## Security & Permission Scope
+- **Verified HTTPS Endpoint:** Communicates over HTTPS with `https://api.skdatalabs.com` (OpenAPI 3.1 schema at `https://api.skdatalabs.com/openapi.json`).
+- **Local Environment Isolation:** Does not execute local shell scripts, install unpinned packages, modify local files, or read local credentials, cookies, or private keys.
+- **Human Authorization Boundary:** Unauthenticated queries support `?sample=1` (`$0.00` read-only schema preview); authenticated or paid `x402` requests run only when explicitly configured and authorized by the user.
