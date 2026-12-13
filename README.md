@@ -64,3 +64,24 @@ Clone any pre-built Clay table in 1 click (works on Clay Free plan via native `P
 
 Full interactive hub & `POST /v1/integrations/clay/push` streamer docs: **https://skdatalabs.com/clay**
 <!-- SK_CLAY_10_END -->
+
+<!-- SK_V372_SCHEMA_START -->
+## SKVerity `v3.7.2` — Pre-Payment Firewall, Supplier Continuity & Schema Reference
+
+### Product Suite A — SKVerity Payment Integrity & Treasury Defense (`api.skdatalabs.com`)
+- **1-Call Agent & Supplier Payment Firewall (`$0.16` x402 / 1 API credit / MCP `run_agent_payment_firewall`):** `GET|POST https://api.skdatalabs.com/v1/kyb/payment-firewall`
+  - Combines live target-contract blacklist & Pending Tether MultiSig (`0x0ecb93c0`), direct vs. 1-hop OFAC/CSL (`26,342+` entities), ERC-8004/domain agent identity, sender vanity address-poisoning, and Cloudflare D1 supplier wallet continuity.
+  - Returns `firewallDecision`: `ALLOW_PAYMENT | HOLD_FOR_HUMAN_REVIEW | BLOCK_PAYMENT` + immutable `evidenceReceiptId`.
+- **TRON & Multi-Chain Stablecoin Wire-Preflight (`$0.14` x402 / 1 API credit):** `GET|POST https://api.skdatalabs.com/v1/kyb/wire-preflight`
+  - **`transferCapabilities` & `INCOMING_TRANSFER_RISK`:** Explicitly separates outgoing freeze (`canSendTokens: false`) from incoming blackhole traps (`canReceiveTokens: true`, `balanceDestroyableByIssuer: true`, `incomingTransferRisk: "CRITICAL_BLACKHOLE_TRAP"` on frozen TRON/ETH Tether USDT vs `"REVERTS_ON_CHAIN"` on Circle USDC).
+  - **BNB Chain vs. Ethereum L1 Separation:** Evaluates native BNB Chain token contract transferability (`BNB_TOKEN_NATIVE_TRANSFERABLE` / `BNB_TOKEN_NATIVE_BLOCKED`) separately from cross-chain Ethereum L1 issuer blacklists (`ETHEREUM_USDT_BLACKLISTED_CROSSCHAIN_SIGNAL` -> `REVIEW`, or `FAIL` when `strictContinuity=true`).
+  - **Zero False-`PASS` Guarantee (`checksCoverage`):** Lists `completedChecks` and `unverifiedChecks`; if any target blockchain RPC or OFAC sync is unreachable, automatically returns `REVIEW` (`HOLD_AND_RETRY_UNVERIFIED_CHECKS`), never a false `PASS`.
+- **Supplier Wallet Continuity API (`$0.00` quota burn with `Bearer skv_live_...`):**
+  - `POST https://api.skdatalabs.com/v1/suppliers/register` — Lock approved supplier `wallet` (`tron`/`ethereum`/`bsc`/`base`) and/or `iban` (`BASELINE_APPROVED`) in Cloudflare D1 + optional 24/7 webhook alerts.
+  - `GET https://api.skdatalabs.com/v1/suppliers/history` — Inspect locked supplier baselines and `SILENT_WALLET_SWAP_DETECTED` / `BEC_IBAN_CHANGED` events.
+  - `POST https://api.skdatalabs.com/v1/suppliers/approve-change` — Promote a verified new vendor account to baseline.
+- **Treasury Payment Evidence Journal (RFC-4180 CSV & JSON):**
+  - `GET https://api.skdatalabs.com/v1/treasury/evidence?format=csv` — Export audit-ready pre-payment compliance logs (`evidence_id`, `supplier_name`, `recipient_account`, `verdict`, `ofac_source_version`, `payment_tx_hash`, `sha256_provenance`).
+- **Multi-Chain x402 v2 Settlement & Idempotency:**
+  - Accepted per-call networks (`$0.01–$0.22`, `$0.00` charged on HTTP `4xx/5xx`, `?sample=1` free): **Base Mainnet** (`USDC`) and **BNB Smart Chain** (Gasless EIP-3009 **`USD1`** & **`U`** listed first + Permit2 `USDC`/`USDT`), settled via Coinbase CDP & PayAI Ed25519 JWT with automatic `X-SKVerity-Idempotent-Replay` recovery.
+<!-- SK_V372_SCHEMA_END -->
