@@ -1,4 +1,4 @@
-# Smithery.ai MCP Server Configuration — SKVerity v3.7.2 & SK Data Labs (36 Tools)
+# Smithery.ai MCP Server Configuration — SKVerity v3.9.0 (9-Chain Firewall) & SK Data Labs (36 Tools)
 startCommand:
   type: http
   configSchema:
