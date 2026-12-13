@@ -1,16 +1,14 @@
 ---
 name: skdatalabs-b2b-leads-funded-startups
-description: "Unified SK Data Labs & SKVerity catalog: 46 official government B2B & KYB registries on Apify Store, 20 live x402 v2 endpoints (Coinbase CDP + PayAI Bazaar), 39-tool MCP server (skdatalabs-b2b-mcp@1.7.0), and 10 public Clay Shared Workbooks."
+description: "Access 46 official verified B2B lead registries (SEC Form D startups, US Federal Awards, AWS/Microsoft/Cisco/SAP/FedRAMP partners, FDA 510k MedTech, Building Permits, Healthcare NPI) + 21 SKVerity v3.7.2 x402 compliance endpoints, 36 Remote MCP tools & 10 Clay Workbooks."
 ---
 
-# SK Data Labs & SKVerity — 46 Official B2B Registries, 20 x402 APIs & 10 Clay Workbooks
+# SK Data Labs (46 Official B2B Registries) & SKVerity `v3.7.2` (21 x402 Endpoints)
 
-Verified, government-sourced B2B leads, corporate KYB, and pre-payment treasury compliance for AI agents, RevOps, and CFO teams.
-
-## Highlights (`v3.5.2`)
-- **46 Public Apify Actors:** https://apify.com/skdatalabs (SEC Form D Funded Startups, SEC RIAs, FDA 510(k) MedTech, US GovCon SAM.gov/USASpending, US Commercial Building Permits, EU/UK/DE/FR/CH/AU regulated directories, plus Flagship `#45` TRON/EVM Freeze Preflight & `#46` Supplier Invoice IBAN KYB).
-- **20/20 Live x402 v2 Endpoints (Coinbase CDP Bazaar + PayAI Bazaar):** `https://api.skdatalabs.com/docs` & `https://api.skdatalabs.com/.well-known/x402.json` — pay per call in USDC (`$0.01–$0.50`) on Base/Solana/BNB/Stellar or via on-chain `txHash` API keys (`$5/$29/$99/$299`).
-- **10 Public Clay Shared Workbooks (1-Click Clone):** https://skdatalabs.com/clay
-  - CFO Invoice IBAN & OFAC Gatekeeper: https://app.clay.com/shared-workbook/share_0tpy4ba7t4h5nJAbywo
-  - TRON & EVM USDT Freeze Preflight: https://app.clay.com/shared-workbook/share_0tpy5xd5JJfXdGNTQgk
-- **MCP Server (`skdatalabs-b2b-mcp@1.7.0`, 39 tools):** `npx -y skdatalabs-b2b-mcp` | https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp
+## Two Product Suites
+1. **SKVerity Payment Protection (`$0.01–$0.22` x402 Base `USDC` / BNB gasless `USD1` & `U`, or `$5/$29/$99/$299` `skv_live_...` keys):**
+   - `/v1/kyb/payment-firewall` (`$0.16`), `/v1/kyb/wire-preflight` (`$0.14`), `/v1/kyb/invoice-risk` (`$0.06`), `/v1/kyb/gatekeeper` (`$0.06`), `/v1/kyb/address-poisoning-guard` (`$0.06`), `/v1/kyb/approval-drain-audit` (`$0.06`), `/v1/kyb/agent-scanner` (`$0.03`), `/v1/kyb/sanctions-check` (`$0.01`), `/v1/accounting/stablecoin-reconcile` (`$0.22`).
+   - Stateful vendor retention: `POST /v1/suppliers/register`, `GET /v1/suppliers/history`, `GET /v1/treasury/evidence?format=csv`.
+2. **SK Data Labs B2B Lead Intelligence (46 Official Registries & 10 Clay Shared Workbooks):**
+   - `/v1/b2b/sample-leads` (`$0.02` for 3 leads) -> `/v1/b2b/leads` (`$0.18` for up to 25 enriched leads w/ verified emails via x402, 50 via API key), `/v1/b2b/federal-award-winners` (`$0.08`), `/v1/sec/form-d-daily` (`$0.10`), `/v1/research/company-pack` (`$0.16`).
+   - Remote MCP (`36` tools): `https://api.skdatalabs.com/mcp` | Clay Hub: `https://skdatalabs.com/clay` | Apify Store (`46` Actors): `https://apify.com/skdatalabs`
