@@ -1,28 +1,20 @@
 ---
 name: fda-510k-medtech-importers-kyb
-description: Extract newly cleared US FDA 510(k) medical devices, FDA-registered US Initial Importers, Foreign Exporters & Contract Manufacturers stitched with FEI IDs, GLEIF/OFAC KYB verdicts, mandatory 21 CFR 807.40 US-Agent emails & verified corporate contacts.
+description: "Search newly cleared US FDA 510(k) medical devices, FDA-registered US Initial Importers, Foreign Exporters, and Contract Manufacturers cross-checked with FEI numbers, GLEIF LEI, and OFAC/CSL compliance status."
 ---
 
-# FDA 510(k) MedTech Clearances, US Importers & KYB Emails Playbook
+# US FDA 510(k) MedTech Clearances, Importers & KYB (`SK Data Labs v3.7.2`)
 
-Use this skill whenever an AI agent, GTM team, 3PL logistics provider, or compliance workflow needs **verified MedTech manufacturers, newly cleared FDA 510(k) devices, US Initial Importers, Foreign Exporters (DE, CH, IL, JP), or FDA device recall risk signals** complete with direct decision-maker/regulatory emails and sanctions KYB.
+Read-only lookup of official US FDA 510(k) clearances, Establishment Registration & Device Listing (FEI) records, 21 CFR 807.40 US-Agent business contacts, and corporate KYB status.
 
-## Live MCP & API Endpoints
-- **Apify Hosted MCP (Batch-Array Tool):** `https://mcp.apify.com/?actors=skdatalabs/fda-510k-medtech-clearances-kyb`
-- **Apify Storefront & Task Presets:** `https://apify.com/skdatalabs/fda-510k-medtech-clearances-kyb`
-- **npm Local MCP Server:** `npx -y skdatalabs-b2b-mcp` -> tool `search_fda_510k_medtech_importers`
-- **SKVerity Pre-Payment KYB & IBAN Swap Guard:** `https://api.skdatalabs.com/mcp` (`https://skdatalabs.com`)
+## Supported Interfaces
+- **Remote HTTP MCP:** `https://api.skdatalabs.com/mcp` -> tool `preview_b2b_leads_instant` (`registry: "fda-510k"`)
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.8.0"]` -> tool `search_fda_510k_medtech_importers`
+- **Apify Storefront:** `https://apify.com/skdatalabs/fda-510k-medtech-clearances-kyb`
+- **REST Sample Preview (`$0.00` with `&sample=1`):**
+  `GET https://api.skdatalabs.com/v1/b2b/sample-leads?registry=fda-510k&sample=1`
 
-## Recommended Batch Input Example
-```json
-{
-  "mode": "clearances_510k",
-  "queries": ["surgical", "ultrasound", "catheter"],
-  "daysBack": 180,
-  "enrichSupplyChainEstablishments": true,
-  "verifyKybAndSanctions": true,
-  "enrichWebsitesAndEmails": true,
-  "requireVerifiedEmail": true,
-  "maxItems": 25
-}
-```
+## Security & Permission Scope
+- **Verified HTTPS Endpoint:** Communicates over HTTPS with `https://api.skdatalabs.com` (OpenAPI 3.1 schema at `https://api.skdatalabs.com/openapi.json`).
+- **Local Environment Isolation:** Does not execute local shell scripts, install unpinned packages, modify local files, or read local credentials, cookies, or private keys.
+- **Human Authorization Boundary:** Unauthenticated queries support `?sample=1` (`$0.00` read-only schema preview); authenticated or paid `x402` requests run only when explicitly configured and authorized by the user.
