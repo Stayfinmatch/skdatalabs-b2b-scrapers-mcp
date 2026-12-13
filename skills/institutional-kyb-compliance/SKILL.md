@@ -1,11 +1,28 @@
 ---
 name: institutional-kyb-compliance
-description: "Screen corporate counterparties and 0x crypto wallets against US Treasury OFAC SDN and Trade.gov CSL (26,340+ entities and 127 wallets), traverse GLEIF Level-2 Parent ownership trees, validate supplier IBAN invoices, verify Hyperliquid HIP-3 markets, and check EU VIES VAT, INSEE, and SEC EDGAR."
+description: "Corporate KYB and sanctions verification across 26,342+ OFAC SDN & Trade.gov CSL entries, GLEIF Level-2 Parent ownership trees (OFAC 50% Rule), EU 27-state VIES VAT, French INSEE, US Secretary of State, USDOT FMCSA, and CMS NPPES Healthcare NPI (SKVerity v3.7.2)."
 ---
 
-# SKVerity — Global KYB & B2B Compliance Suite (`v2.6.1` by SK Data Labs)
+# SKVerity Global KYB & Sanctions Compliance Suite (`v3.7.2`)
 
-Attested by Base ERC-8004 Verified Agent **`#1234430` (`SKVerity — Global KYB & B2B`)**.
-- **Remote HTTP MCP (`25` Tools):** `https://api.skdatalabs.com/mcp`
-- **Local Stdio MCP (`30` Tools):** `npx -y skdatalabs-b2b-mcp`
-- **Key x402 Endpoints:** `/v1/kyb/gatekeeper` (`$0.05`), `/v1/kyb/invoice-risk` (`$0.05`), `/v1/kyb/hyperliquid-hip3` (`$0.05`), `/v1/kyb/us-healthcare-npi` (`$0.05`), `/v1/kyb/verify` (`$0.08`), `/v1/kyb/full-report` (`$0.15`), `/v1/research/company-pack` (`$0.18`).
+Provides read-only corporate verification and sanctions screening attested by Base ERC-8004 Registered Service `#1234430`.
+
+## Supported Interfaces
+- **Remote HTTP MCP (`36` tools):** `https://api.skdatalabs.com/mcp`
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.8.0"]`
+
+## Reference Endpoints (`https://api.skdatalabs.com`, add `?sample=1` for `$0.00` preview)
+- `GET /v1/kyb/sanctions-check` (`$0.01`) — Fast OFAC SDN + Trade.gov CSL entity & crypto wallet check
+- `GET /v1/kyb/verify` (`$0.04`) — Quick corporate lookup across EU VIES VAT, France INSEE, GLEIF LEI & SEC EDGAR
+- `GET /v1/kyb/us-healthcare-npi` (`$0.05`) — 7M+ US CMS NPPES Clinics & Doctors + HHS OIG screening
+- `GET /v1/kyb/us-new-businesses` (`$0.05`) — 15M+ US Multi-State Secretary of State corporate filings
+- `GET /v1/kyb/usdot-carrier` (`$0.05`) — 4.54M USDOT FMCSA Motor Carrier & Freight Broker authority check
+- `GET /v1/kyb/gatekeeper` (`$0.06`) — OFAC/CSL + GLEIF Level-2 Direct & Ultimate Parent ownership tree (`CLEAR | REVIEW | BLOCK`)
+- `GET /v1/kyb/invoice-risk` (`$0.06`) — ISO-13616 IBAN `MOD-97` + VIES/GLEIF domicile match + OFAC check
+- `GET /v1/kyb/wire-preflight` (`$0.14`) & `GET /v1/kyb/payment-firewall` (`$0.16`) — Stablecoin & supplier payout preflight
+- `GET /v1/research/company-pack` (`$0.16`) & `GET /v1/kyb/full-report` (`$0.20`) — Multi-registry due diligence dossier
+
+## Security & Permission Scope
+- **Verified HTTPS Endpoint:** Communicates over HTTPS with `https://api.skdatalabs.com` (OpenAPI 3.1 schema at `https://api.skdatalabs.com/openapi.json`).
+- **Local Environment Isolation:** Does not execute local shell scripts, install unpinned packages, modify local files, or read local credentials, cookies, or private keys.
+- **Human Authorization Boundary:** Unauthenticated queries support `?sample=1` (`$0.00` read-only schema preview); authenticated or paid `x402` requests run only when explicitly configured and authorized by the user.
