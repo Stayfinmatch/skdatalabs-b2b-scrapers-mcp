@@ -1,23 +1,19 @@
 ---
 name: skdatalabs-b2b-leads-funded-startups
-description: "Unified reference for SK Data Labs (46 official government & enterprise B2B registries, 10 Clay Shared Workbooks) and SKVerity v3.7.2 (21 corporate KYB & pre-payment compliance endpoints, 36 Remote MCP tools)."
+description: "Query 46 official verified B2B lead registries (SEC Form D startups, US Federal Awards, AWS/Microsoft/Cisco/SAP/FedRAMP partners, FDA 510k MedTech, Building Permits, Healthcare NPI) + 21 SKVerity v3.9.0 9-chain compliance endpoints & 36 Remote MCP tools."
 ---
 
-# SK Data Labs (46 Official B2B Registries) & SKVerity `v3.7.2` Catalog
-
-Provides structured B2B entity intelligence and pre-payment KYB compliance data over verified HTTPS endpoints.
+# SK Data Labs (46 Official B2B Registries) & SKVerity `v3.9.0` (9-Chain Payment Firewall)
 
 ## Product Suites
-1. **SKVerity Corporate KYB & Payment Compliance (`https://api.skdatalabs.com`):**
-   - Pre-payment checks: `/v1/kyb/payment-firewall` (`$0.16`), `/v1/kyb/wire-preflight` (`$0.14`), `/v1/kyb/invoice-risk` (`$0.06`), `/v1/kyb/gatekeeper` (`$0.06`), `/v1/kyb/sanctions-check` (`$0.01`), `/v1/accounting/stablecoin-reconcile` (`$0.22`).
-   - Supplier continuity & audit logs: `POST /v1/suppliers/register`, `GET /v1/suppliers/history`, `GET /v1/treasury/evidence?format=csv`.
-2. **SK Data Labs B2B Registry Intelligence (`46` Official Registries):**
-   - Discovery catalog (`$0.00`): `GET https://api.skdatalabs.com/v1/b2b/registries`
-   - B2B endpoints: `/v1/b2b/sample-leads` (`$0.02`), `/v1/b2b/federal-award-winners` (`$0.08`), `/v1/sec/form-d-daily` (`$0.10`), `/v1/b2b/partners` (`$0.12`), `/v1/research/company-pack` (`$0.16`), `/v1/b2b/leads` (`$0.18`).
-   - Remote MCP (`36` tools): `https://api.skdatalabs.com/mcp` | Version-pinned stdio MCP: `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.8.0"]`
-   - Clay Templates Hub: `https://skdatalabs.com/clay` | Apify Storefront: `https://apify.com/skdatalabs`
+1. **SKVerity 9-Chain Payment Protection (`TRON`, `Solana`, `Ethereum`, `Base`, `BNB`, `Arbitrum`, `Polygon`, `OP Mainnet`, `Avalanche`):**
+   - `/v1/kyb/payment-firewall` (`$0.16`), `/v1/kyb/wire-preflight` (`$0.14`), `/v1/kyb/invoice-risk` (`$0.06`), `/v1/kyb/address-poisoning-guard` (`$0.06`), `/v1/kyb/approval-drain-audit` (`$0.06`), `/v1/accounting/stablecoin-reconcile` (`$0.22`).
+   - Full Chain Playbook: `https://api.skdatalabs.com/llms-full.txt`
+2. **SK Data Labs B2B Lead Intelligence (46 Official Registries & 10 Clay Shared Workbooks):**
+   - `/v1/b2b/sample-leads` (`$0.02`) & `/v1/b2b/leads` (`$0.18`), `/v1/b2b/federal-award-winners` (`$0.08`), `/v1/sec/form-d-daily` (`$0.10`).
+   - Version-Pinned Stdio MCP Config: `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.9.0"]` | Remote MCP: `https://api.skdatalabs.com/mcp`
 
 ## Security & Permission Scope
-- **Verified HTTPS Endpoint:** Communicates over HTTPS with `https://api.skdatalabs.com` (OpenAPI 3.1 schema at `https://api.skdatalabs.com/openapi.json`).
+- **Verified HTTPS Endpoint:** Communicates over HTTPS with `https://api.skdatalabs.com` (OpenAPI 3.1 schema at `https://api.skdatalabs.com/openapi.json` and Chain Playbook at `https://api.skdatalabs.com/llms-full.txt`).
 - **Local Environment Isolation:** Does not execute local shell scripts, install unpinned packages, modify local files, or read local credentials, cookies, or private keys.
 - **Human Authorization Boundary:** Unauthenticated queries support `?sample=1` (`$0.00` read-only schema preview); authenticated or paid `x402` requests run only when explicitly configured and authorized by the user.
