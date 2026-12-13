@@ -1,19 +1,20 @@
 ---
 name: hyperliquid-hip3-compliance-arbitrage
-description: "Pre-trade compliance, SEC/GLEIF corporate truth, and cross-builder arbitrage for Hyperliquid HIP-3 TradFi, stock, commodity, and pre-IPO perpetuals (xyz:NVDA, flx:TSLA, vntl:SPACEX, GOLD) and Hyperliquid 0x wallets via OFAC SDN screening and OI-cap squeeze alerts."
+description: "Read-only corporate and sanctions KYB verification for Hyperliquid HIP-3 builder deployments, ticker symbols, and 0x deployer addresses cross-referenced against US SEC EDGAR, Global GLEIF LEI, and 26,342+ OFAC/CSL entries (SKVerity v3.7.2)."
 ---
 
-# Hyperliquid HIP-3 Compliance, Corporate Truth & Cross-Builder Arbitrage (`v2.6.1`)
+# Hyperliquid HIP-3 Market & Builder KYB Verification (`SKVerity v3.7.2`)
 
-Powered by **SK Data Labs** across two Base ERC-8004 Verified Agents:
-- **`SKVerity — Global KYB & B2B` (`#1234430`)**: Pre-trade HIP-3 market, builder deployer & counterparty `0x` wallet compliance + SEC EDGAR / GLEIF LEI corporate truth.
-- **`SKArbitra — Venue Arbitrage` (`#1234420`)**: Live cross-builder HIP-3 mark-price dispersion, delta-neutral annualized funding rate carry, and streaming OI-cap squeeze alerts.
+Evaluates Hyperliquid HIP-3 permissionless perp markets and deployer `0x` addresses against official US Treasury OFAC SDN / Trade.gov CSL sanctions lists, Global GLEIF LEI records, and US SEC EDGAR filings.
 
-## 1. Pre-Trade HIP-3 Market, Builder & Counterparty Wallet KYB (`SKVerity`)
-- **Remote MCP (`0` keys):** `https://api.skdatalabs.com/mcp` -> tool `verify_hyperliquid_hip3_compliance` (`symbol`: `"xyz:NVDA"` or `"NVDA"`, optional `wallet`: `"0x..."`)
-- **Local Stdio MCP:** `npx -y skdatalabs-b2b-mcp`
-- **x402 Base Mainnet USDC (`$0.05`):** `GET https://api.skdatalabs.com/v1/kyb/hyperliquid-hip3?symbol=NVDA`
+## Supported Interfaces
+- **Remote HTTP MCP:** `https://api.skdatalabs.com/mcp` -> tool `verify_hyperliquid_hip3_compliance`
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.8.0"]`
+- **REST Endpoint (`$0.06` x402 / 1 API credit; `?sample=1` free read-only preview):**
+  `GET https://api.skdatalabs.com/v1/kyb/hyperliquid-hip3?coin=XYZ&sample=1`
+- **Returned Fields:** `verdict` (`PASS | REVIEW | BLOCK`), `hip3MarketMetadata`, `deployerOfacScreening`, `referenceEntityKyb`, and SHA-256 `_provenance`.
 
-## 2. Cross-Builder HIP-3 Price & Funding Arbitrage Scan (`SKArbitra`)
-- **Remote MCP (`0` keys):** `https://polymarket-intel-x402.injured187.workers.dev/mcp` -> tool `scan_hyperliquid_hip3_arbitrage` (optional `query`: `"NVDA"`, `limit`: `10`)
-- **x402 Base Mainnet USDC (`$0.02`):** `GET https://polymarket-intel-x402.injured187.workers.dev/v1/hl/hip3-arbitrage?limit=10`
+## Security & Permission Scope
+- **Verified HTTPS Endpoint:** Communicates over HTTPS with `https://api.skdatalabs.com` (OpenAPI 3.1 schema at `https://api.skdatalabs.com/openapi.json`).
+- **Local Environment Isolation:** Does not execute local shell scripts, install unpinned packages, modify local files, or read local credentials, cookies, or private keys.
+- **Human Authorization Boundary:** Unauthenticated queries support `?sample=1` (`$0.00` read-only schema preview); authenticated or paid `x402` requests run only when explicitly configured and authorized by the user.
