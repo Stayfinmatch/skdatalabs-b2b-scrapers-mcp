@@ -9,7 +9,7 @@ Evaluates Hyperliquid HIP-3 permissionless perp markets and deployer `0x` addres
 
 ## Supported Interfaces
 - **Remote HTTP MCP:** `https://api.skdatalabs.com/mcp` -> tool `verify_hyperliquid_hip3_compliance`
-- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.8.0"]`
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.9.0"]`
 - **REST Endpoint (`$0.06` x402 / 1 API credit; `?sample=1` free read-only preview):**
   `GET https://api.skdatalabs.com/v1/kyb/hyperliquid-hip3?coin=XYZ&sample=1`
 - **Returned Fields:** `verdict` (`PASS | REVIEW | BLOCK`), `hip3MarketMetadata`, `deployerOfacScreening`, `referenceEntityKyb`, and SHA-256 `_provenance`.
