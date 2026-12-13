@@ -9,7 +9,7 @@ Read-only provider verification and B2B directory search across the official US 
 
 ## Supported Interfaces
 - **Remote HTTP MCP:** `https://api.skdatalabs.com/mcp` -> tool `verify_or_search_us_healthcare_npi`
-- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.8.0"]`
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.9.0"]`
 - **REST Endpoint (`$0.05` x402 / 1 API credit; `?sample=1` free preview):**
   `GET https://api.skdatalabs.com/v1/kyb/us-healthcare-npi?state=TX&specialty=Clinic&limit=10&sample=1`
 - **Apify Storefront:** `https://apify.com/skdatalabs/us-healthcare-clinics-doctors-npi-oig-emails-scraper`
