@@ -1,10 +1,22 @@
 ---
 name: prediction-market-arbitrage-scanner
-description: "Scan real-time Polymarket vs Kalshi cross-venue arbitrage spreads, Hyperliquid HIP-3 cross-builder TradFi and pre-IPO price and funding arbitrage, 5m/15m CLOB momentum movers, $500/$2,500 orderbook slippage, and multi-chain EVM and Solana Token RugCheck risk via Remote MCP or x402 Base USDC."
+description: "Read-only market analytics reference for comparing public prediction-market probabilities (Polymarket and Kalshi orderbook spreads), Hyperliquid HIP-3 market metadata, and public ERC-20/SPL token contract liquidity metrics."
 ---
 
-# SKArbitra — Venue Arbitrage (`v2.4.1` by SK Data Labs)
+# Public Prediction-Market Spread & Token Contract Analytics (`SK Data Labs`)
 
-Attested by Base ERC-8004 Verified Agent **`#1234420` (`SKArbitra — Venue Arbitrage`)**.
-- **Remote MCP (`5` Tools):** `https://polymarket-intel-x402.injured187.workers.dev/mcp`
-- **x402 Base USDC Endpoints:** `/v1/prediction-markets/top-arb` (`$0.005`), `/v1/polymarket/alpha-movers` (`$0.01`), `/v1/polymarket/orderbook-edge` (`$0.01`), `/v1/crypto/token-risk` (`$0.015`), `/v1/prediction-markets/arbitrage` (`$0.02`), `/v1/hl/hip3-arbitrage` (`$0.02`).
+Provides read-only analytical snapshots of public prediction-market probabilities, orderbook depth metrics, and public smart-contract liquidity indicators. Does not place orders, hold custody, or execute trades.
+
+## Supported Read-Only Tools (via Version-Pinned MCP Config)
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.8.0"]`
+- **Read-Only Analytical Tools:**
+  - `preview_polymarket_kalshi_arbitrage` — Read-only cross-venue probability spread snapshot (`query`)
+  - `preview_polymarket_alpha_movers` — Read-only 5m/15m public probability change monitor (`query`, `sortBy`)
+  - `preview_polymarket_orderbook_slippage` — Read-only public L2 orderbook depth & spread estimator (`query`)
+  - `check_token_rug_risk` — Read-only public ERC-20 / SPL contract metadata & DEX liquidity check (`address`, `chain`)
+- **Counterparty & Agent Compliance MCP:** `https://api.skdatalabs.com/mcp`
+
+## Security & Permission Scope
+- **Verified HTTPS Endpoint:** Communicates over HTTPS with `https://api.skdatalabs.com` (OpenAPI 3.1 schema at `https://api.skdatalabs.com/openapi.json`).
+- **Local Environment Isolation:** Does not execute local shell scripts, install unpinned packages, modify local files, or read local credentials, cookies, or private keys.
+- **Human Authorization Boundary:** Unauthenticated queries support `?sample=1` (`$0.00` read-only schema preview); authenticated or paid `x402` requests run only when explicitly configured and authorized by the user.
