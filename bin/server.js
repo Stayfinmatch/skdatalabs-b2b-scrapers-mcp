@@ -19,7 +19,7 @@ function postJsonRpc(urlStr, rpcBody, apifyToken, timeoutMs = 180000) {
       "Content-Type": "application/json",
       "Accept": "application/json",
       "Content-Length": payload.length,
-      "User-Agent": "skdatalabs-b2b-mcp/1.7.0"
+      "User-Agent": "skdatalabs-b2b-mcp/1.8.0"
     };
     if (apifyToken) headers["Authorization"] = `Bearer ${apifyToken}`;
     const req = https.request(
@@ -46,7 +46,7 @@ async function handleToolCall(name, args) {
   if (SKV_V34.HANDLERS[name]) return await SKV_V34.HANDLERS[name](args || {});
   if (EXTRA_44.HANDLERS[name]) return await EXTRA_44.HANDLERS[name](args || {});
   const targetUrl = POLY_TOOLS.has(name) ? POLY_MCP_URL : KYB_MCP_URL;
-  const apifyToken = (process.env.APIFY_TOKEN || "").trim();
+  const apifyToken = (process.env.SKVERITY_API_KEY || process.env.APIFY_TOKEN || "").trim();
   const rpcRes = await postJsonRpc(
     targetUrl,
     { jsonrpc: "2.0", id: Date.now(), method: "tools/call", params: { name, arguments: args || {} } },
@@ -78,7 +78,7 @@ rl.on("line", async (line) => {
         result: {
           protocolVersion: (req.params && req.params.protocolVersion) || "2025-06-18",
           capabilities: { tools: { listChanged: false } },
-          serverInfo: { name: "skdatalabs-b2b-mcp", version: "1.7.0" }
+          serverInfo: { name: "skdatalabs-b2b-mcp", version: "1.8.0" }
         }
       });
     } else if (req.method === "tools/list") {
