@@ -2,5 +2,8 @@
   "$schema": "https://glama.ai/mcp/schemas/server.json",
   "maintainers": [
     "Stayfinmatch"
-  ]
+  ],
+  "name": "SKVerity Payment Firewall, TRON/EVM USDT Freeze & 46 Official B2B Registries MCP",
+  "description": "36-tool MCP server for 1-call TRON/EVM stablecoin payment firewall, Tether freeze & MultiSig detection, ISO-13616 IBAN supplier invoice KYB, D1 supplier wallet continuity, and 46 official verified B2B lead registries.",
+  "remoteMcpUrl": "https://api.skdatalabs.com/mcp"
 }
