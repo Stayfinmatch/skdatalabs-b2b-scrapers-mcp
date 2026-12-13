@@ -1,11 +1,25 @@
 ---
 name: cloud-and-funded-startups-b2b-leads
-description: "Source verified B2B decision-maker emails, direct phones, Authorized Officials, and LinkedIn URLs across 42 official government and enterprise partner registries including US Healthcare 7M+ NPI, USDOT FMCSA, USAspending GovCon, SEC Form D Startups, AWS, IBM, Red Hat, FedRAMP, Microsoft, Cisco, and SAP."
+description: "Query verified B2B company records and corporate contact channels across 46 official government and enterprise partner registries (SEC Form D startups, USAspending federal contractors, AWS, IBM, Red Hat, FedRAMP, Microsoft, Cisco, SAP, Fortinet, FDA 510k, Building Permits, Healthcare NPI)."
 ---
 
-# SKVerity — 42-Registry Verified B2B Lead Intelligence (`v2.6.1` by SK Data Labs)
+# SK Data Labs — 46-Registry Verified B2B Lead Directory (`v3.7.2`)
 
-- **Remote MCP (`25` Tools):** `https://api.skdatalabs.com/mcp` | **Local Stdio MCP (`30` Tools):** `npx -y skdatalabs-b2b-mcp`
-- **3-Lead Sample (`$0.02`):** `GET https://api.skdatalabs.com/v1/b2b/sample-leads?registry=us-healthcare-npi`
-- **50-Lead Enriched Batch (`$0.50` = `$0.01/lead`):** `GET https://api.skdatalabs.com/v1/b2b/leads?registry=aws&country=US&limit=50`
-- **Catalog:** `GET https://api.skdatalabs.com/v1/b2b/registries` | `https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp`
+Read-only access to structured B2B company records sourced from 46 public government and enterprise partner directories.
+
+## Supported Interfaces
+- **Remote HTTP MCP (`36` tools):** `https://api.skdatalabs.com/mcp`
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.8.0"]`
+- **Free Registry Catalog:** `GET https://api.skdatalabs.com/v1/b2b/registries`
+- **Reference Endpoints (`https://api.skdatalabs.com`, add `?sample=1` for `$0.00` preview):**
+  - `GET /v1/b2b/sample-leads?registry=aws` (`$0.02` — 3 sample records from any of 46 registries)
+  - `GET /v1/b2b/federal-award-winners?agency=dod` (`$0.08` — recent US Federal Contract Award Winners from USAspending.gov)
+  - `GET /v1/sec/form-d-daily?minAmountUsd=1000000` (`$0.10` — recent US SEC EDGAR Form D filings)
+  - `GET /v1/b2b/partners?source=microsoft&country=US` (`$0.12` — 20-company Microsoft Partner / France INSEE batch)
+  - `GET /v1/b2b/leads?registry=aws&country=US&limit=25` (`$0.18` — enriched B2B company batch)
+- **Clay Workbook Templates:** `https://skdatalabs.com/clay`
+
+## Security & Permission Scope
+- **Verified HTTPS Endpoint:** Communicates over HTTPS with `https://api.skdatalabs.com` (OpenAPI 3.1 schema at `https://api.skdatalabs.com/openapi.json`).
+- **Local Environment Isolation:** Does not execute local shell scripts, install unpinned packages, modify local files, or read local credentials, cookies, or private keys.
+- **Human Authorization Boundary:** Unauthenticated queries support `?sample=1` (`$0.00` read-only schema preview); authenticated or paid `x402` requests run only when explicitly configured and authorized by the user.
