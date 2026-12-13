@@ -3,7 +3,7 @@
   "maintainers": [
     "Stayfinmatch"
   ],
-  "name": "SKVerity Payment Firewall, TRON/EVM USDT Freeze & 46 Official B2B Registries MCP",
-  "description": "36-tool MCP server for 1-call TRON/EVM stablecoin payment firewall, Tether freeze & MultiSig detection, ISO-13616 IBAN supplier invoice KYB, D1 supplier wallet continuity, and 46 official verified B2B lead registries.",
+  "name": "SKVerity 9-Chain Payment Firewall (TRON, Solana, EVM) & 46 Official B2B Registries MCP",
+  "description": "36-tool MCP server for 1-call pre-payment compliance across TRON, Solana (SPL/Token-2022), Ethereum, Base, BNB, Arbitrum, Polygon, OP Mainnet & Avalanche (USDt0 isBlocked, USDC, OFAC, D1 supplier continuity, IBAN KYB) + 46 official B2B lead registries.",
   "remoteMcpUrl": "https://api.skdatalabs.com/mcp"
 }
