@@ -1,8 +1,8 @@
 {
   "name": "skdatalabs-b2b-mcp",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "mcpName": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
-  "description": "SKVerity v3.7.2 & SK Data Labs MCP Server: 1-Call Agent & Supplier Payment Firewall, TRON/EVM USDT Freeze Preflight (INCOMING_TRANSFER_RISK), ISO-13616 IBAN Invoice KYB, D1 Supplier Continuity & 46 Official B2B Registries.",
+  "description": "SKVerity v3.9.0 9-Chain Payment Firewall (TRON, Solana SPL/Token-2022, Ethereum, Base, BNB, Arbitrum, Polygon, OP Mainnet, Avalanche), USDt0/USDC Freeze KYB, IBAN Risk & 46 Official B2B Registries.",
   "keywords": [
     "mcp",
     "model-context-protocol",
@@ -36,7 +36,13 @@
     "ofac-kyb",
     "payment-firewall",
     "supplier-kyb",
-    "iban-validation"
+    "iban-validation",
+    "solana",
+    "arbitrum",
+    "polygon",
+    "optimism",
+    "avalanche",
+    "usdt0"
   ],
   "license": "MIT",
   "homepage": "https://skdatalabs.com",
