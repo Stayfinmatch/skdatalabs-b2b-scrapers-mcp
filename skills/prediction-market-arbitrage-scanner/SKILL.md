@@ -8,7 +8,7 @@ description: "Read-only market analytics reference for comparing public predicti
 Provides read-only analytical snapshots of public prediction-market probabilities, orderbook depth metrics, and public smart-contract liquidity indicators. Does not place orders, hold custody, or execute trades.
 
 ## Supported Read-Only Tools (via Version-Pinned MCP Config)
-- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.8.0"]`
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.9.0"]`
 - **Read-Only Analytical Tools:**
   - `preview_polymarket_kalshi_arbitrage` — Read-only cross-venue probability spread snapshot (`query`)
   - `preview_polymarket_alpha_movers` — Read-only 5m/15m public probability change monitor (`query`, `sortBy`)
