@@ -1,21 +1,26 @@
 ---
 name: skverity-tron-wire-preflight
-description: "Pre-payment TRON TRC-20 USDT, Ethereum L1, BNB Chain & Base stablecoin freeze & continuity gatekeeper (v3.7.2). Detects live Tether blacklists (INCOMING_TRANSFER_RISK sinkhole trap), Pending MultiSig addBlackList(0x0ecb93c0), BNB vs ETH cross-chain signals, 26,342+ OFAC SDN/CSL & D1 supplier wallet swaps."
+description: "Read-only TRON TRC-20 USDT, Ethereum L1, BNB Chain, and Base stablecoin preflight check (SKVerity v3.7.2). Reports token contract freeze state (transferCapabilities), Pending MultiSig proposals, BNB vs Ethereum cross-chain signals, 26,342+ OFAC/CSL entries, and supplier wallet continuity."
 ---
 
 # SKVerity TRON & Multi-Chain Stablecoin Wire-Preflight (`v3.7.2`)
 
-Screen single stablecoin payouts or 1,000-row ERP/Excel CSV batches **before** signing on TRON, Ethereum L1, BNB Smart Chain, Base, Stellar, or XRPL.
+Use this reference to inspect stablecoin recipient addresses on TRON, Ethereum L1, BNB Smart Chain, Base, Stellar, or XRPL prior to user-approved settlement.
 
-## Live Interfaces
-- **1-Call Payment Firewall (`$0.16`):** `GET https://api.skdatalabs.com/v1/kyb/payment-firewall?wallet=T...&supplier=Name`
-- **Wire-Preflight API (`$0.14` on Base `USDC` or BNB Chain gasless `USD1`/`U`; `?sample=1` free):** `GET https://api.skdatalabs.com/v1/kyb/wire-preflight?wallet=T...&supplier=Name`
-- **Supplier Continuity & Audit CSV:** `POST /v1/suppliers/register`, `GET /v1/suppliers/history`, `GET /v1/treasury/evidence?format=csv`
-- **Apify Batch CSV Actor #45 (`v1.2`):** https://apify.com/skdatalabs/tron-usdt-freeze-wire-preflight-kyb
-- **1-Click Clay Shared Workbook:** https://app.clay.com/shared-workbook/share_0tpy5xd5JJfXdGNTQgk
+## Supported Interfaces
+- **Streamable HTTP Remote MCP:** `https://api.skdatalabs.com/mcp` -> tool `preflight_tron_evm_stablecoin_wire`
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.8.0"]`
+- **REST Endpoint (`$0.14` x402 / 1 API credit; `?sample=1` free read-only preview):**
+  `GET https://api.skdatalabs.com/v1/kyb/wire-preflight?wallet=TZ2ueDzhLTuYEBceS9QpSYTXJicFMBWh4P&chain=tron&sample=1`
+- **Batch CSV Review on Apify Store (`v1.2`):** `https://apify.com/skdatalabs/tron-usdt-freeze-wire-preflight-kyb`
+- **Clay Shared Workbook Template:** `https://app.clay.com/shared-workbook/share_0tpy5xd5JJfXdGNTQgk`
 
-## `v3.7.2` Technical Guarantees
-1. **`INCOMING_TRANSFER_RISK` (`transferCapabilities`):** Frozen TRON/ETH Tether USDT contracts block `transfer`/`transferFrom` out (`canSendTokens: false`) while STILL allowing incoming transfers (`canReceiveTokens: true`, `incomingTransferRisk: "CRITICAL_BLACKHOLE_TRAP"`).
-2. **BNB Chain vs. Ethereum L1 Separation:** Reports native BNB token transferability (`BNB_TOKEN_NATIVE_TRANSFERABLE`) separately from Ethereum L1 issuer blacklists (`ETHEREUM_USDT_BLACKLISTED_CROSSCHAIN_SIGNAL` -> `REVIEW`).
-3. **Strict `checksCoverage`:** Never emits false `PASS` when an upstream RPC or OFAC sync is unreachable (`HOLD_AND_RETRY_UNVERIFIED_CHECKS`).
-4. **Idempotent x402 Replay:** Retrying a settled `PAYMENT-SIGNATURE` returns cached `200 OK` (`X-SKVerity-Idempotent-Replay: true`) with `$0.00` extra charge.
+## Key `v3.7.2` Verification Guarantees
+1. **`transferCapabilities`:** Distinguishes outgoing freeze (`canSendTokens: false`) from incoming blackhole risk (`canReceiveTokens: true`, `incomingTransferRisk: "CRITICAL_BLACKHOLE_TRAP"` on frozen TRON/Ethereum Tether USDT).
+2. **BNB Chain vs. Ethereum L1 Separation:** Reports native BNB token transferability (`BNB_TOKEN_NATIVE_TRANSFERABLE`) separately from cross-chain Ethereum L1 issuer blacklists (`ETHEREUM_USDT_BLACKLISTED_CROSSCHAIN_SIGNAL` -> `REVIEW`).
+3. **`checksCoverage` Completeness:** Lists `completedChecks` and `unverifiedChecks`; unreachable RPCs downgrade to `REVIEW` (`HOLD_AND_RETRY_UNVERIFIED_CHECKS`).
+
+## Security & Permission Scope
+- **Verified HTTPS Endpoint:** Communicates over HTTPS with `https://api.skdatalabs.com` (OpenAPI 3.1 schema at `https://api.skdatalabs.com/openapi.json`).
+- **Local Environment Isolation:** Does not execute local shell scripts, install unpinned packages, modify local files, or read local credentials, cookies, or private keys.
+- **Human Authorization Boundary:** Unauthenticated queries support `?sample=1` (`$0.00` read-only schema preview); authenticated or paid `x402` requests run only when explicitly configured and authorized by the user.
