@@ -2,5 +2,9 @@
   "$schema": "https://glama.ai/mcp/schemas/server.json",
   "maintainers": [
     "Stayfinmatch"
-  ]
+  ],
+  "name": "SKVerity FinTech KYB, 9-Chain Payment Firewall & Official B2B Registries MCP",
+  "icon": "https://api.skdatalabs.com/logo.svg",
+  "description": "Pre-payment US Treasury OFAC SDN screening, ISO-13616 IBAN MOD-97, live EU VIES VAT, GLEIF Level-2 ownership, 9-chain USDT/USDC freeze & approval-drain firewall, Polymarket-Kalshi L2 arbitrage, and official B2B registry tools.",
+  "remoteMcpUrl": "https://api.skdatalabs.com/mcp"
 }
