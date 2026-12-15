@@ -1,0 +1,601 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SKVerity FinTech Compliance, OFAC Sanctions, IBAN/VAT KYB & 9-Chain Payment Firewall API",
+    "version": "2.0.0",
+    "description": "Always-warm Multi-Tenant Server Actor (<450ms latency, 0 cold start, 15 focused FinTech compliance tools). Connect any Streamable-HTTP MCP client to `POST /mcp` using `Authorization: Bearer <YOUR_APIFY_TOKEN>`, or call REST endpoints below directly. Discovery (`GET /`, `GET /health`, `GET /openapi.json`, `initialize`, `tools/list`, `?sample=1`) and 0-match results are 100% FREE ($0.00). Supplier IBAN & payout wallet continuity baselines are cryptographically isolated per Apify user (`X-Apify-User-ID`) in Cloudflare D1."
+  },
+  "servers": [
+    {
+      "url": "https://skdatalabs--skverity-payment-firewall-kyb-b2b-mcp.apify.actor"
+    }
+  ],
+  "tags": [
+    {
+      "name": "1. MCP & Free Discovery ($0.00)",
+      "description": "Streamable-HTTP Model Context Protocol endpoint (`POST /mcp`, 15 pure FinTech/KYB tools) & free health/chain inspection."
+    },
+    {
+      "name": "2. 9-Chain Stablecoin Payment Firewall & Wallet Security",
+      "description": "Pre-payment USDT/USDC/PYUSD smart-contract freeze, pending Tether MultiSig, address-poisoning, EIP-7702 approval-drain & accounting CSV across TRON, Solana & 7 EVM chains."
+    },
+    {
+      "name": "3. OFAC Sanctions, Supplier Invoice IBAN/VAT & Corporate KYB",
+      "description": "Sub-50ms US Treasury OFAC SDN (26,340+ entities/wallets \u2014 Chainalysis oracle replacement), 78-country ISO-13616 IBAN MOD-97, stateful BEC bank-swap alerts, EU VIES VAT, Global GLEIF LEI, INSEE & SEC EDGAR."
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "ApifyBearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "Your standard Apify API Token (`apify_api_...`)."
+      },
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "Apify API Token (`Authorization: Bearer <APIFY_TOKEN>`)"
+      }
+    }
+  },
+  "security": [
+    {
+      "BearerAuth": []
+    }
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "tags": [
+          "1. MCP & Free Discovery ($0.00)"
+        ],
+        "operationId": "getServerMetadata",
+        "summary": "Server Metadata, 15-Tool MCP Quick-Start & PPE Pricing ($0.00 Free)",
+        "responses": {
+          "200": {
+            "description": "Server metadata JSON"
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "tags": [
+          "1. MCP & Free Discovery ($0.00)"
+        ],
+        "operationId": "getServerHealth",
+        "summary": "Multi-Tenant Server & Upstream SKVerity v3.9.2 Health ($0.00 Free)",
+        "responses": {
+          "200": {
+            "description": "Health check JSON"
+          }
+        }
+      }
+    },
+    "/mcp": {
+      "post": {
+        "tags": [
+          "1. MCP & Free Discovery ($0.00)"
+        ],
+        "operationId": "postStreamableHttpMcp",
+        "summary": "Official Streamable-HTTP MCP Endpoint (15 Focused FinTech, Sanctions, IBAN & Firewall Tools)",
+        "description": "`initialize` and `tools/list` are 100% FREE ($0.00). `tools/call` bills the matching Pay-Per-Event tier ONLY when a verified compliance verdict or non-empty audit is returned.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              },
+              "example": {
+                "jsonrpc": "2.0",
+                "id": 1,
+                "method": "tools/call",
+                "params": {
+                  "name": "check_supplier_invoice_risk",
+                  "arguments": {
+                    "query": "Siemens Aktiengesellschaft",
+                    "iban": "DE89370400440532013000",
+                    "vat": "DE129274202"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 MCP response"
+          }
+        }
+      }
+    },
+    "/v1/kyb/payment-firewall": {
+      "get": {
+        "tags": [
+          "2. 9-Chain Stablecoin Payment Firewall & Wallet Security"
+        ],
+        "operationId": "runPaymentFirewall",
+        "summary": "1-Call 9-Chain Stablecoin Pre-Payment Firewall (ALLOW / HOLD / BLOCK) [PPE: payment-firewall-or-invoice-audit]",
+        "parameters": [
+          {
+            "name": "wallet",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "TKHuVq1oKVruCGLvqVexFs6dawKv6fQgFs"
+            }
+          },
+          {
+            "name": "chain",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "tron"
+            }
+          },
+          {
+            "name": "supplier",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "Acme Logistics Ltd"
+            }
+          },
+          {
+            "name": "amountUsd",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "example": 25000
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Deterministic ALLOW / HOLD / BLOCK decision + SHA-256 proof"
+          }
+        }
+      }
+    },
+    "/v1/kyb/wire-preflight": {
+      "get": {
+        "tags": [
+          "2. 9-Chain Stablecoin Payment Firewall & Wallet Security"
+        ],
+        "operationId": "preflightStablecoinWire",
+        "summary": "9-Chain USDT/USDC Smart-Contract Freeze & Pending Tether MultiSig Preflight [PPE: payment-firewall-or-invoice-audit]",
+        "parameters": [
+          {
+            "name": "wallet",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "chain",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "tron"
+            }
+          },
+          {
+            "name": "chains",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "all_evm"
+            }
+          },
+          {
+            "name": "token",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "USDT"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Live bytecode blacklist & pending MultiSig preflight report"
+          }
+        }
+      }
+    },
+    "/v1/kyb/address-poisoning-guard": {
+      "get": {
+        "tags": [
+          "2. 9-Chain Stablecoin Payment Firewall & Wallet Security"
+        ],
+        "operationId": "detectAddressPoisoning",
+        "summary": "9-Chain Zero-Value & Vanity Dust Address-Poisoning Lookalike Guard [PPE: payment-firewall-or-invoice-audit]",
+        "parameters": [
+          {
+            "name": "wallet",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "candidateRecipient",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "chain",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "tron"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Address poisoning & vanity lookalike risk report"
+          }
+        }
+      }
+    },
+    "/v1/kyb/approval-drain-audit": {
+      "get": {
+        "tags": [
+          "2. 9-Chain Stablecoin Payment Firewall & Wallet Security"
+        ],
+        "operationId": "auditWalletApprovalsAndEip7702",
+        "summary": "7-Chain EVM & TRON Unlimited Approval-Drain, Permit2 & EIP-7702 Delegation Audit [PPE: payment-firewall-or-invoice-audit]",
+        "parameters": [
+          {
+            "name": "wallet",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "chain",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "ethereum"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "EIP-7702 delegation & unlimited token allowance security audit"
+          }
+        }
+      }
+    },
+    "/v1/accounting/stablecoin-reconcile": {
+      "get": {
+        "tags": [
+          "2. 9-Chain Stablecoin Payment Firewall & Wallet Security"
+        ],
+        "operationId": "reconcileStablecoinAccountingCsv",
+        "summary": "9-Chain Confirmed Stablecoin Transfers & Counterparty Audit Reconciliation (CSV + JSON) [PPE: b2b-verified-leads-batch]",
+        "parameters": [
+          {
+            "name": "wallet",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "chain",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "tron"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "example": 25
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "ERP-ready stablecoin ledger CSV + counterparty sanctions audit"
+          }
+        }
+      }
+    },
+    "/v1/kyb/sanctions-check": {
+      "get": {
+        "tags": [
+          "3. OFAC Sanctions, Supplier Invoice IBAN/VAT & Corporate KYB"
+        ],
+        "operationId": "screenSanctionsFast",
+        "summary": "Sub-50ms US Treasury OFAC SDN Sanctions Screen (26,340+ Entities & Crypto Wallets) [PPE: kyb-or-sanctions-check]",
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "Siemens Aktiengesellschaft"
+            }
+          },
+          {
+            "name": "wallet",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "DE"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Instant CLEAR / REVIEW / BLOCK sanctions verdict"
+          }
+        }
+      }
+    },
+    "/v1/kyb/invoice-risk": {
+      "post": {
+        "tags": [
+          "3. OFAC Sanctions, Supplier Invoice IBAN/VAT & Corporate KYB"
+        ],
+        "operationId": "checkSupplierInvoiceRisk",
+        "summary": "Supplier Invoice ISO-13616 IBAN MOD-97, EU VIES VAT, GLEIF LEI & Stateful BEC Swap KYB [PPE: payment-firewall-or-invoice-audit]",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              },
+              "example": {
+                "query": "Siemens Aktiengesellschaft",
+                "iban": "DE89370400440532013000",
+                "vat": "DE129274202",
+                "country": "DE",
+                "invoiceAmountUsd": 48500
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Invoice fraud & IBAN/VAT verification report"
+          }
+        }
+      }
+    },
+    "/v1/kyb/gatekeeper": {
+      "get": {
+        "tags": [
+          "3. OFAC Sanctions, Supplier Invoice IBAN/VAT & Corporate KYB"
+        ],
+        "operationId": "screenSanctionsAndOwnershipGatekeeper",
+        "summary": "Deep OFAC SDN + GLEIF Level-2 Ultimate Parent Ownership Gatekeeper [PPE: payment-firewall-or-invoice-audit]",
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "Siemens AG"
+            }
+          },
+          {
+            "name": "vat",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "DE129274202"
+            }
+          },
+          {
+            "name": "lei",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "wallet",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "CLEAR / REVIEW / BLOCK with GLEIF parent tree"
+          }
+        }
+      }
+    },
+    "/v1/kyb/verify": {
+      "get": {
+        "tags": [
+          "3. OFAC Sanctions, Supplier Invoice IBAN/VAT & Corporate KYB"
+        ],
+        "operationId": "verifyCompanyKyb",
+        "summary": "Verify Corporate Legal Status (EU VIES VAT, Global GLEIF LEI, France INSEE, US SEC EDGAR) [PPE: kyb-or-sanctions-check]",
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "Siemens AG"
+            }
+          },
+          {
+            "name": "vat",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "DE129274202"
+            }
+          },
+          {
+            "name": "lei",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "siret",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "DE"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Verified legal entity record + SHA-256 proof"
+          }
+        }
+      }
+    },
+    "/v1/kyb/full-report": {
+      "get": {
+        "tags": [
+          "3. OFAC Sanctions, Supplier Invoice IBAN/VAT & Corporate KYB"
+        ],
+        "operationId": "getFullKybDueDiligenceReport",
+        "summary": "Institutional 5-Registry KYB Due Diligence Dossier & 0-100 Trust Score [PPE: b2b-verified-leads-batch]",
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "Siemens Aktiengesellschaft"
+            }
+          },
+          {
+            "name": "vat",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "DE129274202"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "DE"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Multi-registry institutional due diligence dossier"
+          }
+        }
+      }
+    },
+    "/v1/kyb/erc8004-agent-trust": {
+      "get": {
+        "tags": [
+          "3. OFAC Sanctions, Supplier Invoice IBAN/VAT & Corporate KYB"
+        ],
+        "operationId": "scanErc8004AgentTrust",
+        "summary": "Base Mainnet ERC-8004 & x402 Counterparty AI Agent Anti-Spoof Trust Check [PPE: kyb-or-sanctions-check]",
+        "parameters": [
+          {
+            "name": "agentId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "1234430"
+            }
+          },
+          {
+            "name": "domain",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "api.skdatalabs.com"
+            }
+          },
+          {
+            "name": "wallet",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "ERC-8004 NFT & bidirectional domain verification"
+          }
+        }
+      }
+    }
+  }
+}
