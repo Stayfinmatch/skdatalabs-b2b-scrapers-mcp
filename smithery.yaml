@@ -1,4 +1,3 @@
-# Smithery.ai MCP Server Configuration — SKVerity v3.9.0 (9-Chain Firewall) & SK Data Labs (36 Tools)
 startCommand:
   type: http
   configSchema:
@@ -6,7 +5,7 @@ startCommand:
     properties:
       skverityApiKey:
         type: string
-        description: "Optional SKVerity API key (skv_live_...) for higher monthly quotas (5 free trial calls/day included without a key; free 50-call key at https://skdatalabs.com/#get-api-key)."
+        description: "Optional SKVerity API key (skv_live_...) for paid quotas (6 free zero-auth trial calls/day included; free 50-call developer key via POST https://api.skdatalabs.com/v1/keys/free)."
   exampleConfig:
     skverityApiKey: ""
 remoteUrl: "https://api.skdatalabs.com/mcp"
