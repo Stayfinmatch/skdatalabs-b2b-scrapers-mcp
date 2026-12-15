@@ -1,0 +1,185 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "AI Visibility, GEO, 16-Bot AI Crawler & llms.txt v2 Agency Auditor API",
+    "version": "1.0.0",
+    "description": "Always-warm Multi-Tenant Paid MCP (`/mcp`) and REST API for Generative Engine Optimization (GEO): audits 16 AI search & training crawlers, validates and auto-generates spec-compliant `llms.txt v2` files, extracts JSON-LD entities, fingerprints 35+ tech-stack signatures, checks DNS/SPF/DMARC trust, enriches agency leads with direct emails & outreach pitches, and probes public AI citation graphs."
+  },
+  "servers": [
+    {
+      "url": "https://skdatalabs--ai-visibility-geo-llms-txt-auditor-mcp.apify.actor"
+    }
+  ],
+  "tags": [
+    {
+      "name": "System & MCP",
+      "description": "Health telemetry and Streamable HTTP JSON-RPC 2.0 MCP endpoint."
+    },
+    {
+      "name": "GEO & llms.txt Auditing",
+      "description": "Deterministic 16-bot AI crawler, llms.txt v2, Schema.org & agency lead enrichment endpoints."
+    },
+    {
+      "name": "Citations & Benchmarks",
+      "description": "Public AI grounding/citation graph probes and multi-competitor GEO benchmarks."
+    }
+  ],
+  "paths": {
+    "/health": {
+      "get": {
+        "tags": [
+          "System & MCP"
+        ],
+        "operationId": "getHealth",
+        "summary": "Always-warm server health & tool count ($0.00)",
+        "responses": {
+          "200": {
+            "description": "Server healthy"
+          }
+        }
+      }
+    },
+    "/mcp": {
+      "post": {
+        "tags": [
+          "System & MCP"
+        ],
+        "operationId": "postMcpJsonRpc",
+        "summary": "Streamable HTTP MCP JSON-RPC 2.0 endpoint (5 GEO Tools)",
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 response"
+          }
+        }
+      }
+    },
+    "/v1/geo/audit": {
+      "post": {
+        "tags": [
+          "GEO & llms.txt Auditing"
+        ],
+        "operationId": "auditDomainGeo",
+        "summary": "Full 360-degree GEO, 16-bot AI crawler, llms.txt v2 & agency lead audit",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "domain"
+                ],
+                "properties": {
+                  "domain": {
+                    "type": "string",
+                    "example": "stripe.com"
+                  },
+                  "enrichContacts": {
+                    "type": "boolean",
+                    "default": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Deterministic GEO audit report with SHA-256 proof"
+          }
+        }
+      }
+    },
+    "/v1/geo/generate-llms-txt": {
+      "post": {
+        "tags": [
+          "GEO & llms.txt Auditing"
+        ],
+        "operationId": "generateLlmsTxtV2",
+        "summary": "Auto-generate an AST-validated llms.txt v2 file from any live website",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "domain"
+                ],
+                "properties": {
+                  "domain": {
+                    "type": "string",
+                    "example": "linear.app"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Generated llms.txt v2 Markdown & HTML head discovery tag"
+          }
+        }
+      }
+    },
+    "/v1/geo/citations": {
+      "post": {
+        "tags": [
+          "Citations & Benchmarks"
+        ],
+        "operationId": "probeBrandCitations",
+        "summary": "Probe public AI grounding & citation graphs (Wikidata, Wikipedia, HN, StackOverflow + optional Perplexity BYOK)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "domain"
+                ],
+                "properties": {
+                  "domain": {
+                    "type": "string",
+                    "example": "stripe.com"
+                  },
+                  "brandName": {
+                    "type": "string",
+                    "example": "Stripe"
+                  },
+                  "topicQuery": {
+                    "type": "string",
+                    "example": "online payment processing API"
+                  },
+                  "perplexityApiKey": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Citation authority metrics and verified reference URLs"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "Apify API Token (`Authorization: Bearer <APIFY_TOKEN>`)"
+      }
+    }
+  },
+  "security": [
+    {
+      "BearerAuth": []
+    }
+  ]
+}
