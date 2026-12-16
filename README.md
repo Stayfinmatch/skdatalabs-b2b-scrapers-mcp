@@ -3,8 +3,8 @@
 [![Glama MCP Score](https://glama.ai/mcp/servers/Stayfinmatch/skdatalabs-b2b-scrapers-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Stayfinmatch/skdatalabs-b2b-scrapers-mcp)
 
 Institutional B2B Compliance, Verified Registry Intelligence & Cross-Venue Arbitrage across two Base ERC-8004 Verified Agents:
-- **`SKVerity — Global KYB & B2B` (`#1234430` · `v2.6.0`)**: `https://api.skdatalabs.com` (`25` Remote MCP tools, `14` x402 routes, `42` B2B registries)
-- **`SKArbitra — Venue Arbitrage` (`#1234420` · `v2.4.0`)**: `https://polymarket-intel-x402.injured187.workers.dev` (`5` Remote MCP tools, `6` x402 routes)
+- **`SKVerity — Global KYB & B2B` (`#1234430` · `v3.9.5`)**: `https://api.skdatalabs.com` (`25` Remote MCP tools, `14` x402 routes, `42` B2B registries)
+- **`SKArbitra — Venue Arbitrage` (`#1234420` · `v1.1.5`)**: `https://polymarket-intel-x402.injured187.workers.dev` (`5` Remote MCP tools, `6` x402 routes)
 
 <!-- SKDATALABS_3_PILLARS_ROUTER_START -->
 ## Choose the Right Product Suite (3 Focused Lines — Zero Overlap)
@@ -13,7 +13,7 @@ To keep agent context windows lean and integration paths unambiguous, **SK Data 
 
 | Product Suite | Target Buyer & Use Case | Focused Endpoints / Tools | Fiat REST, Paid MCP & Web3 Access |
 | :--- | :--- | :--- | :--- |
-| **1. SKVerity `v3.9.4`**<br>*(FinTech & Web3 Payment Firewall)* | CFOs, PayFi / OTC desks, Accounts Payable & AI payment agents | **15 pure compliance tools**: US Treasury OFAC SDN (`<50ms`), 78-country ISO-13616 IBAN MOD-97, live EU VIES VAT, GLEIF Level-2 parents, ERC-8004 agent trust & 9-chain USDT/USDC freeze/drain firewall | • [API.market REST (`$9–$79/mo`)](https://api.market/store/sk-data-labs/skverity-payment-firewall)<br>• [Apify Standby MCP (`#47 v2.0.2`)](https://apify.com/skdatalabs/skverity-payment-firewall-kyb-b2b-mcp)<br>• [x402 USDC (`api.skdatalabs.com`)](https://api.skdatalabs.com/.well-known/x402.json) |
+| **1. SKVerity `v3.9.5`**<br>*(FinTech & Web3 Payment Firewall)* | CFOs, PayFi / OTC desks, Accounts Payable & AI payment agents | **15 pure compliance tools**: US Treasury OFAC SDN (`<50ms`), 78-country ISO-13616 IBAN MOD-97, live EU VIES VAT, GLEIF Level-2 parents, ERC-8004 agent trust & 9-chain USDT/USDC freeze/drain firewall | • [API.market REST (`$9–$79/mo`)](https://api.market/store/sk-data-labs/skverity-payment-firewall)<br>• [Apify Standby MCP (`#47 v2.0.2`)](https://apify.com/skdatalabs/skverity-payment-firewall-kyb-b2b-mcp)<br>• [x402 USDC (`api.skdatalabs.com`)](https://api.skdatalabs.com/.well-known/x402.json) |
 | **2. SKArbitra `v1.1.5`**<br>*(Prediction Markets & DeFi Quant)* | Polymarket/Kalshi traders, Hyperliquid bots & DEX sniper agents | **5 pure quant tools**: Strict twin Polymarket vs. Kalshi arbitrage (fee-adjusted), CLOB L2 `$500`/`$2,500` VWAP slippage, live `5m`/`15m` momentum, Hyperliquid HIP-3 funding APR & 7-chain RugCheck | • [Open-Source Arb Bot Template](https://github.com/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template)<br>• [API.market REST (`$9–$79/mo`)](https://api.market/store/sk-data-labs/polymarket-kalshi-hip3-quant)<br>• [Apify Standby MCP (`#48 v1.1.5`)](https://apify.com/skdatalabs/polymarket-kalshi-hyperliquid-rugcheck-mcp)<br>• [x402 Quant Bazaar (`$0.005–$0.02`)](https://polymarket-intel-x402.injured187.workers.dev/.well-known/x402.json) |
 | **3. SK Data Labs B2B**<br>*(Official Registry Scrapers & Clay)* | RevOps, outbound agencies, freight brokers & GovCon BD teams | **Official government & partner scrapers**: USDOT FMCSA Trucking (`MC` + `BIPD` + emails), SEC Form D funded startups, USAspending GovCon winners, Healthcare NPI & SAP/Microsoft/AWS/Red Hat partners | • [Apify B2B Storefront](https://apify.com/skdatalabs)<br>• [Hugging Face Sample Datasets](https://huggingface.co/SkDataLabs)<br>• `npx -y skdatalabs-b2b-mcp` |
 
@@ -33,7 +33,7 @@ npx -y skdatalabs-b2b-mcp
 npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp
 ```
 
-## Flagship `v2.6.0` / `v2.4.0` Capabilities
+## Flagship `v3.9.5` / `v1.1.5` Capabilities
 - **Hyperliquid HIP-3 Market, Builder & Wallet KYB (`/v1/kyb/hyperliquid-hip3`, `$0.05` / `verify_hyperliquid_hip3_compliance`)**: Screens trader & builder deployer/oracle `0x` wallets against OFAC SDN, links equities & pre-IPO perps (`NVDA`, `TSLA`, `SPACEX`, `OPENAI`) to live US SEC EDGAR (`10-K` / `Form D`) & GLEIF LEI, and flags `>=90%` streaming OI-cap saturation & builder fee multipliers.
 - **Hyperliquid HIP-3 Cross-Builder Arbitrage (`/v1/hl/hip3-arbitrage`, `$0.02` / `scan_hyperliquid_hip3_arbitrage`)**: Scans all active HIP-3 builder DEXes (`xyz`, `flx`, `vntl`, `hyna`, `km`) for same-L1 cross-builder mark-price spreads, delta-neutral annualized funding rate carry, and `>=75%` OI-cap squeeze alerts.
 - **Supplier Invoice & IBAN MOD-97 Risk Gate (`/v1/kyb/invoice-risk`, `$0.05` / `check_supplier_invoice_risk`)**: ISO 13616 IBAN checksum + EU VIES/GLEIF domicile mismatch detection + OFAC SDN (`PASS | REVIEW | BLOCK`).
@@ -79,7 +79,7 @@ Full interactive hub & `POST /v1/integrations/clay/push` streamer docs: **https:
 <!-- SK_CLAY_10_END -->
 
 <!-- SK_V372_SCHEMA_START -->
-## SKVerity `v3.9.4` — 9-Chain Payment Firewall (TRON, Solana & 7 EVM), Chain-by-Chain Playbook & Schema Reference
+## SKVerity `v3.9.5` — 9-Chain Payment Firewall (TRON, Solana & 7 EVM), Chain-by-Chain Playbook & Schema Reference
 
 - **Full Chain-by-Chain Agent & Engineer Playbook (`llms-full.txt`):** [`https://api.skdatalabs.com/llms-full.txt`](https://api.skdatalabs.com/llms-full.txt) (also mirrored in [`CHAIN_PLAYBOOK.md`](./CHAIN_PLAYBOOK.md))
 - **Live Machine-Readable Contract & Selector Matrix:** [`https://api.skdatalabs.com/v1/kyb/supported-chains`](https://api.skdatalabs.com/v1/kyb/supported-chains)
