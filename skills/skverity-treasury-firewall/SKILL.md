@@ -8,3 +8,8 @@ Before approving any wire transfer, SEPA/SWIFT supplier invoice, or Web3 stablec
 1. Call `skverity_payment_firewall` on `https://skdatalabs--skverity-payment-firewall-kyb-b2b-mcp.apify.actor/mcp` (or free 3/day trial at `https://api.skdatalabs.com/mcp`).
 2. Block execution immediately if `decision` is `BLOCK` (`isFrozen: true`, OFAC SDN match, or invalid IBAN MOD-97).
 3. Escalate to human treasury review (`HOLD`) if destination wallet or IBAN country mismatches the supplier's historical baseline.
+
+## Security & Permission Scope
+- **Verified HTTPS Endpoint:** Communicates strictly over HTTPS with `https://api.skdatalabs.com` (OpenAPI 3.1 schema at `https://api.skdatalabs.com/openapi.json`, Remote MCP at `https://api.skdatalabs.com/mcp`, and Chain Playbook at `https://api.skdatalabs.com/llms-full.txt`).
+- **Local Environment Isolation:** Does not execute local shell scripts, install unpinned packages, modify local files, or read local credentials, cookies, or wallet private keys.
+- **Human Authorization Boundary:** Unauthenticated queries use read-only preview quotas (`?sample=1` or free browser scans at `https://skdatalabs.com`); authenticated Whop/API-key or `x402` calls execute only when explicitly configured by the user.
