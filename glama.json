@@ -3,8 +3,7 @@
   "maintainers": [
     "Stayfinmatch"
   ],
-  "name": "SKVerity FinTech KYB, 9-Chain Payment Firewall & Official B2B Registries MCP",
-  "icon": "https://api.skdatalabs.com/logo.svg",
-  "description": "Pre-payment US Treasury OFAC SDN screening, ISO-13616 IBAN MOD-97, live EU VIES VAT, GLEIF Level-2 ownership, 9-chain USDT/USDC freeze & approval-drain firewall, Polymarket-Kalshi L2 arbitrage, and official B2B registry tools.",
+  "name": "SK Data Labs \u2014 Polymarket-Kalshi Quant, 9-Chain USDT Preflight, IBAN Firewall & US B2B Vault MCP",
+  "description": "Remote Streamable-HTTP & stdio MCP server unifying Polymarket vs Kalshi arbitrage & L2 slippage, 9-chain USDT/USDC freeze & address-poisoning preflight, supplier IBAN/VIES/OFAC verification, and fresh US B2B buying-trigger feeds.",
   "remoteMcpUrl": "https://api.skdatalabs.com/mcp"
 }
