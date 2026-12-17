@@ -1,8 +1,8 @@
 {
   "name": "skdatalabs-b2b-mcp",
-  "version": "1.9.0",
+  "version": "2.0.0",
   "mcpName": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
-  "description": "SKVerity v3.9.0 9-Chain Payment Firewall (TRON, Solana SPL/Token-2022, Ethereum, Base, BNB, Arbitrum, Polygon, OP Mainnet, Avalanche), USDt0/USDC Freeze KYB, IBAN Risk & 46 Official B2B Registries.",
+  "description": "SK Data Labs MCP v2.0: Polymarket vs Kalshi Arbitrage & CLOB L2 Slippage, 9-Chain USDT/USDC Freeze Preflight, Supplier IBAN/VIES/OFAC Firewall & US Daily B2B Buying-Triggers Vault (Whop keys + x402).",
   "keywords": [
     "mcp",
     "model-context-protocol",
@@ -42,7 +42,12 @@
     "polygon",
     "optimism",
     "avalanche",
-    "usdt0"
+    "usdt0",
+    "arbitrage",
+    "usdt",
+    "sec-form-d",
+    "govcon",
+    "whop"
   ],
   "license": "MIT",
   "homepage": "https://skdatalabs.com",
