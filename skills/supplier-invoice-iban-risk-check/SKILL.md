@@ -9,7 +9,7 @@ Evaluates vendor invoices across mathematical ISO-13616 `MOD-97` IBAN rules, off
 
 ## Supported Interfaces
 - **Remote MCP:** `https://api.skdatalabs.com/mcp` -> tool `check_supplier_invoice_risk`
-- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.9.0"]`
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@2.0.0"]`
 - **REST Endpoint (`$0.06` x402 / 1 API credit; `?sample=1` free preview):**
   `GET https://api.skdatalabs.com/v1/kyb/invoice-risk?query=Danone&iban=FR7630006000011234567890189&country=FR&sample=1`
 - **Returned Fields:** `verdict` (`PASS | REVIEW | FAIL`), `ibanValidation`, `ibanCountryMismatch`, `verifiedRegistries`, `ofacScreening`, `checksCoverage`, and `_provenance` SHA-256 hash.
