@@ -9,7 +9,7 @@ Read-only queries across 6 official US municipal Socrata open-data building perm
 
 ## Supported Interfaces
 - **Remote HTTP MCP:** `https://api.skdatalabs.com/mcp` -> tool `preview_b2b_leads_instant` (`registry: "us-building-permits"`)
-- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.9.0"]` -> tool `search_us_commercial_building_permits`
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@2.0.0"]` -> tool `search_us_commercial_building_permits`
 - **Apify Storefront:** `https://apify.com/skdatalabs/us-commercial-building-permits-leads`
 - **REST Sample Preview (`$0.00` with `&sample=1`):**
   `GET https://api.skdatalabs.com/v1/b2b/sample-leads?registry=us-building-permits&sample=1`
