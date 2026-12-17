@@ -9,7 +9,7 @@ Read-only access to structured B2B company records sourced from 46 public govern
 
 ## Supported Interfaces
 - **Remote HTTP MCP (`36` tools):** `https://api.skdatalabs.com/mcp`
-- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.9.0"]`
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@2.0.0"]`
 - **Free Registry Catalog:** `GET https://api.skdatalabs.com/v1/b2b/registries`
 - **Reference Endpoints (`https://api.skdatalabs.com`, add `?sample=1` for `$0.00` preview):**
   - `GET /v1/b2b/sample-leads?registry=aws` (`$0.02` — 3 sample records from any of 46 registries)
