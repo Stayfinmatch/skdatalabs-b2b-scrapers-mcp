@@ -9,7 +9,7 @@ Aggregates 5 official corporate, tax, procurement, and sanctions registries in p
 
 ## Supported Interfaces
 - **Remote HTTP MCP:** `https://api.skdatalabs.com/mcp` -> tool `get_company_research_pack`
-- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.9.0"]`
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@2.0.0"]`
 - **REST Endpoint (`$0.16` x402 / 1 API credit; `?sample=1` free preview):**
   `GET https://api.skdatalabs.com/v1/research/company-pack?query=Danone&country=FR&sample=1`
 
