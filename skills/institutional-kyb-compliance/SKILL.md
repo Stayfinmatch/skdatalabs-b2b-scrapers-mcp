@@ -9,7 +9,7 @@ Provides read-only corporate verification and sanctions screening attested by Ba
 
 ## Supported Interfaces
 - **Remote HTTP MCP (`36` tools):** `https://api.skdatalabs.com/mcp`
-- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@1.9.0"]`
+- **Version-Pinned Stdio MCP Config:** `"command": "npx", "args": ["skdatalabs-b2b-mcp@2.0.0"]`
 
 ## Reference Endpoints (`https://api.skdatalabs.com`, add `?sample=1` for `$0.00` preview)
 - `GET /v1/kyb/sanctions-check` (`$0.01`) — Fast OFAC SDN + Trade.gov CSL entity & crypto wallet check
