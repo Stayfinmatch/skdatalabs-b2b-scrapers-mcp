@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
-  "title": "SKVerity 9-Chain Payment Firewall (TRON, Solana, EVM) & 46 B2B Tools",
-  "description": "9-chain TRON, Solana & EVM payment firewall, USDt0/USDC freeze, IBAN KYB & 46 B2B registries.",
-  "version": "1.9.0",
+  "title": "SK Data Labs: Polymarket-Kalshi Quant, 9-Chain USDT, IBAN & US B2B MCP",
+  "description": "Polymarket-Kalshi arbitrage, 9-chain USDT freeze, supplier IBAN/OFAC KYB & US B2B triggers.",
+  "version": "2.0.0",
   "websiteUrl": "https://skdatalabs.com",
   "repository": {
     "url": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "skdatalabs-b2b-mcp",
-      "version": "1.9.0",
+      "version": "2.0.0",
       "transport": {
         "type": "stdio"
       },
