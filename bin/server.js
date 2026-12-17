@@ -19,7 +19,7 @@ function postJsonRpc(urlStr, rpcBody, apifyToken, timeoutMs = 180000) {
       "Content-Type": "application/json",
       "Accept": "application/json",
       "Content-Length": payload.length,
-      "User-Agent": "skdatalabs-b2b-mcp/1.9.0"
+      "User-Agent": "skdatalabs-b2b-mcp/2.0.0"
     };
     if (apifyToken) headers["Authorization"] = `Bearer ${apifyToken}`;
     const req = https.request(
@@ -78,7 +78,7 @@ rl.on("line", async (line) => {
         result: {
           protocolVersion: (req.params && req.params.protocolVersion) || "2025-06-18",
           capabilities: { tools: { listChanged: false } },
-          serverInfo: { name: "skdatalabs-b2b-mcp", version: "1.9.0" }
+          serverInfo: { name: "skdatalabs-b2b-mcp", version: "2.0.0" }
         }
       });
     } else if (req.method === "tools/list") {
