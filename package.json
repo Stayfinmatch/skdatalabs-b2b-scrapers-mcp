@@ -59,11 +59,12 @@
     "name": "SK Data Labs"
   },
   "bin": {
-    "skdatalabs-b2b-mcp": "bin/server.js"
+    "skdatalabs-b2b-mcp": "bin/tdqs_glama_wrapper.mjs"
   },
   "files": [
     "bin",
     "README.md",
     "server.json"
-  ]
+  ],
+  "main": "bin/tdqs_glama_wrapper.mjs"
 }
