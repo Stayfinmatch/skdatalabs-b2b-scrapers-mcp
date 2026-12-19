@@ -1,14 +1,16 @@
 # SK Data Labs — `SKVerity` & `SKArbitra` (`30` Zero-Key MCP Tools · `42` Official Registries · `20` x402 USDC Routes)
 
 <!-- SKDL_EXEC_README_START -->
-## ⚡ v2.1.0 Update — Zero-Key Safe Execution Router, Verified Polymarket Builder & Pump.fun Anti-Rug ($0 API Fee)
+## ⚡ Golem v6.0 — 5-Tool Non-Custodial Execution MCP (`skarbitra-mcp`) & 24/7 Polymarket Stop-Loss Daemon
 
-- **45-Tool Remote Streamable-HTTP MCP (Zero Install):** `claude mcp add --transport http skdatalabs https://api.skdatalabs.com/mcp`
-- **48-Tool Local Stdio MCP (`npm v2.1.0`):** `npx -y skdatalabs-b2b-mcp` | **Solana CLI Guard (`v1.1.0`):** `npx -y solana-agent-preflight-guard`
-- **Install All Open Agent Skills (`skills.sh` / Claude Code / Cursor / OpenClaw):** `npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp`
-- **Multi-Chain Safe Swap & Cross-Chain Bridge (`0.20%` EVM / `0.25%` Cross-Chain & Solana vs `1.0%` Bots):** `https://api.skdatalabs.com/v1/execute/safe-swap`
-- **Official Verified Polymarket Builder (`SKArbitra` · `10,000` Gasless Relayer Txs/Day):** `https://api.skdatalabs.com/v1/polymarket/build-order` (`builderCode`: `0x7074929bc31e74ccad1b34a2e0514f472762d62038ff8fbf4af266377e8bfb1d`)
-- **Pump.fun `Token-2022` Anti-Rug + Unsigned Tx (`-11%` Platform Fee via Code `Skdatalabs`):** `https://api.skdatalabs.com/v1/pumpfun/safe-trade` ([https://pump.fun/u/Skdatalabs](https://pump.fun/u/Skdatalabs))
+- **Install Lean 5-Tool Crypto Execution MCP (Zero B2B Bloat):** `claude mcp add skarbitra -- npx -y skarbitra-mcp`
+- **Run 24/7 Polymarket Stop-Loss & Trailing-Stop Watcher (Outside LLM — $0 Token Burn):**
+  `npx -y skarbitra-mcp --guard --wallet 0xYourPolygonWallet --trailing-stop 10 --hard-stop 15 --take-profit 30`
+- **Execute Non-Custodial Multi-Chain Swap / Polygon Bridge (`0.20%-0.25%` vs `1.0%` Bots):**
+  `npx -y skarbitra-mcp --swap --chain base --in ETH --out USDC --amount 10000000000000000 --broadcast`
+- **Safe Pump.fun `Token-2022` Anti-Rug Buy/Sell (`-11%` Fee Code `Skdatalabs` -> [https://pump.fun/u/Skdatalabs](https://pump.fun/u/Skdatalabs)):**
+  `npx -y skarbitra-mcp --pump <SOLANA_MINT> --action buy --amount 0.1 --broadcast`
+- **Full 48-Tool KYB + Compliance + Execution Hub (`SKVerity`):** `npx -y skdatalabs-b2b-mcp` | Remote: `https://api.skdatalabs.com/mcp`
 <!-- SKDL_EXEC_README_END -->
 
 
