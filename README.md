@@ -1,5 +1,17 @@
 # SK Data Labs — `SKVerity` & `SKArbitra` (`30` Zero-Key MCP Tools · `42` Official Registries · `20` x402 USDC Routes)
 
+<!-- SKDL_EXEC_README_START -->
+## ⚡ v2.1.0 Update — Zero-Key Safe Execution Router, Verified Polymarket Builder & Pump.fun Anti-Rug ($0 API Fee)
+
+- **45-Tool Remote Streamable-HTTP MCP (Zero Install):** `claude mcp add --transport http skdatalabs https://api.skdatalabs.com/mcp`
+- **48-Tool Local Stdio MCP (`npm v2.1.0`):** `npx -y skdatalabs-b2b-mcp` | **Solana CLI Guard (`v1.1.0`):** `npx -y solana-agent-preflight-guard`
+- **Install All Open Agent Skills (`skills.sh` / Claude Code / Cursor / OpenClaw):** `npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp`
+- **Multi-Chain Safe Swap & Cross-Chain Bridge (`0.20%` EVM / `0.25%` Cross-Chain & Solana vs `1.0%` Bots):** `https://api.skdatalabs.com/v1/execute/safe-swap`
+- **Official Verified Polymarket Builder (`SKArbitra` · `10,000` Gasless Relayer Txs/Day):** `https://api.skdatalabs.com/v1/polymarket/build-order` (`builderCode`: `0x7074929bc31e74ccad1b34a2e0514f472762d62038ff8fbf4af266377e8bfb1d`)
+- **Pump.fun `Token-2022` Anti-Rug + Unsigned Tx (`-11%` Platform Fee via Code `Skdatalabs`):** `https://api.skdatalabs.com/v1/pumpfun/safe-trade` ([https://pump.fun/u/Skdatalabs](https://pump.fun/u/Skdatalabs))
+<!-- SKDL_EXEC_README_END -->
+
+
 [![Glama MCP Score](https://glama.ai/mcp/servers/Stayfinmatch/skdatalabs-b2b-scrapers-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Stayfinmatch/skdatalabs-b2b-scrapers-mcp)
 
 Institutional B2B Compliance, Verified Registry Intelligence & Cross-Venue Arbitrage across two Base ERC-8004 Verified Agents:
@@ -101,3 +113,8 @@ Full interactive hub & `POST /v1/integrations/clay/push` streamer docs: **https:
 ### 2. Multi-Chain x402 v2 Settlement Rails (`$0.01–$0.22/call`, `$0.00` on HTTP `4xx/5xx`, `?sample=1` free)
 Pay per request on **Base** (`USDC`, Coinbase CDP + PayAI), **BNB Smart Chain** (Gasless EIP-3009 `USD1` & `U` + Permit2 `USDC`/`USDT`, PayAI/B402), **Arbitrum** (`USDC`, PayAI + Dexter), **Polygon** (`USDC`, PayAI + Dexter), **Avalanche** (`USDC`, PayAI + Dexter), **OP Mainnet** (`USDC`, Dexter + PayAI), **Solana** (`SPL USDC`), or **Stellar** (`SEP-41 USDC`); or use a prepaid `skv_live_...` key (`$5/$29/$99/$299` via `/v1/billing/verify-tx` across TRON + all 7 EVM networks).
 <!-- SK_V372_SCHEMA_END -->
+
+## Free Non-Custodial Trade Execution & Verified Builder Endpoints ($0.00 API Call)
+- **Multi-Chain Safe Swap & Cross-Chain Bridge (`0.20%` EVM / `0.25%` Relay Cross-Chain & Solana):** `POST https://api.skdatalabs.com/v1/execute/safe-swap`
+- **Pump.fun & PumpSwap Anti-Rug + Local Unsigned Tx (`-11%` Pump.fun Fee Code `Skdatalabs` -> `https://pump.fun/u/Skdatalabs`):** `POST https://api.skdatalabs.com/v1/pumpfun/safe-trade`
+- **Official Verified Polymarket Builder (`SKArbitra`) Order & Polygon Deposit Builder:** `POST https://api.skdatalabs.com/v1/polymarket/build-order` (`builderCode`: `0x7074929bc31e74ccad1b34a2e0514f472762d62038ff8fbf4af266377e8bfb1d`)
