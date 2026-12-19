@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
-  "title": "SK Data Labs: Polymarket-Kalshi Quant, 9-Chain USDT, IBAN & US B2B MCP",
-  "description": "Polymarket-Kalshi arbitrage, 9-chain USDT freeze, supplier IBAN/OFAC KYB & US B2B triggers.",
-  "version": "2.0.0",
+  "title": "SK Data Labs - Safe Crypto Execution, Polymarket L2 & 46-Registry KYB MCP",
+  "description": "Zero-key anti-rug swap/bridge router (Solana, Pump.fun, EVM), Polymarket SDK & 46 KYB registries.",
+  "version": "2.1.0",
   "websiteUrl": "https://skdatalabs.com",
   "repository": {
     "url": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
@@ -13,37 +13,16 @@
     {
       "registryType": "npm",
       "identifier": "skdatalabs-b2b-mcp",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "transport": {
         "type": "stdio"
-      },
-      "environmentVariables": [
-        {
-          "name": "APIFY_TOKEN",
-          "description": "Optional Apify API Token for custom multi-thousand-lead crawls. Omit for instant zero-key KYB, IBAN Risk, Hyperliquid HIP-3, NPI Healthcare, OFAC Gatekeeper, Company Research Pack, Venue Arbitrage & 42 warmed B2B registries.",
-          "isRequired": false,
-          "isSecret": true,
-          "format": "string"
-        }
-      ]
+      }
     }
   ],
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://api.skdatalabs.com/mcp",
-      "headers": [
-        {
-          "name": "Authorization",
-          "description": "Optional 'Bearer apify_api_...' token for custom crawls. Omit for zero-key SKVerity KYB, IBAN Risk, Hyperliquid HIP-3, NPI & 42 warmed B2B registries.",
-          "isRequired": false,
-          "isSecret": true
-        }
-      ]
-    },
-    {
-      "type": "streamable-http",
-      "url": "https://polymarket-intel-x402.injured187.workers.dev/mcp"
+      "url": "https://api.skdatalabs.com/mcp"
     }
   ]
 }
