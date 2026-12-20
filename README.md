@@ -30,7 +30,7 @@ claude mcp add --transport http skdatalabs-hub https://api.skdatalabs.com/mcp
 | Plan / Rail | Price | Included Quotas & Deliverables | Human Card or Autonomous Agent Action |
 | :--- | :---: | :--- | :--- |
 | **Free Sample** | **$0** | Dynamic `?sample=1` schema previews + **3 monthly MCP previews** (contacts masked) + **25 sandbox calls** | [Get Free Sandbox Key](https://api.skdatalabs.com/clay) |
-| **x402 v2 Auto-Pay** | **$0.01–$0.22** | Spec-compliant **Base EIP-3009 & Solana SPL USDC** settlement on Call #1 (`@x402/fetch`, `$0` on 4xx/5xx) | [`/.well-known/agent-funnel.json`](https://api.skdatalabs.com/.well-known/agent-funnel.json) |
+| **x402 v2 Auto-Pay** | **$0.05 flat** | Spec-compliant **Base EIP-3009 & Solana SPL USDC** settlement on Call #1 (`@x402/fetch`, `$0` on 4xx/5xx) | [`/.well-known/agent-funnel.json`](https://api.skdatalabs.com/.well-known/agent-funnel.json) |
 | **Agent Micro-Pack** | **$5** | **150 full unmasked calls** (`$0.033/call` · **save 80% vs x402**) across all KYB & B2B routes — ideal for `$10–$20` agent wallets | [2-Sec Web3 Unlock (`micro_150`)](https://api.skdatalabs.com/packs#checkout) |
 | **Starter API** | **$29/mo** | **500 full unmasked calls/mo** across all KYB, IBAN, 9-chain USDT Freeze & B2B endpoints + 25 D1 watched vendors | [Unlock Starter ($29)](https://whop.com/sk-data-labs/supplier-iban-invoice-firewall) |
 | **Turnkey B2B CSV Pack** | **$49/mo**<br>*(or $79 1-time)* | **Full Unmasked CSV Exports** (*US FMCSA Freight Brokers* & *SEC Form D Funded Startups*) + **2,500 B2B batches/mo** (**save 91%**) | [Unlock CSV Vault ($49)](https://whop.com/checkout/plan_Ke9MbJdfGpeUo) · [1-Time Kit ($79)](https://whop.com/checkout/plan_xnkYt9ZgHUTUA) |
