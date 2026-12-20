@@ -1,122 +1,42 @@
-# SK Data Labs — `SKVerity` & `SKArbitra` (`30` Zero-Key MCP Tools · `42` Official Registries · `20` x402 USDC Routes)
+# SKVerity & SK Data Labs — 9-Chain Payment Firewall, Global IBAN KYB & 46 Official B2B Lead Registries MCP
 
-<!-- SKDL_EXEC_README_START -->
-## ⚡ Golem v6.0 — 5-Tool Non-Custodial Execution MCP (`skarbitra-mcp`) & 24/7 Polymarket Stop-Loss Daemon
+[![Turnkey B2B CSV Packs](https://img.shields.io/badge/B2B_CSV_Packs-FMCSA_Brokers_%26_SEC_Form_D_($49)-0284c7?style=for-the-badge)](https://api.skdatalabs.com/packs)
+[![Clay 1-Click Hub](https://img.shields.io/badge/Clay_Hub-10_Live_Workbooks-10b981?style=for-the-badge)](https://api.skdatalabs.com/clay)
+[![ERC-8004 Verified](https://img.shields.io/badge/Base_ERC--8004-%231234430_SKVerity-8b5cf6?style=for-the-badge)](https://8004scan.io/agents/base/1234430)
 
-- **Install Lean 5-Tool Crypto Execution MCP (Zero B2B Bloat):** `claude mcp add skarbitra -- npx -y skarbitra-mcp`
-- **Run 24/7 Polymarket Stop-Loss & Trailing-Stop Watcher (Outside LLM — $0 Token Burn):**
-  `npx -y skarbitra-mcp --guard --wallet 0xYourPolygonWallet --trailing-stop 10 --hard-stop 15 --take-profit 30`
-- **Execute Non-Custodial Multi-Chain Swap / Polygon Bridge (`0.20%-0.25%` vs `1.0%` Bots):**
-  `npx -y skarbitra-mcp --swap --chain base --in ETH --out USDC --amount 10000000000000000 --broadcast`
-- **Safe Pump.fun `Token-2022` Anti-Rug Buy/Sell (`-11%` Fee Code `Skdatalabs` -> [https://pump.fun/u/Skdatalabs](https://pump.fun/u/Skdatalabs)):**
-  `npx -y skarbitra-mcp --pump <SOLANA_MINT> --action buy --amount 0.1 --broadcast`
-- **Full 48-Tool KYB + Compliance + Execution Hub (`SKVerity`):** `npx -y skdatalabs-b2b-mcp` | Remote: `https://api.skdatalabs.com/mcp`
-<!-- SKDL_EXEC_README_END -->
+Deterministic pre-payment compliance (**9-chain USDT/USDC Freeze Guard, ISO-13616 IBAN MOD-97, EU VIES VAT, GLEIF Level-2, US Treasury OFAC SDN**) and verified decision-maker leads across **46 official government & enterprise partner registries** — no Apify account required.
 
+## Connect Focused Remote MCP in 10 Seconds (Claude, ChatGPT, Cursor, VS Code)
 
-[![Glama MCP Score](https://glama.ai/mcp/servers/Stayfinmatch/skdatalabs-b2b-scrapers-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Stayfinmatch/skdatalabs-b2b-scrapers-mcp)
-
-Institutional B2B Compliance, Verified Registry Intelligence & Cross-Venue Arbitrage across two Base ERC-8004 Verified Agents:
-- **`SKVerity — Global KYB & B2B` (`#1234430` · `v3.9.5`)**: `https://api.skdatalabs.com` (`25` Remote MCP tools, `14` x402 routes, `42` B2B registries)
-- **`SKArbitra — Venue Arbitrage` (`#1234420` · `v1.1.5`)**: `https://polymarket-intel-x402.injured187.workers.dev` (`5` Remote MCP tools, `6` x402 routes)
-
-<!-- SKDATALABS_3_PILLARS_ROUTER_START -->
-## Choose the Right Product Suite (3 Focused Lines — Zero Overlap)
-
-To keep agent context windows lean and integration paths unambiguous, **SK Data Labs** separates FinTech Compliance, Crypto Quant Execution, and Regulated B2B Lead Scrapers into **3 dedicated suites**:
-
-| Product Suite | Target Buyer & Use Case | Focused Endpoints / Tools | Fiat REST, Paid MCP & Web3 Access |
-| :--- | :--- | :--- | :--- |
-| **1. SKVerity `v3.9.5`**<br>*(FinTech & Web3 Payment Firewall)* | CFOs, PayFi / OTC desks, Accounts Payable & AI payment agents | **15 pure compliance tools**: US Treasury OFAC SDN (`<50ms`), 78-country ISO-13616 IBAN MOD-97, live EU VIES VAT, GLEIF Level-2 parents, ERC-8004 agent trust & 9-chain USDT/USDC freeze/drain firewall | • [API.market REST (`$9–$79/mo`)](https://api.market/store/sk-data-labs/skverity-payment-firewall)<br>• [Apify Standby MCP (`#47 v2.0.2`)](https://apify.com/skdatalabs/skverity-payment-firewall-kyb-b2b-mcp)<br>• [x402 USDC (`api.skdatalabs.com`)](https://api.skdatalabs.com/.well-known/x402.json) |
-| **2. SKArbitra `v1.1.5`**<br>*(Prediction Markets & DeFi Quant)* | Polymarket/Kalshi traders, Hyperliquid bots & DEX sniper agents | **5 pure quant tools**: Strict twin Polymarket vs. Kalshi arbitrage (fee-adjusted), CLOB L2 `$500`/`$2,500` VWAP slippage, live `5m`/`15m` momentum, Hyperliquid HIP-3 funding APR & 7-chain RugCheck | • [Open-Source Arb Bot Template](https://github.com/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template)<br>• [API.market REST (`$9–$79/mo`)](https://api.market/store/sk-data-labs/polymarket-kalshi-hip3-quant)<br>• [Apify Standby MCP (`#48 v1.1.5`)](https://apify.com/skdatalabs/polymarket-kalshi-hyperliquid-rugcheck-mcp)<br>• [x402 Quant Bazaar (`$0.005–$0.02`)](https://polymarket-intel-x402.injured187.workers.dev/.well-known/x402.json) |
-| **3. SK Data Labs B2B**<br>*(Official Registry Scrapers & Clay)* | RevOps, outbound agencies, freight brokers & GovCon BD teams | **Official government & partner scrapers**: USDOT FMCSA Trucking (`MC` + `BIPD` + emails), SEC Form D funded startups, USAspending GovCon winners, Healthcare NPI & SAP/Microsoft/AWS/Red Hat partners | • [Apify B2B Storefront](https://apify.com/skdatalabs)<br>• [Hugging Face Sample Datasets](https://huggingface.co/SkDataLabs)<br>• `npx -y skdatalabs-b2b-mcp` |
-
-<!-- SKDATALABS_3_PILLARS_ROUTER_END -->
-
-## Connect in 10 Seconds (Zero API Keys Required)
+Pick the exact focused endpoint for your workflow so your LLM context stays lean and accurate:
 
 ```bash
-# Option 1 — Remote Streamable-HTTP MCP (Zero Install):
-claude mcp add --transport http skverity https://api.skdatalabs.com/mcp
-claude mcp add --transport http skarbitra https://polymarket-intel-x402.injured187.workers.dev/mcp
+# 1. Pure B2B Lead Registries & Turnkey CSV Packs (FMCSA Freight Brokers, SEC Form D Startups, GovCon, NPI, AWS/MSFT):
+claude mcp add --transport http skdatalabs-b2b https://api.skdatalabs.com/mcp/b2b
 
-# Option 2 — Local 30-Tool Combined Stdio MCP (npm v1.6.1):
-npx -y skdatalabs-b2b-mcp
+# 2. Pure CFO & Crypto Payment Firewall (9-Chain USDT/USDC Freeze, Supplier IBAN/VIES/OFAC, Stablecoin Reconcile):
+claude mcp add --transport http skverity-kyb https://api.skdatalabs.com/mcp/kyb
 
-# Option 3 — Install All 8 Open Agent Skills (skills.sh):
-npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp
+# 3. Combined B2B + KYB Hub (Backward-Compatible Official MCP Registry Endpoint):
+claude mcp add --transport http skdatalabs-hub https://api.skdatalabs.com/mcp
+
+# (Looking for $0 Non-Custodial Polymarket V2, 5m/15m Sniper & Solana/EVM Swaps? Run: npx -y skarbitra-mcp)
 ```
 
-## Flagship `v3.9.5` / `v1.1.5` Capabilities
-- **Hyperliquid HIP-3 Market, Builder & Wallet KYB (`/v1/kyb/hyperliquid-hip3`, `$0.05` / `verify_hyperliquid_hip3_compliance`)**: Screens trader & builder deployer/oracle `0x` wallets against OFAC SDN, links equities & pre-IPO perps (`NVDA`, `TSLA`, `SPACEX`, `OPENAI`) to live US SEC EDGAR (`10-K` / `Form D`) & GLEIF LEI, and flags `>=90%` streaming OI-cap saturation & builder fee multipliers.
-- **Hyperliquid HIP-3 Cross-Builder Arbitrage (`/v1/hl/hip3-arbitrage`, `$0.02` / `scan_hyperliquid_hip3_arbitrage`)**: Scans all active HIP-3 builder DEXes (`xyz`, `flx`, `vntl`, `hyna`, `km`) for same-L1 cross-builder mark-price spreads, delta-neutral annualized funding rate carry, and `>=75%` OI-cap squeeze alerts.
-- **Supplier Invoice & IBAN MOD-97 Risk Gate (`/v1/kyb/invoice-risk`, `$0.05` / `check_supplier_invoice_risk`)**: ISO 13616 IBAN checksum + EU VIES/GLEIF domicile mismatch detection + OFAC SDN (`PASS | REVIEW | BLOCK`).
-- **US Healthcare Clinics & Doctors 7M+ NPI & OIG (`/v1/kyb/us-healthcare-npi`, `$0.05` / `verify_or_search_us_healthcare_npi` + Apify Actor `#42`)**: 7M+ CMS NPPES providers across all 50 US states & DC + Authorized Officials, licenses & OIG compliance.
-- **All-in-One 5-Source Company Research Dossier (`/v1/research/company-pack`, `$0.18` / `get_company_research_pack`)**: Replaces 5 sequential calls (saving 56% vs `$0.41` unbundled) in `<1.5s`.
+## Turnkey B2B Dataset CSV Packs (No `APIFY_TOKEN` Needed)
 
+- **Pack #1 — US FMCSA Licensed Freight Brokers & Insured Trucking Fleets (`4.54M` Registry + Daily New MC Authorities):** Verified `$75,000` broker bonds, `$750K–$5M` BIPD liability coverage, fleet truck counts, officer names & direct MCS-150 emails -> **[Live Preview & 1-Click CSV Download ($49)](https://api.skdatalabs.com/packs)** (`GET /v1/datasets/fmcsa-brokers`)
+- **Pack #2 — US Newly Funded Startups & Funds (`SEC EDGAR Form D` Daily Feed):** Fresh `$500K–$100M+` US venture raises enriched with corporate domains, CEO/Founder names & verified decision-maker emails -> **[Live Preview & 1-Click CSV Download ($49)](https://api.skdatalabs.com/packs)** (`GET /v1/datasets/sec-form-d`)
 
-## Wave 4 Flagship Fresh-Signal & Regulatory Actors (Batch-Array MCP Ready)
+## Unified Pricing & Turnkey Dataset Packs (Single Source of Truth)
 
-- **[US Commercial Building, Solar & HVAC Permits + Contractor Emails](https://apify.com/skdatalabs/us-commercial-building-permits-leads)** (`skdatalabs/us-commercial-building-permits-leads`) — Fresh `$100K+` commercial construction, solar PV/battery, EV-charging & HVAC permits across NYC, Chicago, Seattle, Austin, LA & SF enriched with verified General Contractor websites, `estimating@` / `bids@` / `info@` emails, phones & LinkedIn.
-  - Hosted MCP: `https://mcp.apify.com/?actors=skdatalabs/us-commercial-building-permits-leads`
-  - Sample Dataset: `https://huggingface.co/datasets/SkDataLabs/us-commercial-building-permits-leads`
-- **[FDA 510(k) MedTech Clearances, US Importers & KYB Emails](https://apify.com/skdatalabs/fda-510k-medtech-clearances-kyb)** (`skdatalabs/fda-510k-medtech-clearances-kyb`) — Newly cleared US FDA 510(k) medical devices, US Initial Importers, Foreign Exporters (`DE`, `CH`, `IL`, `JP`) & Contract Manufacturers stitched with FEI IDs, GLEIF/OFAC KYB verdicts, mandatory 21 CFR 807.40 US-Agent emails & corporate contacts.
-  - Hosted MCP: `https://mcp.apify.com/?actors=skdatalabs/fda-510k-medtech-clearances-kyb`
-  - Sample Dataset: `https://huggingface.co/datasets/SkDataLabs/fda-510k-medtech-clearances-kyb`
+| Plan / Pack | Price | Included Monthly Quota & Deliverables | Instant Checkout (Card or Web3) |
+| :--- | :---: | :--- | :--- |
+| **Free Preview** | **$0** | **3 live masked B2B previews/mo** (no key needed) + **25 sandbox calls/mo** (`skv_live_...`) | [Get Free Sandbox Key](https://api.skdatalabs.com/clay) |
+| **Starter API** | **$29/mo** | **500 full unmasked calls/mo** across all KYB, IBAN, 9-chain USDT Freeze & B2B endpoints + 25 D1 watched vendors | [Unlock Starter ($29)](https://whop.com/sk-data-labs/supplier-iban-invoice-firewall) |
+| **Turnkey B2B CSV Pack** | **$49/mo**<br>*(or $79 1-time)* | **Full Unmasked CSV Exports** (*US FMCSA Freight Brokers* & *SEC Form D Funded Startups*) + **2,500 B2B batches/mo** + Clay Webhook | [Unlock CSV Vault ($49)](https://whop.com/checkout/plan_Ke9MbJdfGpeUo) · [1-Time Kit ($79)](https://whop.com/checkout/plan_xnkYt9ZgHUTUA) |
+| **Growth All-in-One** | **$99/mo** | **2,500 full KYB + B2B API calls/mo** + **BOTH Weekly FMCSA & SEC Form D CSV Drops** + 200 D1 watched vendors | [Upgrade Growth ($99)](https://api.skdatalabs.com/packs#checkout) |
+| **Scale / x402 Agents** | **$299/mo**<br>*(or $0.01–$0.22)* | **10,000 API calls/mo** + 2,000 D1 monitors, or headless pay-per-call **x402 USDC** on Base & Solana | [Scale & Web3 2-Sec Unlock](https://api.skdatalabs.com/packs#checkout) |
 
+> **2-Second Non-Custodial Web3 Activation (Zero Signup):** Send `$29`, `$49`, `$99`, or `$299` USDC/USDT on **Base / Ethereum / BNB / Arbitrum** (`0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A`) or **TRON TRC-20** (`TZ2ueDzhLTuYEBceS9QpSYTXJicFMBWh4P`) and paste your `txHash` at **[api.skdatalabs.com/packs](https://api.skdatalabs.com/packs)** (or `POST /v1/billing/verify-tx`).
 
-## SKVerity v3.4.2 — Multi-Chain Stablecoin Wire-Preflight & Headless Web3 Billing (TRON, ETH L1, BNB, Base)
-
-- **Remote Streamable-HTTP MCP (35 Live Tools):** `https://api.skdatalabs.com/mcp`
-- **Interactive & Agent Docs:** `https://api.skdatalabs.com/docs` (`?sample=1` `$0.00` schema preview on all 20 `/v1/*` routes)
-- **Web2 Batch Apify Actor (CSV / Accounting & OTC Teams):** [TRON USDT Freeze & Multi-Chain Stablecoin Wire-Preflight KYB](https://apify.com/skdatalabs/tron-usdt-freeze-wire-preflight-kyb)
-- **Headless On-Chain `txHash` API Key Cashier (`$5 / $29 / $99 / $299`, Zero UI / Zero Email):** TRON `TZ2ueDzhLTuYEBceS9QpSYTXJicFMBWh4P` & EVM `0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A` -> `POST https://api.skdatalabs.com/v1/billing/verify-tx`
-- **Public Web3 Specs & SDK Repository:** `https://github.com/Stayfinmatch/skverity-x402-compliance`
-
-<!-- SK_CLAY_10_START -->
-## Clay Inbound Webhook & Enrichment Templates (10 Public Shared Workbooks)
-
-Clone any pre-built Clay table in 1 click (works on Clay Free plan via native `Pull in data from a Webhook` + HTTP API):
-
-1. **CFO Supplier Invoice IBAN, EU VIES VAT & OFAC Gatekeeper (Actor #46 Webhook)** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpy4ba7t4h5nJAbywo)
-2. **TRON & EVM Stablecoin Freeze & OTC Payout Preflight (Actor #45 v1.1 Webhook)** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpy5xd5JJfXdGNTQgk)
-3. **Enterprise Cloud & AI Partners (AWS, IBM, Red Hat) -> Emails & AI Openers** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpsgz9V4wsqKNXDhxS)
-4. **US FedRAMP Cloud Vendors, 3PAO Auditors & Advisors -> Federal POC Emails** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpsh89jUEGJ2jm7x7s)
-5. **Funded Enterprise AI, GenAI, MLOps & FinOps Vendors ($1M+ Raised) -> Emails** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpshobpxYF8rVM9YEb)
-6. **UK & Germany Regulated High-Ticket B2B (Law, Finance, Audit) -> Direct Emails** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpsip6poMgYVBDeS4m)
-7. **US Newly Funded Startups (SEC Form D) -> $ Raised + CEO Emails** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpq3zrRxpzJ4ReMEdu)
-8. **US SEC RIAs & Family Offices ($100M+ AUM) -> Decision Makers** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpq4s5ciyCEkJU5QED)
-9. **420K+ Cybersecurity & IT MSP Partners (Cisco, Check Point, Fortinet, Microsoft)** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpqerepePazJkJdWNP)
-10. **SAP PartnerEdge Cloud, ERP & AI Partners (15K+ Global Offices)** — [Clone Clay Workbook](https://app.clay.com/shared-workbook/share_0tpqf483AAYrhb8Wmc9)
-
-Full interactive hub & `POST /v1/integrations/clay/push` streamer docs: **https://skdatalabs.com/clay**
-<!-- SK_CLAY_10_END -->
-
-<!-- SK_V372_SCHEMA_START -->
-## SKVerity `v3.9.5` — 9-Chain Payment Firewall (TRON, Solana & 7 EVM), Chain-by-Chain Playbook & Schema Reference
-
-- **Full Chain-by-Chain Agent & Engineer Playbook (`llms-full.txt`):** [`https://api.skdatalabs.com/llms-full.txt`](https://api.skdatalabs.com/llms-full.txt) (also mirrored in [`CHAIN_PLAYBOOK.md`](./CHAIN_PLAYBOOK.md))
-- **Live Machine-Readable Contract & Selector Matrix:** [`https://api.skdatalabs.com/v1/kyb/supported-chains`](https://api.skdatalabs.com/v1/kyb/supported-chains)
-
-### 1. Supported Inspection Networks (9 Primary Blockchains + Stellar & XRPL)
-| Network (`chain`) | Address Format & Routing Rule | Canonical Monitored Stablecoins & Freeze Mechanics |
-| :--- | :--- | :--- |
-| **TRON** (`tron`) | `T...` (34-char Base58Check, auto-detected) | TRC-20 `USDT` (`TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t`) — bypasses `java-tron #6523`, catches `CRITICAL_BLACKHOLE_TRAP` & Pending MultiSig (`TWd4Wr...`) |
-| **Solana** (`solana`) | Base58 (32 decoded bytes; Owner Wallet **or** direct ATA, auto-detected) | SPL `USDC` (`EPjFW...`), SPL `USDT` (`Es9vM...`), Token-2022 `PYUSD` (`2b1kV...` w/ `PermanentDelegate`) via `AccountState === "frozen"` |
-| **Arbitrum One** (`arbitrum`) | `0x...` (pass `chain=arbitrum` or `chains=all_evm`) | Native `USDC` (`0xaf88...5831` `isBlacklisted`), Omnichain `USD₮0` (`0xFd08...Cbb9` `isBlocked` `0xfbac3951`), deprecated `USDC.e` guard (`0xFF97...5CC8`) |
-| **Polygon PoS** (`polygon`) | `0x...` (pass `chain=polygon` or `chains=all_evm`) | Native `USDC` (`0x3c49...3359` `isBlacklisted`), `UChildUSDT0` (`0xc213...8e8F` `isBlocked` `0xfbac3951`), deprecated `USDC.e` guard (`0x2791...4174`) |
-| **OP Mainnet** (`optimism`) | `0x...` (pass `chain=optimism` or `chains=all_evm`) | Native `USDC` (`0x0b2C...Ff85` `isBlacklisted`), `USD₮0` (`0x01bF...1071` `isBlocked` `0xfbac3951`), deprecated `USDC.e` (`0x7F5c...`) & legacy `USDT` (`0x94b0...`) guard |
-| **Avalanche C-Chain** (`avalanche`) | `0x...` (pass `chain=avalanche` or `chains=all_evm`) | Native `USDC` (`0xB97E...8a6E` `isBlacklisted`), Native `USDT` (`0x9702...A8c7` `isBlocked` `0xfbac3951`), deprecated `USDC.e` guard (`0xA7D7...C664`) |
-| **Ethereum L1** (`ethereum`) | `0x...` (default EVM if `chain` omitted) | `USDT` (`0xdAC1...` + Pending MultiSig `0xC6CD...`), `USDC` (`0xA0b8...`), `RLUSD` (`0x8292...`), `PYUSD` (`0x6c3e...`) |
-| **BNB Smart Chain** (`bsc`) | `0x...` (pass `chain=bsc`) | `USDT`, `USDC`, `USD1`, `U` + `CAS20` (`0xCA52...`) policy check; separates native BNB state from Ethereum L1 blacklist contagion |
-| **Base Mainnet** (`base`) | `0x...` (pass `chain=base`) | Circle Native `USDC` (`0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`) |
-| **Stellar & XRPL** | `G...` (`stellar`) / `r...` (`xrpl`) | Stellar `USDC` Horizon `is_authorized` & Ripple `RLUSD` `freeze_peer` + missing trustline protection |
-
-### 2. Multi-Chain x402 v2 Settlement Rails (`$0.01–$0.22/call`, `$0.00` on HTTP `4xx/5xx`, `?sample=1` free)
-Pay per request on **Base** (`USDC`, Coinbase CDP + PayAI), **BNB Smart Chain** (Gasless EIP-3009 `USD1` & `U` + Permit2 `USDC`/`USDT`, PayAI/B402), **Arbitrum** (`USDC`, PayAI + Dexter), **Polygon** (`USDC`, PayAI + Dexter), **Avalanche** (`USDC`, PayAI + Dexter), **OP Mainnet** (`USDC`, Dexter + PayAI), **Solana** (`SPL USDC`), or **Stellar** (`SEP-41 USDC`); or use a prepaid `skv_live_...` key (`$5/$29/$99/$299` via `/v1/billing/verify-tx` across TRON + all 7 EVM networks).
-<!-- SK_V372_SCHEMA_END -->
-
-## Free Non-Custodial Trade Execution & Verified Builder Endpoints ($0.00 API Call)
-- **Multi-Chain Safe Swap & Cross-Chain Bridge (`0.20%` EVM / `0.25%` Relay Cross-Chain & Solana):** `POST https://api.skdatalabs.com/v1/execute/safe-swap`
-- **Pump.fun & PumpSwap Anti-Rug + Local Unsigned Tx (`-11%` Pump.fun Fee Code `Skdatalabs` -> `https://pump.fun/u/Skdatalabs`):** `POST https://api.skdatalabs.com/v1/pumpfun/safe-trade`
-- **Official Verified Polymarket Builder (`SKArbitra`) Order & Polygon Deposit Builder:** `POST https://api.skdatalabs.com/v1/polymarket/build-order` (`builderCode`: `0x7074929bc31e74ccad1b34a2e0514f472762d62038ff8fbf4af266377e8bfb1d`)
