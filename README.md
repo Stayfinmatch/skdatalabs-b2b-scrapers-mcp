@@ -49,10 +49,3 @@ If your team already holds an **Apify Enterprise / Team balance** and needs cust
 - **Global Cloud, AI & Cybersecurity Partner Ecosystems:** [Microsoft Solutions Partners (`374k+`)](https://apify.com/skdatalabs/microsoft-cloud-ai-cybersecurity-partners-emails-scraper) · [AWS Partner Network](https://apify.com/skdatalabs/aws-partner-network-cloud-ai-security-partners-emails-scraper) · [SAP PartnerEdge](https://apify.com/skdatalabs/sap-partneredge-cloud-erp-ai-partners-emails-scraper) · [Cisco / Fortinet / Check Point / Red Hat / IBM / FedRAMP](https://apify.com/skdatalabs)
 - **Healthcare, Legal, Tax & Regulated Professions (US, UK, EU, CA, AU):** [US Healthcare CMS NPI (`7M+` Clinics & Doctors)](https://apify.com/skdatalabs/us-healthcare-clinics-doctors-npi-oig-emails-scraper) · [Germany Doctors (`530k+`)](https://apify.com/skdatalabs/germany-doctors-dentists-specialists-scraper-530k) · [UK SRA Law Firms (`200k+`) & GPhC Pharmacies (`100k+`)](https://apify.com/skdatalabs/uk-pharmacies-pharmacists-scraper-gphc-register-100k) · [France RGE Installers (`60k+`)](https://apify.com/skdatalabs/france-rge-installers-scraper-solar-heat-pumps-renovation)
 
-<!-- SKDL_GLAMA_BACKLINK_START -->
-## Try Online on Glama MCP Inspector
-
-Browse all tools, inspect our Grade-A quality score, and test the live Streamable-HTTP server directly in your browser on Glama:
-- **Glama MCP Connector**: [io.github.Stayfinmatch/skdatalabs-b2b-mcp](https://glama.ai/mcp/connectors/io.github.Stayfinmatch/skdatalabs-b2b-mcp)
-- **Glama MCP Server**: [Stayfinmatch/skdatalabs-b2b-scrapers-mcp](https://glama.ai/mcp/servers/Stayfinmatch/skdatalabs-b2b-scrapers-mcp)
-<!-- SKDL_GLAMA_BACKLINK_END -->
