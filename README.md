@@ -1,58 +1,53 @@
-# SKVerity & SK Data Labs — 9-Chain Payment Firewall, Global IBAN KYB & 46 Official B2B Lead Registries MCP
+# `skdatalabs-b2b-mcp` (v2.6.0) — 46 Official B2B Registries & 9-Chain KYB Firewall MCP
 
-[![Impulse $5 Agent Micro-Pack](https://img.shields.io/badge/Agent_Micro--Pack-$5_(150_Unmasked_Calls)-10b981?style=for-the-badge)](https://api.skdatalabs.com/packs#checkout)
-[![Turnkey B2B CSV Packs](https://img.shields.io/badge/B2B_CSV_Packs-FMCSA_Brokers_%26_SEC_Form_D_($49)-0284c7?style=for-the-badge)](https://api.skdatalabs.com/packs)
-[![ERC-8004 Verified](https://img.shields.io/badge/Base_ERC--8004-%231234430_SKVerity-8b5cf6?style=for-the-badge)](https://8004scan.io/agents/base/1234430)
+[![npm version](https://img.shields.io/npm/v/skdatalabs-b2b-mcp?color=0ea5e9&label=npm)](https://www.npmjs.com/package/skdatalabs-b2b-mcp)
+[![npm downloads](https://img.shields.io/npm/dt/skdatalabs-b2b-mcp?color=10b981&label=downloads)](https://www.npmjs.com/package/skdatalabs-b2b-mcp)
+[![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.Stayfinmatch/skdatalabs-b2b-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Stayfinmatch/skdatalabs-b2b-mcp)
+[![Hugging Face Datasets](https://img.shields.io/badge/Hugging_Face-50_Public_Datasets-f59e0b)](https://huggingface.co/SkDataLabs)
+[![Base ERC-8004 #1234430](https://img.shields.io/badge/Base_ERC--8004-%231234430-8b5cf6)](https://8004scan.io/agents/base/1234430)
 
-Deterministic pre-payment compliance (**9-chain USDT/USDC Freeze Guard, ISO-13616 IBAN MOD-97, EU VIES VAT, GLEIF Level-2, US Treasury OFAC SDN**) and verified decision-maker leads across **46 official government & enterprise partner registries** — engineered for human teams and auto-paying `x402 v2` / Web3 agents.
+Official **zero-dependency**, **single-origin** Model Context Protocol (`MCP`) server for **SK Data Labs** (`io.github.Stayfinmatch/skdatalabs-b2b-mcp` in the Official MCP Registry):
 
-## Connect Focused Remote MCP in 10 Seconds (Claude, ChatGPT, Cursor, VS Code)
+- **`--b2b` (`https://b2b.skdatalabs.com/mcp/b2b`)**: 46 primary government & statutory B2B registries (`SEC EDGAR Form D`, `USDOT FMCSA` freight brokers, `CMS NPPES` 7M+ clinicians, `USAspending.gov`, `UK SRA/FCA/ARB/BACP`, `DE Steuerberater`, `FR RGE/Experts-Comptables`, `NL NOvA`, `CH Doktor.ch`) with `0%` crypto clutter.
+- **`--kyb` (`https://kyb.skdatalabs.com/mcp/kyb`)**: 9-chain USDT/USDC freeze preflight (`EVM`, `Solana SPL & Token-2022 TLV`, `TRON`), `Starknet SNIP-6`, `Celo`, `Circle Arc`, `$0.01` `OFAC SDN` sanctions screen (`/v1/kyb/sanctions-check`), and deterministic `ISO-13616 IBAN MOD-97` + `EU VIES VAT` + `GLEIF LEI` supplier invoice firewall.
+- **Default (`https://api.skdatalabs.com/mcp`)**: Combined backward-compatible Streamable-HTTP MCP gateway.
 
-1. Pure B2B Lead Registries & Turnkey CSV Packs (FMCSA Freight Brokers, SEC Form D Startups, GovCon, NPI, AWS/MSFT):
+> **Supply-Chain & Security Invariant:** `0` external npm dependencies. `0` private keys accepted or stored. Outbound requests are strictly pinned to `ALLOWED_SKDL_HOSTS` (`*.skdatalabs.com`) so bearer credentials can never be relayed to third-party origins.
 
-```bash
-claude mcp add --transport http skdatalabs-b2b https://api.skdatalabs.com/mcp/b2b
-```
+## Quick Connect (`Claude Code`, `Cursor`, `Claude Desktop`)
 
-2. Pure CFO & Crypto Payment Firewall (9-Chain USDT/USDC Freeze, Supplier IBAN/VIES/OFAC, Stablecoin Reconcile):
-
-```bash
-claude mcp add --transport http skverity-kyb https://api.skdatalabs.com/mcp/kyb
-```
-
-3. Combined B2B + KYB Hub (Backward-Compatible Official MCP Registry Endpoint):
+Connect focused B2B or KYB MCP servers via `npx`:
 
 ```bash
-claude mcp add --transport http skdatalabs-hub https://api.skdatalabs.com/mcp
+claude mcp add skdatalabs-b2b -- npx -y skdatalabs-b2b-mcp@latest --b2b
+claude mcp add skverity-kyb -- npx -y skdatalabs-b2b-mcp@latest --kyb
 ```
 
-## Turnkey B2B Dataset CSV Packs & `$5` Agent Micro-Pack (Zero `APIFY_TOKEN` Needed)
+Persist an API key locally (`~/.skdatalabs/credentials.json`, mode `0600`) with zero IDE restart:
 
-- **Impulse `$5` Agent Micro-Pack (`150` Full Unmasked Calls · `$0.033/call`):** Built for autonomous bots & quick developer sprints — send `$5` USDC/USDT on Base, Solana, or TRON and redeem via `POST /v1/billing/verify-tx` (`planId: "micro_150"`). See [`examples/autonomous_agent_x402_and_5usd_micro_pack.mjs`](examples/autonomous_agent_x402_and_5usd_micro_pack.mjs).
-- **Pack #1 — US FMCSA Licensed Freight Brokers & Insured Trucking Fleets (`4.54M` Registry + Daily New MC Authorities):** Verified `$75,000` broker bonds, `$750K–$5M` BIPD liability coverage, fleet truck counts, officer names & direct MCS-150 emails -> **[Live Preview & 1-Click CSV Download ($49)](https://api.skdatalabs.com/packs#fmcsa)**
-- **Pack #2 — US Newly Funded Startups & Funds (`SEC EDGAR Form D` Daily Feed):** Fresh `$500K–$100M+` US venture raises enriched with corporate domains, CEO/Founder names & verified decision-maker emails -> **[Live Preview & 1-Click CSV Download ($49)](https://api.skdatalabs.com/packs#form-d)**
+```bash
+npx -y skdatalabs-b2b-mcp@latest set-key skv_live_YOUR_KEY
+```
 
-## Unified Pricing & Autonomous Agent Super-Funnel (Single Source of Truth)
+## Run Zero-Dependency Unit Test Suite (`5/5` Node TAP Tests)
 
-| Plan / Rail | Price | Included Quotas & Deliverables | Human Card or Autonomous Agent Action |
-| :--- | :---: | :--- | :--- |
-| **Free Sample** | **$0** | Dynamic `?sample=1` schema previews + **3 monthly MCP previews** (contacts masked) + **25 sandbox calls** | [Get Free Sandbox Key](https://api.skdatalabs.com/clay) |
-| **x402 v2 Auto-Pay** | **$0.05 flat** | Spec-compliant **Base EIP-3009 & Solana SPL USDC** settlement on Call #1 (`@x402/fetch`, `$0` on 4xx/5xx) | [`/.well-known/agent-funnel.json`](https://api.skdatalabs.com/.well-known/agent-funnel.json) |
-| **Agent Micro-Pack** | **$5** | **150 full unmasked calls** (`$0.033/call` · **save 80% vs x402**) across all KYB & B2B routes — ideal for `$10–$20` agent wallets | [2-Sec Web3 Unlock (`micro_150`)](https://api.skdatalabs.com/packs#checkout) |
-| **Starter API** | **$29/mo** | **500 full unmasked calls/mo** across all KYB, IBAN, 9-chain USDT Freeze & B2B endpoints + 25 D1 watched vendors | [Unlock Starter ($29)](https://whop.com/sk-data-labs/supplier-iban-invoice-firewall) |
-| **Turnkey B2B CSV Pack** | **$49/mo**<br>*(or $79 1-time)* | **Full Unmasked CSV Exports** (*US FMCSA Freight Brokers* & *SEC Form D Funded Startups*) + **2,500 B2B batches/mo** (**save 91%**) | [Unlock CSV Vault ($49)](https://whop.com/checkout/plan_Ke9MbJdfGpeUo) · [1-Time Kit ($79)](https://whop.com/checkout/plan_xnkYt9ZgHUTUA) |
-| **Growth All-in-One** | **$99/mo** | **2,500 full KYB + B2B API calls/mo** + **BOTH Weekly FMCSA & SEC Form D CSV Drops** + 200 D1 watched vendors | [Upgrade Growth ($99)](https://api.skdatalabs.com/packs#checkout) |
-| **Scale / Fleet** | **$299/mo** | **10,000 API calls/mo** + 2,000 D1 monitors + priority SLA | [Scale & 2-Sec Web3 Unlock](https://api.skdatalabs.com/packs#checkout) |
+Execute in an isolated `/tmp` subshell (`macOS zsh` & `Linux bash` ready):
 
-> **2-Second Autonomous On-Chain Provisioning (`$5` Micro / `$49` Vault / `$99` Growth):** Transfer USDC/USDT on **Base / Ethereum / BNB / Arbitrum** (`0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A`), **Solana** (`4GhPjVaGdArELrHXrVRFNAHSJUiNc4ATM7bhb2gA1Z1p`), or **TRON TRC-20** (`TZ2ueDzhLTuYEBceS9QpSYTXJicFMBWh4P`) and `POST https://api.skdatalabs.com/v1/billing/verify-tx` `{ "txHash": "0x..._or_SolanaSig", "planId": "micro_150" }` for an instant `skv_live_...` key.
+```bash
+(rm -rf /tmp/skdl-b2b-verify && git clone -q https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp.git /tmp/skdl-b2b-verify && cd /tmp/skdl-b2b-verify && npm test && rm -rf /tmp/skdl-b2b-verify)
+```
 
+Query the public 46-registry catalog & deterministic `$0.00` schema fixtures (`?sample=1`):
 
-## Running 10,000–500,000+ Row Custom Enterprise Crawls on Apify? (46 Official Actors)
+```bash
+curl -fsSL -w "\n" "https://b2b.skdatalabs.com/v1/b2b/registries"
+curl -fsSL -w "\n" "https://b2b.skdatalabs.com/v1/datasets/fmcsa-brokers?sample=1"
+curl -fsSL -w "\n" "https://kyb.skdatalabs.com/v1/kyb/sanctions-check?sample=1"
+```
 
-For instant self-serve CSV packs (`$49`), `$5` Agent Micro-Packs (`150` calls), Clay enrichment (`$29–$99/mo`), or headless `x402 v2` agent calls, use **[api.skdatalabs.com/packs](https://api.skdatalabs.com/packs)** directly with **zero Apify account required**.
-If your team already holds an **Apify Enterprise / Team balance** and needs custom 50,000+ row crawls, all **46 official SK Data Labs extractors** are live at **[apify.com/skdatalabs](https://apify.com/skdatalabs)**:
+## Documentation & Specifications
 
-- **US Buying Triggers & Logistics:** [US FMCSA Trucking Fleets & Freight Brokers (`4.54M` · MC + `$75K` Bond + BIPD + Direct Emails)](https://apify.com/skdatalabs/us-fmcsa-trucking-fleets-freight-brokers-emails-scraper) · [US Newly Funded Startups (`SEC Form D` & Founder Emails)](https://apify.com/skdatalabs/us-newly-funded-startups-sec-form-d-emails-scraper) · [US Federal Contract Winners (`USAspending` GovCon)](https://apify.com/skdatalabs/us-federal-contract-award-winners-govcon-emails-scraper) · [US SEC RIAs & Family Offices (`40k+`)](https://apify.com/skdatalabs/us-sec-investment-advisers-ria-scraper)
-- **Global Cloud, AI & Cybersecurity Partner Ecosystems:** [Microsoft Solutions Partners (`374k+`)](https://apify.com/skdatalabs/microsoft-cloud-ai-cybersecurity-partners-emails-scraper) · [AWS Partner Network](https://apify.com/skdatalabs/aws-partner-network-cloud-ai-security-partners-emails-scraper) · [SAP PartnerEdge](https://apify.com/skdatalabs/sap-partneredge-cloud-erp-ai-partners-emails-scraper) · [Cisco / Fortinet / Check Point / Red Hat / IBM / FedRAMP](https://apify.com/skdatalabs)
-- **Healthcare, Legal, Tax & Regulated Professions (US, UK, EU, CA, AU):** [US Healthcare CMS NPI (`7M+` Clinics & Doctors)](https://apify.com/skdatalabs/us-healthcare-clinics-doctors-npi-oig-emails-scraper) · [Germany Doctors (`530k+`)](https://apify.com/skdatalabs/germany-doctors-dentists-specialists-scraper-530k) · [UK SRA Law Firms (`200k+`) & GPhC Pharmacies (`100k+`)](https://apify.com/skdatalabs/uk-pharmacies-pharmacists-scraper-gphc-register-100k) · [France RGE Installers (`60k+`)](https://apify.com/skdatalabs/france-rge-installers-scraper-solar-heat-pumps-renovation)
-
+- **B2B Registries API Reference**: [https://b2b.skdatalabs.com/docs](https://b2b.skdatalabs.com/docs)
+- **SKVerity KYB & Treasury Firewall Docs**: [https://kyb.skdatalabs.com/docs](https://kyb.skdatalabs.com/docs)
+- **50 Public Dataset Mirrors**: [https://huggingface.co/SkDataLabs](https://huggingface.co/SkDataLabs)
+- **License**: MIT (`LICENSE`)
