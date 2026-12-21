@@ -8,14 +8,21 @@ Deterministic pre-payment compliance (**9-chain USDT/USDC Freeze Guard, ISO-1361
 
 ## Connect Focused Remote MCP in 10 Seconds (Claude, ChatGPT, Cursor, VS Code)
 
+1. Pure B2B Lead Registries & Turnkey CSV Packs (FMCSA Freight Brokers, SEC Form D Startups, GovCon, NPI, AWS/MSFT):
+
 ```bash
-# 1. Pure B2B Lead Registries & Turnkey CSV Packs (FMCSA Freight Brokers, SEC Form D Startups, GovCon, NPI, AWS/MSFT):
 claude mcp add --transport http skdatalabs-b2b https://api.skdatalabs.com/mcp/b2b
+```
 
-# 2. Pure CFO & Crypto Payment Firewall (9-Chain USDT/USDC Freeze, Supplier IBAN/VIES/OFAC, Stablecoin Reconcile):
+2. Pure CFO & Crypto Payment Firewall (9-Chain USDT/USDC Freeze, Supplier IBAN/VIES/OFAC, Stablecoin Reconcile):
+
+```bash
 claude mcp add --transport http skverity-kyb https://api.skdatalabs.com/mcp/kyb
+```
 
-# 3. Combined B2B + KYB Hub (Backward-Compatible Official MCP Registry Endpoint):
+3. Combined B2B + KYB Hub (Backward-Compatible Official MCP Registry Endpoint):
+
+```bash
 claude mcp add --transport http skdatalabs-hub https://api.skdatalabs.com/mcp
 ```
 
