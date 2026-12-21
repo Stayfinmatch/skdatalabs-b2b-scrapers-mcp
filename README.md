@@ -3,6 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/skdatalabs-b2b-mcp?color=0ea5e9&label=npm)](https://www.npmjs.com/package/skdatalabs-b2b-mcp)
 [![npm downloads](https://img.shields.io/npm/dt/skdatalabs-b2b-mcp?color=10b981&label=downloads)](https://www.npmjs.com/package/skdatalabs-b2b-mcp)
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.Stayfinmatch/skdatalabs-b2b-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Stayfinmatch/skdatalabs-b2b-mcp)
+[![Listed on clauderules.net](https://clauderules.net/api/badge/io-github-stayfinmatch-skdatalabs-b2b-mcp)](https://clauderules.net/mcp/io-github-stayfinmatch-skdatalabs-b2b-mcp)
 [![Hugging Face Datasets](https://img.shields.io/badge/Hugging_Face-50_Public_Datasets-f59e0b)](https://huggingface.co/SkDataLabs)
 [![Base ERC-8004 #1234430](https://img.shields.io/badge/Base_ERC--8004-%231234430-8b5cf6)](https://8004scan.io/agents/base/1234430)
 
