@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
-  "title": "SKVerity & SK Data Labs - 9-Chain KYB Firewall & 46 B2B Lead Registries MCP",
-  "description": "IBAN/VIES/OFAC KYB, 9-chain USDT freeze guard & 46 B2B registries ($0.05 x402 v2, $5 Agent Micro-Pack & $49 CSV Packs).",
-  "version": "2.4.3",
-  "websiteUrl": "https://api.skdatalabs.com/packs",
+  "title": "SK Data Labs & SKVerity - 46 B2B Registries & 9-Chain KYB Firewall MCP",
+  "description": "46 B2B lead registries, FMCSA/Form D CSVs & 9-chain USDT/IBAN/OFAC KYB ($0.01 x402, $5 500-cr Pack).",
+  "version": "2.6.0",
+  "websiteUrl": "https://b2b.skdatalabs.com/packs",
   "repository": {
     "url": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
     "source": "github"
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "skdatalabs-b2b-mcp",
-      "version": "2.4.2",
+      "version": "2.6.0",
       "transport": {
         "type": "stdio"
       }
@@ -22,15 +22,15 @@
   "remotes": [
     {
       "type": "streamable-http",
+      "url": "https://b2b.skdatalabs.com/mcp/b2b"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://kyb.skdatalabs.com/mcp/kyb"
+    },
+    {
+      "type": "streamable-http",
       "url": "https://api.skdatalabs.com/mcp"
-    },
-    {
-      "type": "streamable-http",
-      "url": "https://api.skdatalabs.com/mcp/kyb"
-    },
-    {
-      "type": "streamable-http",
-      "url": "https://api.skdatalabs.com/mcp/b2b"
     }
   ]
 }
