@@ -1,70 +1,41 @@
 {
   "name": "skdatalabs-b2b-mcp",
-  "version": "2.0.0",
+  "version": "2.6.0",
+  "description": "Official SK Data Labs B2B Datasets (46 Registries, FMCSA Brokers, SEC Form D Startups) & 9-Chain KYB Payment Firewall MCP Server. Zero dependencies, single-origin *.skdatalabs.com security, set-key hot-reload.",
+  "type": "module",
   "mcpName": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
-  "description": "SK Data Labs MCP v2.0: Polymarket vs Kalshi Arbitrage & CLOB L2 Slippage, 9-Chain USDT/USDC Freeze Preflight, Supplier IBAN/VIES/OFAC Firewall & US Daily B2B Buying-Triggers Vault (Whop keys + x402).",
+  "bin": {
+    "skdatalabs-b2b-mcp": "bin/skdatalabs-b2b-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "server.json",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/b2b-mcp.test.mjs"
+  },
   "keywords": [
     "mcp",
     "model-context-protocol",
-    "mcp-server",
-    "skverity",
-    "skarbitra",
-    "kyb",
-    "iban",
-    "invoice-risk",
-    "hyperliquid",
-    "hip-3",
-    "healthcare",
-    "npi",
-    "ofac",
-    "sanctions",
-    "gleif",
     "b2b-leads",
-    "polymarket",
-    "kalshi",
-    "x402",
-    "erc-8004",
-    "fda-510k",
-    "medtech",
-    "building-permits",
-    "construction-leads",
-    "solar-leads",
-    "hvac-leads",
-    "tron-usdt",
-    "stablecoin-compliance",
-    "wire-preflight",
-    "ofac-kyb",
-    "payment-firewall",
-    "supplier-kyb",
-    "iban-validation",
-    "solana",
-    "arbitrum",
-    "polygon",
-    "optimism",
-    "avalanche",
-    "usdt0",
-    "arbitrage",
-    "usdt",
+    "fmcsa",
     "sec-form-d",
-    "govcon",
-    "whop"
+    "kyb",
+    "ofac",
+    "iban",
+    "x402",
+    "skdatalabs"
   ],
+  "author": "SK Data Labs <stefankach@gmail.com> (https://skdatalabs.com)",
   "license": "MIT",
-  "homepage": "https://skdatalabs.com",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp.git"
   },
-  "author": {
-    "name": "SK Data Labs"
-  },
-  "bin": {
-    "skdatalabs-b2b-mcp": "bin/tdqs_glama_wrapper.mjs"
-  },
-  "files": [
-    "bin",
-    "README.md",
-    "server.json"
-  ],
-  "main": "bin/tdqs_glama_wrapper.mjs"
+  "homepage": "https://b2b.skdatalabs.com/docs",
+  "engines": {
+    "node": ">=18.0.0"
+  }
 }
