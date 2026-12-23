@@ -15,6 +15,34 @@ Official **zero-dependency**, **single-origin** Model Context Protocol (`MCP`) s
 
 > **Supply-Chain & Security Invariant:** `0` external npm dependencies. `0` private keys accepted or stored. Outbound requests are strictly pinned to `ALLOWED_SKDL_HOSTS` (`*.skdatalabs.com`) so bearer credentials can never be relayed to third-party origins.
 
+<!-- SKDL_TDQS_CLAUDE_PLUGIN_START -->
+## 1-Command Install: Claude Code Plugin, Cursor, VS Code Copilot & OpenAI Codex
+
+**Claude Code CLI (B2B Registries + SKVerity KYB Firewall):**
+```bash
+claude mcp add --transport http skdatalabs-b2b https://b2b.skdatalabs.com/mcp
+claude mcp add --transport http skverity-kyb https://kyb.skdatalabs.com/mcp
+claude mcp add skdatalabs-stdio -- npx -y skdatalabs-b2b-mcp
+```
+
+**Claude Code Plugin Marketplace (includes `/b2b-leads` & `/kyb-firewall` slash commands):**
+```text
+/plugin marketplace add Stayfinmatch/skdatalabs-b2b-scrapers-mcp
+/plugin install skdatalabs-b2b@skdatalabs-marketplace
+```
+
+**OpenAI Codex (`~/.codex/config.toml`):**
+```toml
+[mcp_servers.skdatalabs_b2b]
+url = "https://b2b.skdatalabs.com/mcp"
+
+[mcp_servers.skverity_kyb]
+url = "https://kyb.skdatalabs.com/mcp"
+```
+
+> **Instant Zero-Signup Trial & `$5.00` Card / Crypto Starter Pack:** Your first **3 calls/month** return live evaluated KYB verdicts and live 2-row B2B registry previews at `$0.00` (with masked email/phone). Unlock full unmasked production rows via **`$5.00` Card / Apple Pay (500-Credit Starter Pack)**: https://whop.com/checkout/plan_0hjWNvwQ5fXUV or `x402` Base/Solana USDC (`https://b2b.skdatalabs.com/packs`).
+<!-- SKDL_TDQS_CLAUDE_PLUGIN_END -->
+
 ## Quick Connect (`Claude Code`, `Cursor`, `Claude Desktop`)
 
 Connect focused B2B or KYB MCP servers via `npx`:
