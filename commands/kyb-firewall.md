@@ -1,4 +1,5 @@
 ---
+name: kyb-firewall
 description: Run pre-payment supplier KYB (EU VIES VAT, IBAN, OFAC sanctions) or 9-chain USDT/USDC wallet freeze & poisoning preflight
 ---
 

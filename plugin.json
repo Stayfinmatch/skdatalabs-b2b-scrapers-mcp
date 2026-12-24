@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "skdatalabs-b2b-mcp",
+  "name": "skdatalabs-b2b",
   "description": "46 official US/EU/UK B2B regulatory registries and real-time KYB / 9-chain stablecoin payout firewall MCP server.",
   "version": "2.6.0"
 }

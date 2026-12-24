@@ -17,6 +17,44 @@ Official **zero-dependency**, **single-origin** Model Context Protocol (`MCP`) s
 > **Supply-Chain & Security Invariant:** `0` external npm dependencies. `0` private keys accepted or stored. Outbound requests are strictly pinned to `ALLOWED_SKDL_HOSTS` (`*.skdatalabs.com`) so bearer credentials can never be relayed to third-party origins.
 
 <!-- SKDL_TDQS_CLAUDE_PLUGIN_START -->
+<!-- SKDL_TDQS_PLUGIN_START -->
+## 1-Command Install: xAI Grok Build, Grok Bot, Cursor, Claude Code & Codex
+
+**xAI Grok Build CLI & Plugin Marketplace (`grok`):**
+```bash
+grok mcp add --transport http skdatalabs-b2b https://b2b.skdatalabs.com/mcp
+grok mcp add --transport http skverity-kyb https://kyb.skdatalabs.com/mcp
+grok plugin install skdatalabs-b2b --trust
+```
+
+**Grok Bot & Grok Build Agents Window / Cursor:**
+- **B2B Registries MCP URL:** `https://b2b.skdatalabs.com/mcp`
+- **SKVerity KYB Firewall MCP URL:** `https://kyb.skdatalabs.com/mcp`
+- **Grok Build / Cursor Deeplink:** `cursor://anysphere.cursor-deeplink/mcp/install?name=skdatalabs-b2b&config=eyJ1cmwiOiJodHRwczovL2IyYi5za2RhdGFsYWJzLmNvbS9tY3AifQ%3D%3D`
+
+**Claude Code CLI & Plugin Marketplace (includes `/b2b-leads` & `/kyb-firewall`):**
+```bash
+claude mcp add --transport http skdatalabs-b2b https://b2b.skdatalabs.com/mcp
+claude mcp add --transport http skverity-kyb https://kyb.skdatalabs.com/mcp
+claude mcp add skdatalabs-stdio -- npx -y skdatalabs-b2b-mcp
+```
+```text
+/plugin marketplace add Stayfinmatch/skdatalabs-b2b-scrapers-mcp
+/plugin install skdatalabs-b2b@skdatalabs-marketplace
+```
+
+**`~/.grok/config.toml` & `~/.codex/config.toml`:**
+```toml
+[mcp_servers.skdatalabs_b2b]
+url = "https://b2b.skdatalabs.com/mcp"
+
+[mcp_servers.skverity_kyb]
+url = "https://kyb.skdatalabs.com/mcp"
+```
+
+> **Instant Zero-Signup Trial & `$5.00` Card / Crypto Starter Pack:** Your first **3 calls/month** return live evaluated KYB verdicts and live 2-row B2B registry previews at `$0.00` (with masked email/phone). Unlock full unmasked production rows via **`$5.00` Card / Apple Pay (500-Credit Starter Pack)**: https://whop.com/checkout/plan_0hjWNvwQ5fXUV or `x402` Base/Solana USDC (`https://b2b.skdatalabs.com/packs`).
+<!-- SKDL_TDQS_PLUGIN_END -->
+
 ## 1-Command Install: Claude Code Plugin, Cursor, VS Code Copilot & OpenAI Codex
 
 **Claude Code CLI (B2B Registries + SKVerity KYB Firewall):**

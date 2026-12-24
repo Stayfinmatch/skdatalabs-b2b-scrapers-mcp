@@ -2,11 +2,11 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
     "skdatalabs-b2b": {
-      "type": "http",
+      "type": "streamable-http",
       "url": "https://b2b.skdatalabs.com/mcp"
     },
     "skverity-kyb": {
-      "type": "http",
+      "type": "streamable-http",
       "url": "https://kyb.skdatalabs.com/mcp"
     }
   }

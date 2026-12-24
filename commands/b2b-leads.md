@@ -1,4 +1,5 @@
 ---
+name: b2b-leads
 description: Discover verified B2B companies and decision-maker contacts across 46 official US, UK, EU, CA & AU registries
 ---
 

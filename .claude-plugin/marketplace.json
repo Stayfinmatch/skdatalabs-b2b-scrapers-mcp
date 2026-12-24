@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "skdatalabs-marketplace",
-  "description": "46 official US/EU/UK/CA/AU B2B regulatory lead registries + 9-chain USDT/USDC freeze, EU VIES VAT, IBAN & OFAC KYB firewall MCP plugin for Claude Code.",
+  "description": "46 official US/EU/UK/CA/AU B2B regulatory lead registries + 9-chain USDT/USDC freeze, EU VIES VAT, IBAN & OFAC KYB firewall MCP plugin.",
   "owner": {
     "name": "SK Data Labs",
     "email": "stefankach@gmail.com"
@@ -10,7 +10,7 @@
     {
       "name": "skdatalabs-b2b",
       "source": "./",
-      "description": "Official SEC Form D, FMCSA, GovCon, NPI, Cloud Partner & EU regulated B2B registries + real-time KYB & stablecoin preflight firewall (3 free live calls/month + $5 Starter Pack)."
+      "description": "Official SEC Form D, FMCSA, GovCon, NPI, Cloud Partner & EU regulated B2B registries + real-time KYB & 9-chain stablecoin firewall."
     }
   ]
 }

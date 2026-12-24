@@ -1,0 +1,34 @@
+{
+  "name": "skdatalabs-b2b",
+  "version": "2.6.0",
+  "description": "Query 46 authoritative B2B & government registries (SEC Form D, FMCSA, GovCon, NPI, EU/UK regulated directories) and run EU VIES/IBAN, OFAC & 9-chain USDT/USDC freeze preflight checks.",
+  "author": {
+    "name": "Stefan Kachevskii (SK Data Labs)",
+    "email": "stefankach@gmail.com",
+    "url": "https://github.com/Stayfinmatch"
+  },
+  "homepage": "https://b2b.skdatalabs.com/packs",
+  "repository": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
+  "license": "MIT",
+  "keywords": [
+    "grok",
+    "mcp",
+    "b2b-leads",
+    "sec-form-d",
+    "fmcsa",
+    "govcon",
+    "kyb",
+    "ofac",
+    "vies-vat",
+    "stablecoin"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": {
+    "skdatalabs-b2b": {
+      "url": "https://b2b.skdatalabs.com/mcp"
+    },
+    "skverity-kyb": {
+      "url": "https://kyb.skdatalabs.com/mcp"
+    }
+  }
+}

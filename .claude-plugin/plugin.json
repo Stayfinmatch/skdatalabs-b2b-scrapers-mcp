@@ -1,8 +1,7 @@
 {
   "name": "skdatalabs-b2b",
-  "displayName": "SK Data Labs \u2014 46 Official B2B Registries & KYB Firewall MCP",
   "version": "2.6.0",
-  "description": "Query 46 authoritative B2B & government registries (SEC Form D, FMCSA, Federal GovCon, NPI, EU/UK lawyers, tax advisors, installers) and run EU VIES/IBAN, OFAC & 9-chain USDT/USDC freeze preflight checks.",
+  "description": "Query 46 authoritative B2B & government registries (SEC Form D, FMCSA, GovCon, NPI, EU/UK regulated directories) and run EU VIES/IBAN, OFAC & 9-chain USDT/USDC freeze preflight checks.",
   "author": {
     "name": "Stefan Kachevskii (SK Data Labs)",
     "email": "stefankach@gmail.com",
@@ -12,6 +11,7 @@
   "repository": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
   "license": "MIT",
   "keywords": [
+    "grok",
     "mcp",
     "b2b-leads",
     "sec-form-d",
@@ -20,6 +20,7 @@
     "kyb",
     "ofac",
     "vies-vat",
-    "usdt-freeze"
-  ]
+    "stablecoin"
+  ],
+  "displayName": "SK Data Labs \u2014 46 Official B2B Registries & SKVerity KYB Firewall MCP"
 }
