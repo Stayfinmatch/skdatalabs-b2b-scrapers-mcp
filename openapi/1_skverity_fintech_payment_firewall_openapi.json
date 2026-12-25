@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "SKVerity FinTech Compliance, OFAC Sanctions, IBAN/VAT KYB & 9-Chain Payment Firewall API",
-    "version": "2.0.0",
+    "version": "2.6.0",
     "description": "Always-warm Multi-Tenant Server Actor (<450ms latency, 0 cold start, 15 focused FinTech compliance tools). Connect any Streamable-HTTP MCP client to `POST /mcp` using `Authorization: Bearer <YOUR_APIFY_TOKEN>`, or call REST endpoints below directly. Discovery (`GET /`, `GET /health`, `GET /openapi.json`, `initialize`, `tools/list`, `?sample=1`) and 0-match results are 100% FREE ($0.00). Supplier IBAN & payout wallet continuity baselines are cryptographically isolated per Apify user (`X-Apify-User-ID`) in Cloudflare D1."
   },
   "servers": [

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Zero-dependency Node.js 18+ example: query the 46-registry catalog & deterministic `?sample=1` fixtures ($0.00, 0 keys)
+// Zero-dependency Node.js 18+ example: query the 46-registry catalog & deterministic `?sample=1` fixtures (0 keys)
 const endpoints = [
   "https://b2b.skdatalabs.com/v1/b2b/registries",
   "https://b2b.skdatalabs.com/v1/datasets/fmcsa-brokers?sample=1",

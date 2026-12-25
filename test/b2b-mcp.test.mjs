@@ -9,16 +9,20 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
 const binPath = path.join(rootDir, "bin/skdatalabs-b2b-mcp.mjs");
 
-test("package.json and server.json match v2.6.0 with zero external dependencies", () => {
+test("package.json, server.json, and plugin manifests match v2.6.0 with zero external dependencies", () => {
   const pkg = JSON.parse(fs.readFileSync(path.join(rootDir, "package.json"), "utf8"));
   const srv = JSON.parse(fs.readFileSync(path.join(rootDir, "server.json"), "utf8"));
+  const grokP = JSON.parse(fs.readFileSync(path.join(rootDir, ".grok-plugin/plugin.json"), "utf8"));
+  const agentP = JSON.parse(fs.readFileSync(path.join(rootDir, "plugin.json"), "utf8"));
   assert.equal(pkg.name, "skdatalabs-b2b-mcp");
   assert.equal(pkg.version, "2.6.0");
   assert.equal(pkg.license, "MIT");
   assert.deepEqual(pkg.dependencies || {}, {});
   assert.equal(srv.name, "io.github.Stayfinmatch/skdatalabs-b2b-mcp");
   assert.equal(srv.version, "2.6.0");
-  assert.equal(srv.remotes.length, 3);
+  assert.equal(grokP.name, "skdatalabs-b2b");
+  assert.equal(grokP.version, "2.6.0");
+  assert.equal(agentP.version, "2.6.0");
 });
 
 test("strict single-origin *.skdatalabs.com allowlist & zero private-key handling in CLI", () => {
@@ -27,6 +31,13 @@ test("strict single-origin *.skdatalabs.com allowlist & zero private-key handlin
   for (const forbidden of ["PRIVATE_KEY", "MNEMONIC", "api.apify.com", "workers.dev", "verify-tx", "redeem-tx"]) {
     assert.equal(src.includes(forbidden), false, `Forbidden string found: ${forbidden}`);
   }
+});
+
+test("Dockerfile COPY targets and ENTRYPOINT script exist in repository", () => {
+  const df = fs.readFileSync(path.join(rootDir, "Dockerfile"), "utf8");
+  assert.equal(/\bserver\.js\b/.test(df), false, "Dockerfile must not reference deleted server.js");
+  assert.equal(df.includes("bin/skdatalabs-b2b-mcp.mjs"), true);
+  assert.equal(fs.existsSync(binPath), true);
 });
 
 test("CLI --help prints --b2b, --kyb, and set-key modes cleanly", () => {

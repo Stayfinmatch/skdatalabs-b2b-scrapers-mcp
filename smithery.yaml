@@ -1,4 +1,4 @@
-# Smithery.ai Remote MCP Configuration — SK Data Labs 4-Product Suite (Quant, USDT, IBAN & US B2B Vault)
+# Smithery.ai Remote MCP Configuration — SK Data Labs B2B Registries & SKVerity KYB (v2.6.0)
 startCommand:
   type: http
   configSchema:
@@ -6,7 +6,7 @@ startCommand:
     properties:
       skdatalabsApiKey:
         type: string
-        description: "Optional Whop license key (WHOP-... or mem_...) or skv_live_... key for 1,500-25,000 calls/mo. Free daily preview calls work out of the box without a key (test live at https://skdatalabs.com/arbitrage)."
+        description: "Optional SKDATALABS_API_KEY (skv_live_...) for higher-volume registry and KYB throughput. Initial discovery and trial verification work without an API key."
   exampleConfig:
     skdatalabsApiKey: ""
-remoteUrl: "https://api.skdatalabs.com/mcp"
+remoteUrl: "https://b2b.skdatalabs.com/mcp"

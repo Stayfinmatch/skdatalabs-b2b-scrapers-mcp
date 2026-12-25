@@ -1,6 +1,7 @@
 FROM node:20-alpine
 WORKDIR /app
-COPY package*.json ./
-RUN npm install --omit=dev --ignore-scripts --no-audit --no-fund
-COPY . .
-ENTRYPOINT ["node", "bin/tdqs_glama_wrapper.mjs"]
+COPY package.json server.json glama.json LICENSE README.md ./
+COPY bin/skdatalabs-b2b-mcp.mjs ./bin/skdatalabs-b2b-mcp.mjs
+ENV NODE_ENV=production
+USER node
+ENTRYPOINT ["node", "bin/skdatalabs-b2b-mcp.mjs"]

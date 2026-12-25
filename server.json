@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Stayfinmatch/skdatalabs-b2b-mcp",
   "title": "SK Data Labs & SKVerity - 46 B2B Registries & 9-Chain KYB Firewall MCP",
-  "description": "46 B2B lead registries, FMCSA/Form D CSVs & 9-chain USDT/IBAN/OFAC KYB ($0.01 x402, $5 500-cr Pack).",
+  "description": "Query 46 official US, UK, EU, CA & AU B2B regulatory registries and run EU VIES VAT, ISO-13616 IBAN, OFAC sanctions & 9-chain USDT/USDC freeze preflight checks.",
   "version": "2.6.0",
-  "websiteUrl": "https://b2b.skdatalabs.com/packs",
+  "websiteUrl": "https://b2b.skdatalabs.com/docs",
   "repository": {
     "url": "https://github.com/Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
     "source": "github"

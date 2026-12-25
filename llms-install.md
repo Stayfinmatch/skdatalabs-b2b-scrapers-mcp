@@ -1,15 +1,21 @@
-# Cline & AI Agent One-Click Installation Guide (`skdatalabs-b2b-mcp`)
+# Cline & AI Agent Installation Guide (`skdatalabs-b2b-mcp` v2.6.0)
 
-`skdatalabs-b2b-mcp` works out of the box with **zero API keys required** for initial setup (includes 3 free monthly trial calls on paid B2B/KYB tools, plus unlimited free system discovery; optional `SKVERITY_API_KEY` or `x402` USDC auto-pay for high-volume usage).
+`skdatalabs-b2b-mcp` (`v2.6.0`) connects directly over Streamable-HTTP or pinned Node.js `>=18` stdio with zero external npm dependencies and strict `*.skdatalabs.com` single-origin security.
 
-## Recommended `mcpServers` Configuration (stdio via `npx`)
+## Recommended `mcpServers` Configuration (Pinned `v2.6.0` stdio)
 
 ```json
 {
   "mcpServers": {
-    "skdatalabs-b2b-kyb": {
+    "skdatalabs-b2b": {
       "command": "npx",
-      "args": ["-y", "skdatalabs-b2b-mcp"],
+      "args": ["skdatalabs-b2b-mcp@2.6.0", "--b2b"],
+      "disabled": false,
+      "autoApprove": []
+    },
+    "skverity-kyb": {
+      "command": "npx",
+      "args": ["skdatalabs-b2b-mcp@2.6.0", "--kyb"],
       "disabled": false,
       "autoApprove": []
     }
@@ -19,10 +25,10 @@
 
 ## Direct Streamable-HTTP Endpoints
 
-- **Unified B2B + KYB Hub**: `https://api.skdatalabs.com/mcp`
-- **B2B Registries Spoke**: `https://b2b.skdatalabs.com/mcp/b2b`
-- **9-Chain KYB & Sanctions Spoke**: `https://kyb.skdatalabs.com/mcp/kyb`
+- **B2B Regulatory Registries (`46` official sources)**: `https://b2b.skdatalabs.com/mcp`
+- **Supplier KYB, VIES/IBAN, Sanctions & 9-Chain Freeze Firewall**: `https://kyb.skdatalabs.com/mcp`
+- **Combined Gateway**: `https://api.skdatalabs.com/mcp`
 
 ## Quick Verification After Install
 
-Call `screen_sanctions_fast` with `{"name": "Acme Corp"}` to verify live `<500ms` OFAC/EU/UK sanctions screening.
+Call `browse_agent_data_store` on `skdatalabs-b2b` with `{}` or `screen_sanctions_fast` on `skverity-kyb` with `{"name": "Acme Corp"}` to confirm live JSON responses.
